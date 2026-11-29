@@ -42,3 +42,6 @@ export_presets.cfg
 .vscode/
 .vs/
 .idea/
+
+# Localized class docs: keep sources (members.json), ignore generated XML
+doc/i18n/*/xml/

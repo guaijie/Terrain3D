@@ -27,8 +27,22 @@ if scons_cache_path != None:
     print("Scons cache enabled... (path: '" + scons_cache_path + "')")
 
 # Embed documentation into the engine
+# Localized docs: set TERRAIN3D_DOC_LOCALE (e.g. zh_CN) to build with a translated
+# class reference. See tools/localize_docs.py. Unset means the English source in
+# doc/doc_classes, so a default build is unchanged.
+doc_locale = os.environ.get("TERRAIN3D_DOC_LOCALE", "")
+if doc_locale:
+    doc_path = Path("doc/i18n") / doc_locale / "xml"
+    if not doc_path.is_dir():
+        print("TERRAIN3D_DOC_LOCALE=%s but %s is missing; run "
+              "'python tools/localize_docs.py build %s' first"
+              % (doc_locale, doc_path, doc_locale))
+        Exit(1)
+else:
+    doc_path = Path("doc/doc_classes")
+
 if env["target"] in ["editor", "template_debug"]:
-    doc_data = env.GodotCPPDocData("src/gen/doc_data.gen.cpp", source=Glob("doc/doc_classes/*.xml"))
+    doc_data = env.GodotCPPDocData("src/gen/doc_data.gen.cpp", source=Glob(str(doc_path / "*.xml")))
     sources.append(doc_data)
 
 # Create the library target (e.g. libexample.linux.debug.x86_64.so).
