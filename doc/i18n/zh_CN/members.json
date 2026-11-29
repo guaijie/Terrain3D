@@ -1,0 +1,1870 @@
+{
+	"Terrain3D.CompressMode.COMPRESS_ASTC": {
+		"source": "The latest high quality mobile compression algorithm. Corresponds to Godot's [code skip-lint]Image.CompressMode.COMPRESS_ASTC[/code].",
+		"translation": "最新的高质量移动端压缩算法。对应 Godot 的 [code skip-lint]Image.CompressMode.COMPRESS_ASTC[/code]。"
+	},
+	"Terrain3D.CompressMode.COMPRESS_BPTC": {
+		"source": "A high quality desktop compression algorithm. Aka BC6. Corresponds to Godot's [code skip-lint]Image.CompressMode.COMPRESS_BPTC[/code]",
+		"translation": "高质量桌面端压缩算法，又称 BC6。对应 Godot 的 [code skip-lint]Image.CompressMode.COMPRESS_BPTC[/code]。"
+	},
+	"Terrain3D.CompressMode.COMPRESS_ETC": {
+		"source": "An older mobile compression algorithm. Corresponds to Godot's [code skip-lint]Image.CompressMode.COMPRESS_ETC[/code]",
+		"translation": "较早的移动端压缩算法。对应 Godot 的 [code skip-lint]Image.CompressMode.COMPRESS_ETC[/code]。"
+	},
+	"Terrain3D.CompressMode.COMPRESS_ETC2": {
+		"source": "A modern mobile compression algorithm. Corresponds to Godot's [code skip-lint]Image.CompressMode.COMPRESS_ETC2[/code]",
+		"translation": "较新的移动端压缩算法。对应 Godot 的 [code skip-lint]Image.CompressMode.COMPRESS_ETC2[/code]。"
+	},
+	"Terrain3D.CompressMode.COMPRESS_NONE": {
+		"source": "Corresponds to Godot's [code skip-lint]Image.CompressMode.COMPRESS_MAX[/code]",
+		"translation": "对应 Godot 的 [code skip-lint]Image.CompressMode.COMPRESS_MAX[/code]。"
+	},
+	"Terrain3D.CompressMode.COMPRESS_S3TC": {
+		"source": "An older desktop compression algorithm. Aka BC3/DXT5 or DXT1 (no alpha). Corresponds to Godot's [code skip-lint]Image.CompressMode.COMPRESS_MAX[/code]",
+		"translation": "较早的桌面端压缩算法，又称 BC3/DXT5 或 DXT1（无 alpha）。对应 Godot 的 [code skip-lint]Image.CompressMode.COMPRESS_MAX[/code]。"
+	},
+	"Terrain3D.DebugLevel.DEBUG": {
+		"source": "Detailed steps within functions.",
+		"translation": "函数内部的详细步骤。"
+	},
+	"Terrain3D.DebugLevel.ERROR": {
+		"source": "Errors and warnings always print.",
+		"translation": "错误和警告始终输出。"
+	},
+	"Terrain3D.DebugLevel.EXTREME": {
+		"source": "Messages for continuous operations like snapping and editing.",
+		"translation": "持续型操作的消息，例如吸附与编辑。"
+	},
+	"Terrain3D.DebugLevel.INFO": {
+		"source": "Typically every function call and other important informational messages.",
+		"translation": "通常是每次函数调用及其他重要提示信息。"
+	},
+	"Terrain3D.RegionSize.SIZE_1024": {
+		"source": "The region size is 1024 x 1024 meters, vertices, and pixels on Image maps.",
+		"translation": "区域尺寸为 1024 × 1024 米，同时也是顶点数与 Image 贴图的像素数。"
+	},
+	"Terrain3D.RegionSize.SIZE_128": {
+		"source": "The region size is 128 x 128 meters, vertices, and pixels on Image maps.",
+		"translation": "区域尺寸为 128 × 128 米，同时也是顶点数与 Image 贴图的像素数。"
+	},
+	"Terrain3D.RegionSize.SIZE_2048": {
+		"source": "The region size is 2048 x 2048 meters, vertices, and pixels on Image maps.",
+		"translation": "区域尺寸为 2048 × 2048 米，同时也是顶点数与 Image 贴图的像素数。"
+	},
+	"Terrain3D.RegionSize.SIZE_256": {
+		"source": "The region size is 256 x 256 meters, vertices, and pixels on Image maps. (default)",
+		"translation": "区域尺寸为 256 × 256 米，同时也是顶点数与 Image 贴图的像素数。（默认）"
+	},
+	"Terrain3D.RegionSize.SIZE_512": {
+		"source": "The region size is 512 x 512 meters, vertices, and pixels on Image maps.",
+		"translation": "区域尺寸为 512 × 512 米，同时也是顶点数与 Image 贴图的像素数。"
+	},
+	"Terrain3D.RegionSize.SIZE_64": {
+		"source": "The region size is 64 x 64 meters, vertices, and pixels on Image maps.",
+		"translation": "区域尺寸为 64 × 64 米，同时也是顶点数与 Image 贴图的像素数。"
+	},
+	"Terrain3D.assets": {
+		"source": "The list of texture and mesh assets used by Terrain3D. You can optionally save this as an external [code skip-lint].tres[/code] text file if you wish to share it with Terrain3D nodes in other scenes.",
+		"translation": "Terrain3D 使用的纹理和网格资产列表。如果希望与其他场景中的 Terrain3D 节点共享，可将其另存为外部的 [code skip-lint].tres[/code] 文本文件。"
+	},
+	"Terrain3D.bake_mesh()": {
+		"source": "Generates a static ArrayMesh for the terrain. [code skip-lint]lod[/code] - Determines the granularity of the generated mesh. The range is 0-8. 4 is recommended. [code skip-lint]filter[/code] - Controls how vertex Y coordinates are generated from the height map. See [enum Terrain3DData.HeightFilter].",
+		"translation": "为地形生成一个静态 ArrayMesh。[code skip-lint]lod[/code] - 决定生成网格的粒度，范围 0-8，推荐 4。[code skip-lint]filter[/code] - 控制顶点 Y 坐标如何从高度图生成，见 [enum Terrain3DData.HeightFilter]。"
+	},
+	"Terrain3D.cast_shadows": {
+		"source": "Tells the renderer how to cast shadows from the terrain onto other objects. This sets [code skip-lint]GeometryInstance3D.ShadowCastingSetting[/code] in the engine.",
+		"translation": "设置渲染器如何将地形的阴影投射到其他物体上。这在引擎中设置 [code skip-lint]GeometryInstance3D.ShadowCastingSetting[/code]。"
+	},
+	"Terrain3D.clipmap_target": {
+		"source": "The terrain clipmap mesh and lods will center itself at the position of this node. If null, or if in the editor, it will fall back to the camera position. See [method set_camera].",
+		"translation": "地形的 clipmap 网格与 LOD 将以该节点的位置为中心。若为空，或在编辑器中，则回退到相机位置。见 [method set_camera]。"
+	},
+	"Terrain3D.collision": {
+		"source": "The active [Terrain3DCollision] object.",
+		"translation": "当前生效的 [Terrain3DCollision] 对象。"
+	},
+	"Terrain3D.collision_layer": {
+		"source": "The physics layers the terrain lives on. Sets [code skip-lint]CollisionObject3D.collision_layer[/code]. Alias for [member Terrain3DCollision.layer]. Also see [member collision_mask].",
+		"translation": "地形所处的物理层。设置 [code skip-lint]CollisionObject3D.collision_layer[/code]。\n\t\t\t[member Terrain3DCollision.layer] 的别名。\n\t\t\t另见 [member collision_mask]。"
+	},
+	"Terrain3D.collision_mask": {
+		"source": "The physics layers the physics body scans for colliding objects. Sets [code skip-lint]CollisionObject3D.collision_mask[/code]. Alias for [member Terrain3DCollision.mask]. Also see [member collision_layer].",
+		"translation": "物理体用于扫描碰撞对象的物理层。设置 [code skip-lint]CollisionObject3D.collision_mask[/code]。\n\t\t\t[member Terrain3DCollision.mask] 的别名。\n\t\t\t另见 [member collision_layer]。"
+	},
+	"Terrain3D.collision_mode": {
+		"source": "The selected mode determines if collision is generated and how. See [enum Terrain3DCollision.CollisionMode] for details. Alias for [member Terrain3DCollision.mode].",
+		"translation": "所选模式决定是否生成碰撞及其生成方式。详见 [enum Terrain3DCollision.CollisionMode]。\n\t\t\t[member Terrain3DCollision.mode] 的别名。"
+	},
+	"Terrain3D.collision_priority": {
+		"source": "The priority with which the physics server uses to solve collisions. The higher the priority, the lower the penetration of a colliding object. Sets [code skip-lint]CollisionObject3D.collision_priority[/code]. Alias for [member Terrain3DCollision.priority].",
+		"translation": "物理服务器解算碰撞时使用的优先级。优先级越高，碰撞物体的穿透越小。设置 [code skip-lint]CollisionObject3D.collision_priority[/code]。\n\t\t\t[member Terrain3DCollision.priority] 的别名。"
+	},
+	"Terrain3D.collision_radius": {
+		"source": "If [member collision_mode] is Dynamic, this is the distance range within which collision shapes will be generated. Alias for [member Terrain3DCollision.radius].",
+		"translation": "当 [member collision_mode] 为 Dynamic 时，这是生成碰撞形状的距离范围。\n\t\t\t[member Terrain3DCollision.radius] 的别名。"
+	},
+	"Terrain3D.collision_shape_size": {
+		"source": "If [member collision_mode] is Dynamic, this is the size of each collision shape. Alias for [member Terrain3DCollision.shape_size].",
+		"translation": "当 [member collision_mode] 为 Dynamic 时，这是每个碰撞形状的尺寸。\n\t\t\t[member Terrain3DCollision.shape_size] 的别名。"
+	},
+	"Terrain3D.collision_target": {
+		"source": "In dynamic mode, the terrain collision will center itself at the position of this node. If null, it will fall back to the [member clipmap_target] position and failing that will use the camera position. The camera is always used in the editor. See [method set_camera].",
+		"translation": "在动态模式下，地形碰撞将以该节点的位置为中心。若为空，则回退到 [member clipmap_target] 的位置，若仍无则使用相机位置。编辑器中始终使用相机。见 [method set_camera]。"
+	},
+	"Terrain3D.color_compress_mode": {
+		"source": "The selected [enum CompressMode] will be used to compress the color maps upon save, for use at runtime. Changing this will mark all of your regions as modified. Maps can be saved on disk, stored in RAM, and stored in VRAM. Using this option will save both compressed and uncompressed maps on disk, optionally store one or both in RAM, and only one will be used in VRAM. In the editor, the compressed map is freed from RAM and the uncompressed map is used for editing. Upon saving, the color map is compressed and both compressed and uncompressed are stored in the region file. At runtime, the compressed color map is used in RAM and VRAM, and the uncompressed color map will be freed from RAM unless kept. Note that compressed images cannot use set_pixel() or get_pixel(). If you wish to edit or read the pixel value of color or wetness at runtime, you must keep the uncompressed map in RAM. See [member keep_uncompressed_color].",
+		"translation": "所选 [enum CompressMode] 将在保存时压缩颜色图，供运行时使用。更改此项会将所有区域标记为已修改。\n\t\t\t贴图可以保存到磁盘、存放在内存和显存中。启用此项会同时在磁盘上保存压缩和未压缩的贴图，可选择将其中之一或两者存入内存，而显存中只使用其中一种。\n\t\t\t在编辑器中，压缩贴图会从内存释放，未压缩贴图用于编辑。保存时颜色图被压缩，压缩与未压缩版本都会写入区域文件。\n\t\t\t在运行时，压缩颜色图用于内存和显存，未压缩颜色图会从内存释放，除非选择保留。\n\t\t\t请注意压缩图像无法使用 set_pixel() 或 get_pixel()。若希望在运行时编辑或读取颜色或湿润度的像素值，必须在内存中保留未压缩贴图。见 [member keep_uncompressed_color]。"
+	},
+	"Terrain3D.cull_margin": {
+		"source": "This margin is added to the vertical component of the terrain mesh bounding boxes (AABB). The terrain already sets its AABB from [method Terrain3DData.get_height_range], which is calculated while sculpting. This setting only needs to be used if the shader has expanded the terrain beyond the AABB and the terrain meshes are being culled at certain viewing angles. This might happen from using [member Terrain3DMaterial.world_background] with NOISE and a height value larger than the terrain heights. This setting is similar to [code skip-lint]GeometryInstance3D.extra_cull_margin[/code], but it only affects the Y axis.",
+		"translation": "该边距会加到地形网格包围盒（AABB）的垂直分量上。地形已根据 [method Terrain3DData.get_height_range] 设置其 AABB，该范围在雕刻时计算。仅当着色器使地形超出 AABB、且地形网格在某些视角被剔除时才需要此设置。例如使用 [member Terrain3DMaterial.world_background] 的 NOISE 且高度值大于地形高度时可能发生。此设置类似 [code skip-lint]GeometryInstance3D.extra_cull_margin[/code]，但只影响 Y 轴。"
+	},
+	"Terrain3D.data": {
+		"source": "This class manages loading, saving, adding, and removing of Terrain3DRegions and access to their content.",
+		"translation": "此类管理 Terrain3DRegion 的加载、保存、添加、移除以及对其内容的访问。"
+	},
+	"Terrain3D.data_directory": {
+		"source": "The directory where terrain data will be saved to and loaded from.",
+		"translation": "地形数据的保存与加载目录。"
+	},
+	"Terrain3D.debug_level": {
+		"source": "The verbosity of debug messages printed to the console. Errors and warnings are always printed. This can also be set via command line using [code skip-lint]--terrain3d-debug=LEVEL[/code] where [code skip-lint]LEVEL[/code] is one of [code skip-lint]ERROR, INFO, DEBUG, EXTREME[/code]. The last includes continuously recurring messages like position updates for the mesh as the camera moves around.",
+		"translation": "输出到控制台的调试信息详细程度。错误和警告始终输出。也可通过命令行 --terrain3d-debug=LEVEL 设置，其中 LEVEL 为 ERROR、INFO、DEBUG、EXTREME 之一。最后一项包含随相机移动而持续重复的消息，例如网格位置更新。"
+	},
+	"Terrain3D.displacement_scale": {
+		"source": "A global multiplier for all displaced textures. This is the maximum distance that 2 adjacent verticies can be vertically seperated by. Setting this 1.0 would mean a maximum of + 0.5m, and -0.5m deviation from the collision mesh. Alias for [member Terrain3DMaterial.displacement_scale].",
+		"translation": "所有位移纹理的全局倍率。这是两个相邻顶点在垂直方向上可分离的最大距离。设为 1.0 表示相对碰撞网格最大 +0.5m、-0.5m 的偏移。\n\t\t\t[member Terrain3DMaterial.displacement_scale] 的别名。"
+	},
+	"Terrain3D.displacement_sharpness": {
+		"source": "Adjusts the transition between textures. When set at `1.0`, the blending of displacment between textures will match the aldebo/normal blend sharpness exactly. Lower values will have a softer transition, avoiding harsh shapes, without compromising the abldeo and normal blend sharpness. If set at or very near to `0.0`, it is possible that more displaced textures can affect less displaced textures at low blend values even if not visible. Alias for [member Terrain3DMaterial.displacement_sharpness].",
+		"translation": "调整纹理之间的过渡。设为 1.0 时，纹理之间位移的混合与反照率/法线的混合锐度完全一致。较低的值过渡更柔和，可避免生硬形状，同时不影响反照率与法线的混合锐度。若设为 0.0 或非常接近，则在较低的混合值下，位移量大的纹理可能影响到位移量小的纹理，即使后者不可见。\n\t\t\t[member Terrain3DMaterial.displacement_sharpness] 的别名。"
+	},
+	"Terrain3D.free_editor_textures": {
+		"source": "Frees ground textures used for editing in _ready(). These textures are used to generate the TextureArrays, so if you don't change any [Terrain3DTextureAsset] settings in game, this can be enabled. Also reloads the texture asset list in _enter_tree() in case you load scenes via code and need the textures again. Calls [method Terrain3DAssets.clear_textures].",
+		"translation": "在 _ready() 中释放用于编辑的地面纹理。这些纹理用于生成 TextureArray，因此如果游戏中不修改任何 [Terrain3DTextureAsset] 设置，可以启用此项。同时会在 _enter_tree() 中重新加载纹理资产列表，以防通过代码加载场景后再次需要这些纹理。调用 [method Terrain3DAssets.clear_textures]。"
+	},
+	"Terrain3D.generate_nav_mesh_source_geometry()": {
+		"source": "Generates source geometry faces for input to nav mesh baking. Geometry is only generated where there are no holes and the terrain has been painted as navigable. [code skip-lint]global_aabb[/code] - If non-empty, geometry will be generated only within this AABB. If empty, geometry will be generated for the entire terrain. [code skip-lint]require_nav[/code] - If true, this function will only generate geometry for terrain marked navigable. Otherwise, geometry is generated for the entire terrain within the AABB (which can be useful for dynamic and/or runtime nav mesh baking).",
+		"translation": "生成用于导航网格烘焙的源几何面。仅在没有洞且地形被标记为可通行的位置生成几何。[code skip-lint]global_aabb[/code] - 若非空，只在 AABB 范围内生成几何；若为空，则为整个地形生成。[code skip-lint]require_nav[/code] - 若为 true，只为标记为可通行的地形生成几何；否则在 AABB 范围内为整个地形生成（适用于动态和/或运行时导航网格烘焙）。"
+	},
+	"Terrain3D.get_camera()": {
+		"source": "Returns the camera the terrain is currently tracking for position, if not overridden by [member clipmap_target]. See [method set_camera].",
+		"translation": "返回地形当前跟踪位置的相机，前提是未被 [member clipmap_target] 覆盖。见 [method set_camera]。"
+	},
+	"Terrain3D.get_clipmap_target_position()": {
+		"source": "Returns the position on which the terrain mesh is centered, which may be the camera or a target node. See [member clipmap_target].",
+		"translation": "返回地形网格居中的位置，可能是相机或某个目标节点。见 [member clipmap_target]。"
+	},
+	"Terrain3D.get_collision_target_position()": {
+		"source": "Returns the position on which the terrain collision is centered, which may be the camera or a target node. See [member collision_target].",
+		"translation": "返回地形碰撞居中的位置，可能是相机或某个目标节点。见 [member collision_target]。"
+	},
+	"Terrain3D.get_editor()": {
+		"source": "Returns the current Terrain3DEditor instance, if it has been set.",
+		"translation": "返回当前的 Terrain3DEditor 实例（若已设置）。"
+	},
+	"Terrain3D.get_intersection()": {
+		"source": "Casts a ray from [code skip-lint]src_pos[/code] pointing towards [code skip-lint]direction[/code], attempting to intersect the terrain. This operation is does not use physics and is not a typical raycast, so enabling collision is unnecessary. This function likely won't work if src_pos is below the terrain. This function can operate in one of two modes selected by [code skip-lint]gpu_mode[/code]: - If gpu_mode is disabled (default), it raymarches from src_pos until the terrain is intersected, up to 4000m away. This works with one function call, and can only intersect the terrain where regions exist. It is slower than gpu_mode and gets increasingly slower the farther away the terrain is, though you may not notice. - If gpu_mode is enabled, it uses the GPU to detect the mouse. This works wherever the terrain is visible, even outside of regions, but may need to be called twice. GPU mode places a camera at the specified point and \"looks\" at the terrain. It uses the depth texture to determine how far away the intersection point is. It requires the use of an editor render layer, (default 32, set with [member mouse_layer]) while using this function. The main caveats of using this mode is that the call to get_intersection() requests a viewport be drawn, but cannot wait for it to finish as there is no \"await\" in C++ and no force draw function in Godot. So the return value is one frame behind, and invalid on the first call. This also means the function cannot be used more than once per frame. This mode works well when used continuously, once per frame, where one frame of difference won't matter. The editor uses this mode to place the mouse cursor decal. This mode can also be used by your plugins and games, such as a space ship firing lasers at the terrain and causing an explosion at the hit point. However if the calls aren't continuous, eg driven by the mouse, you'll need to call once to capture the viewport image, wait for it to be drawn, then call again to get the result: [codeblock] var target_point = terrain.get_intersection(camera_pos, camera_dir, true) await RenderingServer.frame_post_draw target_point = terrain.get_intersection(camera_pos, camera_dir, true) [/codeblock] Possible return values: - If the terrain is hit, the intersection point is returned. - If there is no intersection, eg. the ray points towards the sky, it returns the maximum double float value [code skip-lint]Vector3(3.402823466e+38F,...)[/code]. You can check this case with this code: [code skip-lint]if point.z > 3.4e38:[/code] - On error, it returns [code skip-lint]Vector3(NAN, NAN, NAN)[/code] and prints a message to the console. Also see [method get_raycast_result] and [method Terrain3DData.get_surface_height] for alternative functions.",
+		"translation": "从 [code skip-lint]src_pos[/code] 沿 [code skip-lint]direction[/code] 方向发射射线，尝试与地形求交。此操作不使用物理系统，也不是常规的射线检测，因此无需启用碰撞。若 src_pos 位于地形下方，该函数通常无法工作。该函数可通过 [code skip-lint]gpu_mode[/code] 选择两种模式之一：- gpu_mode 关闭（默认）时，从 src_pos 开始射线步进直到与地形相交，最远 4000 米。一次调用即可完成，且只能在存在区域的地方相交。它比 gpu_mode 慢，且地形越远越慢，不过你可能察觉不到。- gpu_mode 开启时，使用 GPU 检测鼠标位置。只要地形可见即可工作，即使区域之外也行，但可能需要调用两次。GPU 模式会在指定位置放置一个相机去“看”地形，利用深度纹理判断交点距离。使用此函数期间需要占用一个编辑器渲染层（默认第 32 层，由 [member mouse_layer] 设置）。此模式的主要注意事项是：get_intersection() 的调用请求绘制一个视口，但无法等待其完成，因为 C++ 中没有 await，Godot 中也没有强制绘制函数。因此返回值会落后一帧，且首次调用无效。这也意味着该函数每帧不能调用超过一次。在每帧调用一次、连续使用的情况下此模式表现良好，一帧的延迟无关紧要。编辑器就用此模式来放置鼠标光标贴花。此模式也可用于插件与游戏，例如飞船向地形发射激光并在命中点产生爆炸。不过如果调用不连续（例如由鼠标驱动），就需要先调用一次捕获视口图像，等待其绘制完成，再调用一次取得结果：[codeblock] var target_point = terrain.get_intersection(camera_pos, camera_dir, true) await RenderingServer.frame_post_draw target_point = terrain.get_intersection(camera_pos, camera_dir, true) [/codeblock] 可能的返回值：- 若命中地形，返回交点。 - 若无相交（例如射线朝天），返回双精度浮点最大值 [code skip-lint]Vector3(3.402823466e+38F,...)[/code]。可用如下代码判断：[code skip-lint]if point.z > 3.4e38:[/code] - 出错时返回 [code skip-lint]Vector3(NAN, NAN, NAN)[/code] 并向控制台输出消息。另见 [method get_raycast_result] 与 [method Terrain3DData.get_surface_height]。"
+	},
+	"Terrain3D.get_plugin()": {
+		"source": "Returns the EditorPlugin Object connected to Terrain3D.",
+		"translation": "返回与 Terrain3D 关联的 EditorPlugin 对象。"
+	},
+	"Terrain3D.get_raycast_result()": {
+		"source": "This is a helper function that creates a general physics-based raycast and returns the resulting dictionary; it's not limited to terrain use. Raycasts can only detect collision. It is used by our editor using the `on_collision` option to instance on non-terrain meshes. Direction is added to src_pos and includes magnitude. So to run a raycast from (100, 100, 100) to the ground 100m below, direction would be (0, -110, 0) with margin. Collision_mask has the physics layers the query will detect as a bitmask. By default, all collision layers are detected. See [url=https://docs.godotengine.org/en/stable/classes/class_physicsdirectspacestate3d.html#class-physicsdirectspacestate3d-method-intersect-ray]PhysicsDirectSpaceState3D.intersect_ray[/url] for how to interpret the resulting dictionary. Also see [method get_intersection] and [method Terrain3DData.get_surface_height] for alternative functions.",
+		"translation": "这是一个辅助函数，创建常规的基于物理的射线检测并返回结果字典，不限于地形使用。射线检测只能检测碰撞体。我们的编辑器在 `on_collision` 选项下用它来在非地形网格上放置实例。direction 会加到 src_pos 上且包含长度，因此要从 (100, 100, 100) 打到下方 100 米的地面，direction 应为 (0, -110, 0) 并留出余量。collision_mask 是查询将要检测的物理层位掩码，默认检测所有碰撞层。结果字典的解读方式见 [url=https://docs.godotengine.org/en/stable/classes/class_physicsdirectspacestate3d.html#class-physicsdirectspacestate3d-method-intersect-ray]PhysicsDirectSpaceState3D.intersect_ray[/url]。另见 [method get_intersection] 与 [method Terrain3DData.get_surface_height]。"
+	},
+	"Terrain3D.gi_mode": {
+		"source": "Tells the renderer which global illumination mode to use for the terrain mesh. This sets [code skip-lint]GeometryInstance3D.gi_mode[/code] in the engine.",
+		"translation": "设置渲染器对地形网格使用哪种全局光照模式。这在引擎中设置 [code skip-lint]GeometryInstance3D.gi_mode[/code]。"
+	},
+	"Terrain3D.instancer": {
+		"source": "The active [Terrain3DInstancer] object.",
+		"translation": "当前生效的 [Terrain3DInstancer] 对象。"
+	},
+	"Terrain3D.instancer_mode": {
+		"source": "Normal - Generates MultiMeshInstance3Ds and renders all instances as normal. Disabled - prevents the instancer from creating any MultiMeshInstance3Ds. Alias for [member Terrain3DInstancer.mode].",
+		"translation": "Normal - 生成 MultiMeshInstance3D 并正常渲染所有实例。\n\t\t\tDisabled - 阻止 instancer 创建任何 MultiMeshInstance3D。\n\t\t\t[member Terrain3DInstancer.mode] 的别名。"
+	},
+	"Terrain3D.keep_uncompressed_color": {
+		"source": "This prevents the uncompressed color map from being freed from RAM at runtime. This is only applicable when [member color_compress_mode] is enabled. Compressed color maps cannot be read or written to with set_pixel() or get_pixel(), so you must enable this option if you wish to read or write color or wetness pixels on the uncompressed map. Maps cannot be compressed at runtime, so if you are running with a compressed map and wish to make changes you'll have to have had this option enabled at game start, write to the uncompressed map, run [method Terrain3DRegion.clear_compressed_color_map], and run [method Terrain3DData.update_maps] to change from using the compressed map to the uncompressed map in VRAM.",
+		"translation": "防止未压缩的颜色图在运行时从内存释放。仅在启用 [member color_compress_mode] 时适用。压缩颜色图无法通过 set_pixel() 或 get_pixel() 读写，因此若希望在未压缩贴图上读写颜色或湿润度像素，必须启用此项。\n\t\t\t贴图无法在运行时压缩，因此若正使用压缩贴图并希望修改，必须在游戏启动时已启用此项、写入未压缩贴图、运行 [method Terrain3DRegion.clear_compressed_color_map]，再运行 [method Terrain3DData.update_maps] 以在显存中从压缩贴图切换到未压缩贴图。"
+	},
+	"Terrain3D.label_distance": {
+		"source": "If label_distance is non-zero (try 1024-4096) it will generate and display region coordinates in the viewport so you can identify the exact region files you are editing. This setting is the visible distance of the labels. With the mouse in the viewport you can press the hotkey to toggle visibility (default `2`).",
+		"translation": "若 label_distance 非零（可试 1024-4096），将在视口中生成并显示区域坐标，便于识别正在编辑的确切区域文件。此设置为标签的可见距离。鼠标位于视口时可按热键（默认 2）切换可见性。"
+	},
+	"Terrain3D.label_size": {
+		"source": "Sets the font size for region labels. See [member label_distance].",
+		"translation": "设置区域标签的字号。见 [member label_distance]。"
+	},
+	"Terrain3D.light_target": {
+		"source": "This sets the _light_direction and _light_color uniforms in the terrain and ocean shaders, if they are present. You can use them for light scattering, detecting if the light is above the horizon or the terrain faces the sun, etc.",
+		"translation": "若地形和海洋着色器中存在 _light_direction 与 _light_color uniform，此项会对其进行设置。可用于光散射、判断光源是否位于地平线之上、地形是否朝向太阳等。"
+	},
+	"Terrain3D.material": {
+		"source": "A custom material for Terrain3D. You can optionally save this as an external [code skip-lint].tres[/code] text file if you wish to share it with instances of Terrain3D in other scenes. See [Terrain3DMaterial].",
+		"translation": "Terrain3D 的自定义材质。如果希望与其他场景中的 Terrain3D 实例共享，可将其另存为外部的 [code skip-lint].tres[/code] 文本文件。见 [Terrain3DMaterial]。"
+	},
+	"Terrain3D.mesh_lods": {
+		"source": "The number of lods generated for the terrain meshes. Enable wireframe mode in the viewport to see them.",
+		"translation": "为地形网格生成的 LOD 级数。在视口中启用线框模式即可看到。"
+	},
+	"Terrain3D.mesh_size": {
+		"source": "The correlated size of the terrain meshes. Lod0 has [code skip-lint]4*mesh_size + 2[/code] quads per side. E.g. when mesh_size=8, lod0 has 34 quads to a side, including 2 quads for seams.",
+		"translation": "地形网格的相关尺寸。Lod0 每边有 [code skip-lint]4*mesh_size + 2[/code] 个四边形。例如 mesh_size=8 时，lod0 每边有 34 个四边形，其中 2 个用于接缝。"
+	},
+	"Terrain3D.mouse_layer": {
+		"source": "Godot supports 32 render layers. For most objects, only layers 1-20 are available for selection in the inspector. 21-32 are settable via code, and are considered reserved for editor plugins. This variable sets the editor render layer (21-32) to be used by [code skip-lint]get_intersection[/code], which the mouse cursor uses. You may place other objects on this layer, however [code skip-lint]get_intersection[/code] will report intersections with them. So either dedicate this layer to Terrain3D, or if you must use all 32 layers, dedicate this one during editing or when using [code skip-lint]get_intersection[/code], and then you can use it during game play. See [method get_intersection].",
+		"translation": "Godot 支持 32 个渲染层。对大多数物体，检查器中只有 1-20 层可供选择。21-32 层可通过代码设置，被视为编辑器插件专用。\n\t\t\t此变量设置 get_intersection 使用的编辑器渲染层（21-32），鼠标光标会用到它。\n\t\t\t你可以在此层放置其他物体，但 get_intersection 会报告与它们的相交。因此要么将此层专供 Terrain3D 使用，要么在必须用满 32 层时，在编辑期间或使用 get_intersection 时专用此层，游戏运行时再作他用。\n\t\t\t见 [method get_intersection]。"
+	},
+	"Terrain3D.ocean_cast_shadows": {
+		"source": "Tells the renderer how to cast shadows from the ocean onto other objects. This sets [code skip-lint]GeometryInstance3D.ShadowCastingSetting[/code] in the engine.",
+		"translation": "设置渲染器如何将海洋的阴影投射到其他物体上。这在引擎中设置 [code skip-lint]GeometryInstance3D.ShadowCastingSetting[/code]。"
+	},
+	"Terrain3D.ocean_cull_margin": {
+		"source": "This margin is added to the vertical component of the ocean mesh bounding boxes (AABB). When you set the height of your waves in the shader, this margin should be adjusted. If it's too small, the meshes will clip at certain camera angles. If you set it too large, the renderer may have slightly more work to do. This setting is similar to [code skip-lint]GeometryInstance3D.extra_cull_margin[/code], but it only affects the Y axis.",
+		"translation": "该边距会加到海洋网格包围盒（AABB）的垂直分量上。在着色器中设置波浪高度时，应相应调整此边距。过小会使网格在某些相机角度被裁切；过大会让渲染器略微增加开销。此设置类似 [code skip-lint]GeometryInstance3D.extra_cull_margin[/code]，但只影响 Y 轴。"
+	},
+	"Terrain3D.ocean_enabled": {
+		"source": "Generates another clipmap mesh, which you can apply an ocean shader to and configure independently of the terrain mesh.",
+		"translation": "生成另一个 clipmap 网格，可对其应用海洋着色器，并与地形网格独立配置。"
+	},
+	"Terrain3D.ocean_gi_mode": {
+		"source": "Tells the renderer which global illumination mode to use for the ocean mesh. This sets [code skip-lint]GeometryInstance3D.gi_mode[/code] in the engine.",
+		"translation": "设置渲染器对海洋网格使用哪种全局光照模式。这在引擎中设置 [code skip-lint]GeometryInstance3D.gi_mode[/code]。"
+	},
+	"Terrain3D.ocean_material": {
+		"source": "You can assign a [code skip-lint]StandardMaterial[/code] here for testing, but you really need a [code skip-lint]ShaderMaterial[/code]. Start with the example in [code skip-lint]addons/terrain_3d/extras/shaders/M_ocean.tres[/code], which you can build on. Or use any of the ocean shaders available around the internet, provided you set `skip_vertex_transform` and copy the geomorphing code from our `vertex()` shader, which will properly handle the LOD transitions on the clipmap.",
+		"translation": "可以在此指定 [code skip-lint]StandardMaterial[/code] 用于测试，但实际需要的是 [code skip-lint]ShaderMaterial[/code]。可从 [code skip-lint]addons/terrain_3d/extras/shaders/M_ocean.tres[/code] 中的示例入手并在此基础上扩展。也可以使用网上现有的海洋着色器，前提是设置 skip_vertex_transform，并从我们的 vertex() 着色器复制几何渐变代码，以便正确处理 clipmap 的 LOD 过渡。"
+	},
+	"Terrain3D.ocean_mesh_lods": {
+		"source": "The number of lods generated for the ocean meshes. Enable wireframe mode in the viewport to see them.",
+		"translation": "为海洋网格生成的 LOD 级数。在视口中启用线框模式即可看到。"
+	},
+	"Terrain3D.ocean_mesh_size": {
+		"source": "The correlated size of the ocean meshes. Lod0 has [code skip-lint]4*ocean_mesh_size + 2[/code] quads per side. E.g. when ocean_mesh_size=8, lod0 has 34 quads to a side, including 2 quads for seams.",
+		"translation": "海洋网格的相关尺寸。Lod0 每边有 [code skip-lint]4*ocean_mesh_size + 2[/code] 个四边形。例如 ocean_mesh_size=8 时，lod0 每边有 34 个四边形，其中 2 个用于接缝。"
+	},
+	"Terrain3D.ocean_render_layers": {
+		"source": "The render layers the ocean is drawn on. This sets [code skip-lint]VisualInstance3D.layers[/code] in the engine.",
+		"translation": "海洋所在的渲染层。这在引擎中设置 [code skip-lint]VisualInstance3D.layers[/code]。"
+	},
+	"Terrain3D.ocean_tessellation_level": {
+		"source": "This setting creates up to 6 additional subdivisions of the ocean mesh below LOD0, which provides more vertices for the vertex shader if desired. You can see it in wireframe mode.",
+		"translation": "此设置在 LOD0 之下为海洋网格额外创建最多 6 级细分，如需可为顶点着色器提供更多顶点。可在视口线框模式中看到。"
+	},
+	"Terrain3D.ocean_vertex_spacing": {
+		"source": "The distance between vertices, settable up to 100. Godot units are typically considered to be meters. This laterally scales the ocean vertices on X and Z axes, but does not scale wave height.",
+		"translation": "顶点之间的距离，最大可设为 100。Godot 单位通常被视为米。这会在 X 和 Z 轴上横向缩放海洋顶点，但不缩放波浪高度。"
+	},
+	"Terrain3D.physics_material": {
+		"source": "Applies a [code skip-lint]PhysicsMaterial[/code] override to the entire terrain StaticBody. Alias for [member Terrain3DCollision.physics_material] See that entry for details.",
+		"translation": "为整个地形的 StaticBody 应用 [code skip-lint]PhysicsMaterial[/code] 覆盖。\n\t\t\t[member Terrain3DCollision.physics_material] 的别名，详见该条目。"
+	},
+	"Terrain3D.region_size": {
+		"source": "The number of vertices in each region, and the number of pixels for each map in [Terrain3DRegion]. 1 pixel always corresponds to 1 vertex. [member Terrain3D.vertex_spacing] laterally scales regions, but does not change the number of vertices or pixels in each. There is no undo for this operation. However you can apply it again to reslice, as long as your data doesn't hit the maximum boundaries.",
+		"translation": "每个区域的顶点数，同时也是 [Terrain3DRegion] 中每张图的像素数。1 个像素始终对应 1 个顶点。[member Terrain3D.vertex_spacing] 会横向缩放区域，但不改变每个区域内的顶点或像素数量。\n\t\t\t此操作没有撤销。只要数据未触及最大边界，可以再次执行以重新切分。"
+	},
+	"Terrain3D.render_layers": {
+		"source": "The render layers the terrain is drawn on. This sets [code skip-lint]VisualInstance3D.layers[/code] in the engine. The defaults is layer 1 and 32 (for the mouse cursor). When you set this via code, make sure the layer for [member mouse_layer] is included, or set that variable again after this so that the mouse cursor and [method get_intersection] work.",
+		"translation": "地形所在的渲染层。这在引擎中设置 [code skip-lint]VisualInstance3D.layers[/code]。默认是第 1 层和第 32 层（供鼠标光标使用）。通过代码设置此项时，务必包含 [member mouse_layer] 所在的层，否则需在此之后重新设置该变量，以确保鼠标光标和 [method get_intersection] 正常工作。"
+	},
+	"Terrain3D.save_16_bit": {
+		"source": "If enabled, heightmaps are saved as 16-bit half-precision to reduce file size. Files are always loaded in 32-bit for editing. Upon save, a copy of the heightmap is converted to 16-bit for writing. It does not change what is currently in memory. This process is lossy. 16-bit precision gets increasingly worse with every power of 2. At a height of 256m, the precision interval is .25m. At 512m it is .5m. At 1024m it is 1m. Saving a height of 1024.4m will be rounded down to 1024m.",
+		"translation": "启用后，高度图会以 16 位半精度保存以减小文件体积。文件始终以 32 位加载以供编辑。保存时会复制一份高度图并转换为 16 位写出，不影响当前内存中的数据。\n\t\t\t此过程是有损的。16 位精度随 2 的幂次增大而变差。高度为 256m 时精度间隔为 0.25m，512m 时为 0.5m，1024m 时为 1m。保存 1024.4m 的高度会被向下舍入为 1024m。"
+	},
+	"Terrain3D.set_camera()": {
+		"source": "Specifies the camera on which the terrain centers. It attempts to aquire the camera from the active viewport. If the camera is instanced in a sub scene or by code, Terrain3D might not be able to find it, will issue an error, and the terrain will center at (0,0,0) causing LODs to not update until a trackable node is set. Either specify the camera, or specify the clipmap and/or collision targets. It will use the targets first and fall back to the camera if they are null. See [member clipmap_target] and [member collision_target].",
+		"translation": "指定地形以其为中心的相机。它会尝试从活动视口获取相机。若相机是在子场景中实例化或由代码创建，Terrain3D 可能找不到它，会报错，地形将居中于 (0,0,0)，导致 LOD 在设置可跟踪节点前不更新。请指定相机，或指定 clipmap 和/或碰撞目标。它会优先使用目标，目标为空时回退到相机。见 [member clipmap_target] 与 [member collision_target]。"
+	},
+	"Terrain3D.set_editor()": {
+		"source": "Sets the current Terrain3DEditor instance.",
+		"translation": "设置当前的 Terrain3DEditor 实例。"
+	},
+	"Terrain3D.set_plugin()": {
+		"source": "Sets the EditorPlugin Object connected to Terrain3D.",
+		"translation": "设置与 Terrain3D 关联的 EditorPlugin 对象。"
+	},
+	"Terrain3D.show_autoshader": {
+		"source": "Displays the area designated for use by the autoshader, which shows materials based upon slope. Alias for [member Terrain3DMaterial.show_autoshader].",
+		"translation": "显示分配给自动着色器使用的区域，该着色器根据坡度呈现材质。\n\t\t\t[member Terrain3DMaterial.show_autoshader] 的别名。"
+	},
+	"Terrain3D.show_checkered": {
+		"source": "Shows a checkerboard display using a shader rendered pattern. This is turned on if the Texture List is empty. Note that when a blank texture slot is created, a 1k checkerboard texture is generated and stored in the texture slot. That takes VRAM. The two patterns have a slightly different scale. Alias for [member Terrain3DMaterial.show_checkered].",
+		"translation": "使用着色器渲染的图案显示棋盘格。当纹理列表为空时会自动开启。\n\t\t\t请注意，创建空白纹理槽时会生成一张 1k 棋盘格纹理并存入该槽，会占用显存。两种图案的缩放略有差异。\n\t\t\t[member Terrain3DMaterial.show_checkered] 的别名。"
+	},
+	"Terrain3D.show_colormap": {
+		"source": "Shows the color map in the albedo channel. Alias for [member Terrain3DMaterial.show_colormap].",
+		"translation": "在反照率通道中显示颜色图。\n\t\t\t[member Terrain3DMaterial.show_colormap] 的别名。"
+	},
+	"Terrain3D.show_contours": {
+		"source": "Overlays contour lines on the terrain. Customize the options in the material when enabled. With the mouse in the viewport you can press the hotkey to toggle visibility (default `3`). Alias for [member Terrain3DMaterial.show_contours].",
+		"translation": "在地形上叠加等高线。启用后可在材质中自定义选项。鼠标位于视口时可按热键（默认 3）切换可见性。\n\t\t\t[member Terrain3DMaterial.show_contours] 的别名。"
+	},
+	"Terrain3D.show_control_angle": {
+		"source": "Albedo shows the painted angle. Orange means 0°, Yellow 270°, Cyan 180°, Violet 90°. Or warm colors towards -Z, cool colors +Z, greens/yellows +X, reds/blues -X. Draw all angles coming from the center of a circle for a better understanding. Alias for [member Terrain3DMaterial.show_control_angle].",
+		"translation": "反照率显示绘制的角度。橙色为 0 度，黄色 270 度，青色 180 度，紫色 90 度。或者理解为暖色朝 -Z、冷色朝 +Z、绿/黄朝 +X、红/蓝朝 -X。想象所有角度都从圆心发出会更易理解。\n\t\t\t[member Terrain3DMaterial.show_control_angle] 的别名。"
+	},
+	"Terrain3D.show_control_blend": {
+		"source": "Displays the values used to blend the textures. Blue shows the autoshader blending, red shows manually painted blending. Alias for [member Terrain3DMaterial.show_control_blend].",
+		"translation": "显示用于混合纹理的数值。蓝色表示自动着色器混合，红色表示手动绘制的混合。\n\t\t\t[member Terrain3DMaterial.show_control_blend] 的别名。"
+	},
+	"Terrain3D.show_control_scale": {
+		"source": "Albedo shows the painted scale. Larger scales are more red, smaller scales are more blue. 0.5 middle grey is the default 100% scale. Alias for [member Terrain3DMaterial.show_control_scale].",
+		"translation": "反照率显示绘制的缩放值。缩放越大越偏红，越小越偏蓝。中间灰 0.5 表示默认的 100% 缩放。\n\t\t\t[member Terrain3DMaterial.show_control_scale] 的别名。"
+	},
+	"Terrain3D.show_control_texture": {
+		"source": "Albedo shows the base and overlay texture indices defined by the control map. Red pixels indicate the base texture, with brightness showing texture ids 0 to 31. Green pixels indicate the overlay texture. Yellow indicates both. Alias for [member Terrain3DMaterial.show_control_texture].",
+		"translation": "反照率显示控制图定义的基础与叠加纹理索引。红色像素表示基础纹理，亮度表示纹理 id 0 到 31。绿色像素表示叠加纹理。黄色表示两者兼有。\n\t\t\t[member Terrain3DMaterial.show_control_texture] 的别名。"
+	},
+	"Terrain3D.show_displacement_buffer": {
+		"source": "Alias for [member Terrain3DMaterial.show_displacement_buffer].",
+		"translation": "[member Terrain3DMaterial.show_displacement_buffer] 的别名。"
+	},
+	"Terrain3D.show_grey": {
+		"source": "Albedo is set to 0.2 grey. Alias for [member Terrain3DMaterial.show_grey].",
+		"translation": "反照率设为 0.2 灰。\n\t\t\t[member Terrain3DMaterial.show_grey] 的别名。"
+	},
+	"Terrain3D.show_grid": {
+		"source": "Alias for [member Terrain3DMaterial.show_region_grid]. With the mouse in the viewport you can press the hotkey to toggle visibility (default `1`).",
+		"translation": "[member Terrain3DMaterial.show_region_grid] 的别名。鼠标位于视口时可按热键（默认 1）切换可见性。"
+	},
+	"Terrain3D.show_heightmap": {
+		"source": "Albedo is a white to black gradient depending on height. The gradient is scaled to a height of 300, so above that or far below 0 will be all white or black. Alias for [member Terrain3DMaterial.show_heightmap].",
+		"translation": "反照率按高度呈现从白到黑的渐变。渐变对应 300 的高度，超过该值或远低于 0 将全白或全黑。\n\t\t\t[member Terrain3DMaterial.show_heightmap] 的别名。"
+	},
+	"Terrain3D.show_instancer_grid": {
+		"source": "Overlays the 32x32m instancer grid on the terrain, which shows how the instancer data is partitioned. Alias for [member Terrain3DMaterial.show_instancer_grid].",
+		"translation": "在地形上叠加 32x32m 的 instancer 网格，显示 instancer 数据的划分方式。\n\t\t\t[member Terrain3DMaterial.show_instancer_grid] 的别名。"
+	},
+	"Terrain3D.show_jaggedness": {
+		"source": "Highlights non-smooth areas of the terrain. Jagged peaks, troughs, or edges that are a bit rough with sharp angles between vertices. Alias for [member Terrain3DMaterial.show_jaggedness].",
+		"translation": "高亮地形中不平滑的区域：锯齿状的山峰、沟槽，或顶点之间存在锐角而略显粗糙的边缘。\n\t\t\t[member Terrain3DMaterial.show_jaggedness] 的别名。"
+	},
+	"Terrain3D.show_navigation": {
+		"source": "Displays the area designated for generating the navigation mesh. Alias for [member Terrain3DMaterial.show_navigation].",
+		"translation": "显示分配给导航网格生成的区域。\n\t\t\t[member Terrain3DMaterial.show_navigation] 的别名。"
+	},
+	"Terrain3D.show_region_grid": {
+		"source": "Overlays the region grid on the terrain. This is more accurate than the region grid gizmo for determining where the region border is when editing. With the mouse in the viewport you can press the hotkey to toggle visibility (default `1`). Alias for [member Terrain3DMaterial.show_region_grid].",
+		"translation": "在地形上叠加区域网格。确定区域边界位置时，它比区域网格 gizmo 更准确。鼠标位于视口时可按热键（默认 1）切换可见性。\n\t\t\t[member Terrain3DMaterial.show_region_grid] 的别名。"
+	},
+	"Terrain3D.show_roughmap": {
+		"source": "Albedo is set to the roughness modification map as grey scale. Middle grey, 0.5 means no roughness modification. Black would be high gloss while white is very rough. Alias for [member Terrain3DMaterial.show_roughmap].",
+		"translation": "反照率设为粗糙度修改图的灰度显示。中间灰 0.5 表示不修改粗糙度。黑色表示高光泽，白色表示非常粗糙。\n\t\t\t[member Terrain3DMaterial.show_roughmap] 的别名。"
+	},
+	"Terrain3D.show_slope": {
+		"source": "Overlays slope color on the terrain. Customize the options in the material when enabled. With the mouse in the viewport you can press the hotkey to toggle visibility (default `4`). Alias for [member Terrain3DMaterial.show_slope].",
+		"translation": "在地形上叠加坡度着色。启用后可在材质中自定义选项。鼠标位于视口时可按热键（默认 4）切换可见性。\n\t\t\t[member Terrain3DMaterial.show_slope] 的别名。"
+	},
+	"Terrain3D.show_texture_albedo": {
+		"source": "Albedo textures are shown only. Other channels are excluded. Alias for [member Terrain3DMaterial.show_texture_albedo].",
+		"translation": "仅显示反照率纹理，排除其他通道。\n\t\t\t[member Terrain3DMaterial.show_texture_albedo] 的别名。"
+	},
+	"Terrain3D.show_texture_ao": {
+		"source": "Albedo is set to the painted Ambient Occlusion textures. Alias for [member Terrain3DMaterial.show_texture_ao].",
+		"translation": "反照率设为绘制的环境光遮蔽纹理。\n\t\t\t[member Terrain3DMaterial.show_texture_ao] 的别名。"
+	},
+	"Terrain3D.show_texture_height": {
+		"source": "Albedo is set to the painted Height textures. Alias for [member Terrain3DMaterial.show_texture_height].",
+		"translation": "反照率设为绘制的高度纹理。\n\t\t\t[member Terrain3DMaterial.show_texture_height] 的别名。"
+	},
+	"Terrain3D.show_texture_normal": {
+		"source": "Albedo is set to the painted Normal textures. Alias for [member Terrain3DMaterial.show_texture_normal].",
+		"translation": "反照率设为绘制的法线纹理。\n\t\t\t[member Terrain3DMaterial.show_texture_normal] 的别名。"
+	},
+	"Terrain3D.show_texture_rough": {
+		"source": "Albedo is set to the painted Roughness textures. This is different from the roughness modification map above. Alias for [member Terrain3DMaterial.show_texture_rough].",
+		"translation": "反照率设为绘制的粗糙度纹理，与上文的粗糙度修改图不同。\n\t\t\t[member Terrain3DMaterial.show_texture_rough] 的别名。"
+	},
+	"Terrain3D.show_vertex_grid": {
+		"source": "Overlays the vertex grid on the terrain, showing where each vertex is. With the mouse in the viewport you can press the hotkey to toggle visibility (default `5`). Alias for [member Terrain3DMaterial.show_vertex_grid].",
+		"translation": "在地形上叠加顶点网格，显示每个顶点的位置。鼠标位于视口时可按热键（默认 5）切换可见性。\n\t\t\t[member Terrain3DMaterial.show_vertex_grid] 的别名。"
+	},
+	"Terrain3D.snap()": {
+		"source": "Queues the terrain mesh and collision to snap their positions to the target nodes on the next physics frame. Typically this only happens if the targets have moved sufficiently far. See [member clipmap_target] and [member collision_target].",
+		"translation": "将地形网格与碰撞的位置安排在下个物理帧吸附到目标节点。通常只有当目标移动足够远时才会发生。见 [member clipmap_target] 与 [member collision_target]。"
+	},
+	"Terrain3D.tessellation_level": {
+		"source": "Enables displacement using texture heights for additional mesh detail when set above 0. This creates up to 6 additional subdivisions of the terrain mesh below LOD0, and adds a displacement buffer configurable in the material. You can see this in wireframe mode. Set to 0 to disable displacement. See [member Terrain3DMaterial.show_displacement_buffer] and look at the Displacement Buffer debug view.",
+		"translation": "设为大于 0 时，使用纹理高度进行位移，为网格提供更多细节。这会在 LOD0 之下为地形网格额外创建最多 6 级细分，并添加一个可在材质中配置的位移缓冲。可在视口线框模式中看到。设为 0 可禁用位移。见 [member Terrain3DMaterial.show_displacement_buffer] 以及 Displacement Buffer 调试视图。"
+	},
+	"Terrain3D.version": {
+		"source": "The current version of Terrain3D.",
+		"translation": "Terrain3D 的当前版本。"
+	},
+	"Terrain3D.vertex_spacing": {
+		"source": "The distance between vertices, settable up to 100. Godot units are typically considered to be meters. This laterally scales the terrain on X and Z axes. This variable changes the global position of landscape features. A mountain peak might be at (512, 512), but with a vertex spacing of 2.0 it is now located at (1024, 1024). It retains the same height. All Terrain3D functions with a global_position expect an absolute global value. If you would normally use [method Terrain3DData.import_images] to import an image in the region at (-1024, -1024), with a vertex_spacing of 2, you'll need to import that image at (-2048, -2048) to place it in the same region. To scale heights, export the height map and reimport it with a new height scale.",
+		"translation": "顶点之间的距离，最大可设为 100。Godot 单位通常被视为米。这会在 X 和 Z 轴上横向缩放地形。\n\t\t\t此变量会改变地景要素的全局坐标。一座山峰原本可能位于 (512, 512)，当顶点间距为 2.0 时它的位置变成 (1024, 1024)，而高度保持不变。\n\t\t\t所有接收 global_position 的 Terrain3D 函数都期望绝对全局值。若通常用 [method Terrain3DData.import_images] 将图像导入到 (-1024, -1024) 处的区域，当顶点间距为 2 时，需要将该图像导入到 (-2048, -2048) 才能放入同一区域。\n\t\t\t要缩放高度，请导出高度图并以新的高度缩放重新导入。"
+	},
+	"Terrain3DAssets.AssetType.TYPE_MESH": {
+		"source": "Asset is type Terrain3DMeshAsset.",
+		"translation": "资产类型为 Terrain3DMeshAsset。"
+	},
+	"Terrain3DAssets.AssetType.TYPE_TEXTURE": {
+		"source": "Asset is type Terrain3DTextureAsset.",
+		"translation": "资产类型为 Terrain3DTextureAsset。"
+	},
+	"Terrain3DAssets.MAX_MESHES": {
+		"source": "Limit of the maximum number of meshes. Arbitrary, easily expanded.",
+		"translation": "网格数量上限。该值可任意设定，易于扩展。"
+	},
+	"Terrain3DAssets.MAX_TEXTURES": {
+		"source": "Hard coded maximum number of textures, with IDs in the range of 0-31. Cannot easily be expanded.",
+		"translation": "硬编码的纹理数量上限，ID 范围为 0-31。不易扩展。"
+	},
+	"Terrain3DAssets.clear_textures()": {
+		"source": "After textures are loaded, they are combined into a TextureArray. The originals remain in VRAM and are only used if the [Terrain3DTextureAsset] settings are changed and regenerating the TextureArrays are necessary. Use this function to clear the originals if not needed. It removes all textures from the asset list, freeing them if they are not referenced by other objects. Update will regenerate the texture arrays housing the textures drawn on the terrain. This will remove all textures and turn the terrain checkerboard. A similar [code skip-lint]clear_meshes[/code] is less useful so hasn't been included. However you can do the same thing with [code skip-lint]get_mesh_list().clear()[/code].",
+		"translation": "纹理加载后会被合并进一个 TextureArray。原始纹理仍留在显存中，仅当 [Terrain3DTextureAsset] 设置被修改、需要重新生成 TextureArray 时才会用到。若无需保留，可用此函数释放原始纹理。它会从资产列表中移除所有纹理，若这些纹理未被其他对象引用则一并释放。更新后会重新生成承载地形所绘纹理的纹理数组，这会移除所有纹理并让地形变为棋盘格。类似的 [code skip-lint]clear_meshes[/code] 用处不大，因此没有提供；不过你可以用 [code skip-lint]get_mesh_list().clear()[/code] 达到同样效果。"
+	},
+	"Terrain3DAssets.create_mesh_thumbnails()": {
+		"source": "Generates mesh asset preview thumbnails for the asset dock, stored within each mesh asset. Specify id -1 to generate all. By default, mesh thumbnails are not recreated if they already exist. Specify [code skip-lint]force[/code] to regenerate existing thumbnails.",
+		"translation": "为资产面板生成网格资产的预览缩略图，存放在各网格资产内。传入 id 为 -1 表示生成全部。默认情况下已存在的缩略图不会重建；传入 [code skip-lint]force[/code] 可强制重建。"
+	},
+	"Terrain3DAssets.get_albedo_array_rid()": {
+		"source": "Returns the resource ID of the TextureArray generated from combining all albedo and height textures.",
+		"translation": "返回由全部反照率与高度纹理合并生成的 TextureArray 的资源 ID。"
+	},
+	"Terrain3DAssets.get_mesh_asset()": {
+		"source": "Returns the specified Terrain3DMeshAsset resource.",
+		"translation": "返回指定的 Terrain3DMeshAsset 资源。"
+	},
+	"Terrain3DAssets.get_mesh_count()": {
+		"source": "Returns the number of mesh assets in the list.",
+		"translation": "返回列表中网格资产的数量。"
+	},
+	"Terrain3DAssets.get_normal_array_rid()": {
+		"source": "Returns the resource ID of the TextureArray generated from combining all normal and roughness textures.",
+		"translation": "返回由全部法线与粗糙度纹理合并生成的 TextureArray 的资源 ID。"
+	},
+	"Terrain3DAssets.get_texture_ao_light_affects()": {
+		"source": "Returns the array of ao light affects values each texture asset, indexed by asset id.",
+		"translation": "返回每个纹理资产的 AO 光照影响值数组，按资产 id 索引。"
+	},
+	"Terrain3DAssets.get_texture_ao_strengths()": {
+		"source": "Returns the array of AO strengths for each texture asset, indexed by asset id.",
+		"translation": "返回每个纹理资产的 AO 强度数组，按资产 id 索引。"
+	},
+	"Terrain3DAssets.get_texture_asset()": {
+		"source": "Returns the Terrain3DTextureAsset with the specified ID.",
+		"translation": "返回指定 ID 的 Terrain3DTextureAsset。"
+	},
+	"Terrain3DAssets.get_texture_colors()": {
+		"source": "Returns the array of albedo tints for each texture asset, indexed by asset id.",
+		"translation": "返回每个纹理资产的反照率色调数组，按资产 id 索引。"
+	},
+	"Terrain3DAssets.get_texture_count()": {
+		"source": "Returns the number of texture slots used.",
+		"translation": "返回已使用的纹理槽数量。"
+	},
+	"Terrain3DAssets.get_texture_detiles()": {
+		"source": "Returns the array of detiling values for each texture asset, indexed by asset id.",
+		"translation": "返回每个纹理资产的去平铺值数组，按资产 id 索引。"
+	},
+	"Terrain3DAssets.get_texture_displacements()": {
+		"source": "Returns the array of displacement offset and scale values for each texture asset, indexed by asset id.",
+		"translation": "返回每个纹理资产的位移偏移与缩放值数组，按资产 id 索引。"
+	},
+	"Terrain3DAssets.get_texture_normal_depths()": {
+		"source": "Returns the array of normal strengths for each texture asset, indexed by asset id.",
+		"translation": "返回每个纹理资产的法线强度数组，按资产 id 索引。"
+	},
+	"Terrain3DAssets.get_texture_roughness_mods()": {
+		"source": "Returns the array of roughness modification values for each texture asset, indexed by asset id.",
+		"translation": "返回每个纹理资产的粗糙度修改值数组，按资产 id 索引。"
+	},
+	"Terrain3DAssets.get_texture_uv_scales()": {
+		"source": "Returns the array of uv scale values for each texture asset, indexed by asset id.",
+		"translation": "返回每个纹理资产的 UV 缩放值数组，按资产 id 索引。"
+	},
+	"Terrain3DAssets.mesh_list": {
+		"source": "The list of mesh assets.",
+		"translation": "网格资产列表。"
+	},
+	"Terrain3DAssets.save()": {
+		"source": "Saves this texture list resource to disk, if saved as an external [code skip-lint].tres[/code] or [code skip-lint].res[/code] resource file. path - specifies a directory and file name to use from now on.",
+		"translation": "若该纹理列表资源已保存为外部的 [code skip-lint].tres[/code] 或 [code skip-lint].res[/code] 文件，则将其写回磁盘。path - 指定今后要使用的目录与文件名。"
+	},
+	"Terrain3DAssets.set_mesh_asset()": {
+		"source": "Assigns the Terrain3DMeshAsset to the specified ID slot. It can be null to clear the slot. See [method set_texture_asset].",
+		"translation": "将 Terrain3DMeshAsset 分配到指定 ID 槽。可为 null 以清空该槽。见 [method set_texture_asset]。"
+	},
+	"Terrain3DAssets.set_texture_asset()": {
+		"source": "Adds a Terrain3DTextureAsset at the specified ID slot. The texture can be null to clear the slot, or remove it if its the last in the list. If the specified slot is full, it will be swapped with the source texture ID, or will find the next available ID.",
+		"translation": "在指定 ID 槽添加一个 Terrain3DTextureAsset。纹理可为 null 以清空该槽；若它是列表中的最后一项，则会移除该槽。若指定槽已占用，会与源纹理 ID 互换，或寻找下一个可用 ID。"
+	},
+	"Terrain3DAssets.texture_list": {
+		"source": "The list of texture assets.",
+		"translation": "纹理资产列表。"
+	},
+	"Terrain3DAssets.update_mesh_list()": {
+		"source": "Updates the internal list of meshes used by the instancer.",
+		"translation": "更新 instancer 使用的内部网格列表。"
+	},
+	"Terrain3DAssets.update_texture_list()": {
+		"source": "Regenerates the texture arrays from the list of texture assets, which is sent to the shader.",
+		"translation": "根据纹理资产列表重新生成纹理数组，并发送给着色器。"
+	},
+	"Terrain3DCollision.CollisionMode.DISABLED": {
+		"source": "No collision shapes will be generated.",
+		"translation": "不生成任何碰撞形状。"
+	},
+	"Terrain3DCollision.CollisionMode.DYNAMIC_EDITOR": {
+		"source": "Collision shapes are generated around the camera as it moves; in the editor and in game. Enable [code skip-lint]View Gizmos[/code] in the viewport menu to see them.",
+		"translation": "碰撞形状随相机移动而围绕相机生成，在编辑器和游戏中均生效。在视口菜单中启用 [code skip-lint]View Gizmos[/code] 即可看到它们。"
+	},
+	"Terrain3DCollision.CollisionMode.DYNAMIC_GAME": {
+		"source": "Collision shapes are generated around the camera as it moves; in game only.",
+		"translation": "碰撞形状随相机移动而围绕相机生成，仅在游戏中生效。"
+	},
+	"Terrain3DCollision.CollisionMode.FULL_EDITOR": {
+		"source": "Collision shapes are generated for all regions in the editor and in game. One shape per region. This mode is necessary for some 3rd party plugins to detect the terrain using collision. Enable [code skip-lint]View Gizmos[/code] in the viewport menu to see the collision mesh.",
+		"translation": "为所有区域生成碰撞形状，在编辑器和游戏中均生效，每个区域一个形状。某些第三方插件需要此模式才能通过碰撞检测到地形。在视口菜单中启用 [code skip-lint]View Gizmos[/code] 即可看到碰撞网格。"
+	},
+	"Terrain3DCollision.CollisionMode.FULL_GAME": {
+		"source": "Collision shapes are generated for all regions in game only. One shape per region.",
+		"translation": "为所有区域生成碰撞形状，仅在游戏中生效，每个区域一个形状。"
+	},
+	"Terrain3DCollision.build()": {
+		"source": "Creates collision shapes and calls [method update] to shape them. Calls [method destroy] first, so it is safe to call this to fully rebuild collision any time.",
+		"translation": "创建碰撞形状并调用 [method update] 对其塑形。会先调用 [method destroy]，因此随时调用此方法完整重建碰撞都是安全的。"
+	},
+	"Terrain3DCollision.destroy()": {
+		"source": "Removes all collision shapes and frees any memory used.",
+		"translation": "移除所有碰撞形状并释放占用的内存。"
+	},
+	"Terrain3DCollision.get_rid()": {
+		"source": "Returns the RID of the active StaticBody.",
+		"translation": "返回当前 StaticBody 的 RID。"
+	},
+	"Terrain3DCollision.is_dynamic_mode()": {
+		"source": "Returns true if [member mode] is [code skip-lint]Dynamic / Editor[/code] or [code skip-lint]Dynamic / Game[/code].",
+		"translation": "若 [member mode] 为 [code skip-lint]Dynamic / Editor[/code] 或 [code skip-lint]Dynamic / Game[/code] 则返回 true。"
+	},
+	"Terrain3DCollision.is_editor_mode()": {
+		"source": "Returns true if [member mode] is [code skip-lint]Full / Editor[/code] or [code skip-lint]Dynamic / Editor[/code].",
+		"translation": "若 [member mode] 为 [code skip-lint]Full / Editor[/code] 或 [code skip-lint]Dynamic / Editor[/code] 则返回 true。"
+	},
+	"Terrain3DCollision.is_enabled()": {
+		"source": "Returns true if [member mode] is not [code skip-lint]Disabled[/code].",
+		"translation": "若 [member mode] 不是 [code skip-lint]Disabled[/code] 则返回 true。"
+	},
+	"Terrain3DCollision.layer": {
+		"source": "The physics layers the terrain lives on. Sets [code skip-lint]CollisionObject3D.collision_layer[/code]. Also see [member mask].",
+		"translation": "地形所处的物理层。设置 [code skip-lint]CollisionObject3D.collision_layer[/code]。另见 [member mask]。"
+	},
+	"Terrain3DCollision.mask": {
+		"source": "The physics layers the physics body scans for colliding objects. Sets [code skip-lint]CollisionObject3D.collision_mask[/code]. Also see [member layer].",
+		"translation": "物理体用于扫描碰撞对象的物理层。设置 [code skip-lint]CollisionObject3D.collision_mask[/code]。另见 [member layer]。"
+	},
+	"Terrain3DCollision.mode": {
+		"source": "The selected mode determines if collision is generated and how. See [enum CollisionMode] for details.",
+		"translation": "所选模式决定是否生成碰撞及其生成方式。详见 [enum CollisionMode]。"
+	},
+	"Terrain3DCollision.physics_material": {
+		"source": "Applies a [code skip-lint]PhysicsMaterial[/code] override to the entire terrain StaticBody. There's no ability built into Godot to change physics material parameters based on texture or any other factor. However, it might be possible to extend `PhysicsMaterial` in order to inject code into the queries. It would need references to an object position and a terrain, and then it could run [method Terrain3DData.get_texture_id] based on the position and return different physics settings per texture. That would change the settings for the entire terrain for that moment.",
+		"translation": "为整个地形的 StaticBody 应用 [code skip-lint]PhysicsMaterial[/code] 覆盖。\n\t\t\tGodot 没有内置能力根据纹理或其他因素改变物理材质参数。但可以通过扩展 PhysicsMaterial 在查询中注入代码：它需要物体位置与地形的引用，然后按位置调用 [method Terrain3DData.get_texture_id] 并为每种纹理返回不同的物理设置。该改动会在那一时刻影响整个地形的设置。"
+	},
+	"Terrain3DCollision.priority": {
+		"source": "The priority with which the physics server uses to solve collisions. The higher the priority, the lower the penetration of a colliding object. Sets [code skip-lint]CollisionObject3D.collision_priority[/code].",
+		"translation": "物理服务器解算碰撞时使用的优先级。优先级越高，碰撞物体的穿透越小。设置 [code skip-lint]CollisionObject3D.collision_priority[/code]。"
+	},
+	"Terrain3DCollision.radius": {
+		"source": "If [member mode] is Dynamic, this is the distance range within which collision shapes will be generated.",
+		"translation": "当 [member mode] 为 Dynamic 时，这是生成碰撞形状的距离范围。"
+	},
+	"Terrain3DCollision.shape_size": {
+		"source": "If [member mode] is Dynamic, this is the size of each collision shape.",
+		"translation": "当 [member mode] 为 Dynamic 时，这是每个碰撞形状的尺寸。"
+	},
+	"Terrain3DCollision.update()": {
+		"source": "- If [member mode] is Full, recalculates the specified or all existing collision shapes. Specify a [code skip-lint]region_location[/code] to update only that region, or omit it or use `Vector2i.MAX` to update all regions. If regions have been added or removed, set [code skip-lint]rebuild[/code] to true or call [method build] instead. A full update can be slow. - If [member mode] is Dynamic, repositions collision shapes around the camera and recalculates ones that moved. Set [code skip-lint]rebuild[/code] to true to recalculate all shapes within [member radius]. [code skip-lint]region_location[/code] is ignored. This is very fast, and can be updated at 60fps for little cost.",
+		"translation": "- 若 [member mode] 为 Full，重新计算指定区域或全部现有碰撞形状。传入 [code skip-lint]region_location[/code] 只更新该区域，省略或使用 `Vector2i.MAX` 则更新所有区域。若有区域被添加或移除，请将 [code skip-lint]rebuild[/code] 设为 true 或改用 [method build]。完整更新可能较慢。 - 若 [member mode] 为 Dynamic，则围绕相机重新定位碰撞形状并重算移动过的部分。将 [code skip-lint]rebuild[/code] 设为 true 可重算 [member radius] 内的所有形状。[code skip-lint]region_location[/code] 会被忽略。此操作非常快，60fps 下更新开销很小。"
+	},
+	"Terrain3DData.ExportMode.EXPORT_REGIONS": {
+		"source": "The terrain is exported as one Image per region. Filenames receive the region coordinates as a suffix, e.g. -01_03.exr",
+		"translation": "地形按区域导出，每个区域一张 Image。文件名会附加区域坐标后缀，例如 -01_03.exr。"
+	},
+	"Terrain3DData.ExportMode.EXPORT_SLICES": {
+		"source": "The terrain is exported in up to 16k slices, as many as are needed.",
+		"translation": "地形按最多 16k 的切片导出，需要多少片就导出多少片。"
+	},
+	"Terrain3DData.HeightFilter.HEIGHT_FILTER_MINIMUM": {
+		"source": "Samples (1 << lod) * 2 heights around the given coordinates and returns the lowest.",
+		"translation": "在给定坐标周围采样 (1 << lod) * 2 个高度，返回其中最低的。"
+	},
+	"Terrain3DData.HeightFilter.HEIGHT_FILTER_NEAREST": {
+		"source": "Samples the height map at the exact coordinates given.",
+		"translation": "在给定坐标处精确采样高度图。"
+	},
+	"Terrain3DData.REGION_MAP_SIZE": {
+		"source": "Hard coded number of regions on a side. The total number of regions is this squared.",
+		"translation": "硬编码的每边区域数。区域总数为该值的平方。"
+	},
+	"Terrain3DData.add_region()": {
+		"source": "Adds a region for sculpting and painting. The region should already be configured with the desired location and maps before sending to this function. Upon saving, this region will be written to a data file stored in [member Terrain3D.data_directory]. - update - regenerates the texture arrays if true. Set to false if bulk adding many regions, then true on the last one or use [method update_maps].",
+		"translation": "添加用于雕刻和绘制的区域。传入此函数前，区域应已配置好所需的位置和贴图。保存时该区域会被写入存储于 [member Terrain3D.data_directory] 的数据文件。 - update - 若为 true 则重建纹理数组。批量添加大量区域时可设为 false，最后一个设为 true，或改用 [method update_maps]。"
+	},
+	"Terrain3DData.add_region_blank()": {
+		"source": "Creates and adds a blank region at the specified location. See [method add_region].",
+		"translation": "在指定位置创建并添加一个空白区域。见 [method add_region]。"
+	},
+	"Terrain3DData.add_region_blankp()": {
+		"source": "Creates and adds a blank region at a region location encompassing the specified global position. See [method add_region].",
+		"translation": "在包含指定全局位置的区域坐标处创建并添加一个空白区域。见 [method add_region]。"
+	},
+	"Terrain3DData.calc_height_range()": {
+		"source": "Recalculates the master height range for the whole terrain by summing the height ranges of all active regions. Recursive mode does the same, but has each region recalculate heights from each heightmap pixel. See [method Terrain3DRegion.calc_height_range].",
+		"translation": "通过汇总所有活动区域的高度范围，重新计算整个地形的高度范围主值。递归模式下同样如此，但会由每个区域逐个高度图像素重新计算。见 [method Terrain3DRegion.calc_height_range]。"
+	},
+	"Terrain3DData.change_region_size()": {
+		"source": "Reslices terrain data to fit the new region size. This is a destructive process for which there is no undo. However Godot does make an undo entry, which will reslice in reverse. Files on disk are not added or removed until the scene is saved.",
+		"translation": "将地形数据重新切分以适配新的区域尺寸。这是破坏性操作且无法撤销。不过 Godot 会记录一条撤销条目，反向执行即可恢复切分。磁盘上的文件在保存场景前不会被添加或删除。"
+	},
+	"Terrain3DData.color_maps": {
+		"source": "An Array[lb]Image[rb] containing references to all of the color maps in all regions. See [member Terrain3DRegion.color_map].",
+		"translation": "Array[lb]Image[rb]，包含所有区域中全部颜色图的引用。见 [member Terrain3DRegion.color_map]。"
+	},
+	"Terrain3DData.control_maps": {
+		"source": "An Array[lb]Image[rb] containing references to all of the control maps in all regions. See [member Terrain3DRegion.control_map].",
+		"translation": "Array[lb]Image[rb]，包含所有区域中全部控制图的引用。见 [member Terrain3DRegion.control_map]。"
+	},
+	"Terrain3DData.do_for_regions()": {
+		"source": "Calls the callback function for every region within the given area. If using vertex_spacing, area values should be descaled. The callable receives: source Terrain3DRegion, source Rect2i, dest Rect2i, (bindings) You may wish to append .bind() to the callback to pass along variables. For instance internally this function is called when changing region size. We bind the destination Terrain3DRegion, then use do_for_regions to copy segments of source regions to segments of destination regions. See the code for change_region_size() for more.",
+		"translation": "对给定区域内的每个区域调用回调函数。若使用了 vertex_spacing，区域数值应做降尺度处理。回调会收到：源 Terrain3DRegion、源 Rect2i、目标 Rect2i、(绑定参数)。你可能希望给回调追加 .bind() 以传递变量。例如内部更改区域尺寸时就调用了此函数：我们先绑定目标 Terrain3DRegion，再用 do_for_regions 把源区域的片段复制到目标区域的片段。更多细节见 change_region_size() 的代码。"
+	},
+	"Terrain3DData.dump()": {
+		"source": "Calls [method Terrain3DRegion.dump] for all regions loaded, active and inactive.",
+		"translation": "对所有已加载的区域（活动与非活动）调用 [method Terrain3DRegion.dump]。"
+	},
+	"Terrain3DData.export_image()": {
+		"source": "Exports the specified map type as one of r16/raw, exr, jpg, png, webp, res, tres. R16 or exr are recommended for roundtrip external editing. R16 can be edited by Krita, however you must know the dimensions and min/max before reimporting. This information is printed to the console by this function. The global height range is used for r16 if previously calculated. Res/tres stores in Godot's native data format. Mode specifies exporting up to 16k x 16k slices or one file per region.",
+		"translation": "将指定贴图类型导出为 r16/raw、exr、jpg、png、webp、res 或 tres 之一。外部往返编辑推荐使用 r16 或 exr。r16 可用 Krita 编辑，但重新导入前必须知道尺寸以及最小/最大值，该信息会由本函数打印到控制台。若之前计算过全局高度范围，r16 会使用它。Res/tres 以 Godot 原生数据格式存储。Mode 用于指定导出为最多 16k 的切片，或每个区域一个文件。"
+	},
+	"Terrain3DData.get_color()": {
+		"source": "Returns the associated pixel on the color map at the requested position. See [method get_pixel]. Returns [code skip-lint]Color(NAN, NAN, NAN, NAN)[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在颜色图上对应的像素。见 [method get_pixel]。若位置在已定义区域之外，返回 [code skip-lint]Color(NAN, NAN, NAN, NAN)[/code]。"
+	},
+	"Terrain3DData.get_color_maps_rid()": {
+		"source": "Returns the resource ID of the generated color map Texture Array sent to the shader. Uses the active color map. See [method Terrain3DRegion.get_active_color_map]. You can use this RID with the RenderingServer to set it as a shader parameter for a sampler2DArray uniform in your own shader. See [url=https://terrain3d.readthedocs.io/en/stable/docs/tips.html#using-the-generated-height-map-in-other-shaders]Tips[/url] for an example.",
+		"translation": "返回发送给着色器的颜色图纹理数组的资源 ID，使用当前活动的颜色图。见 [method Terrain3DRegion.get_active_color_map]。你可以将其与 RenderingServer 配合，在你自己的着色器中设为 sampler2DArray uniform 的参数。示例见 [url=https://terrain3d.readthedocs.io/en/stable/docs/tips.html#using-the-generated-height-map-in-other-shaders]Tips[/url]。"
+	},
+	"Terrain3DData.get_control()": {
+		"source": "Returns the associated pixel on the control map at the requested position. Returns [code skip-lint]4,294,967,295[/code] aka [code skip-lint]UINT32_MAX[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在控制图上对应的像素。若位置在已定义区域之外，返回 [code skip-lint]4,294,967,295[/code] 即 [code skip-lint]UINT32_MAX[/code]。"
+	},
+	"Terrain3DData.get_control_angle()": {
+		"source": "Returns the angle, aka uv rotation, on the control map at the requested position. Values are fixed to 22.5 degree intervals, for a maximum of 16 angles. 360 / 16 = 22.5. Returns [code skip-lint]NAN[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在控制图上的角度（即 UV 旋转）。取值固定为 22.5 度间隔，最多 16 个角度（360 / 16 = 22.5）。若位置在已定义区域之外，返回 [code skip-lint]NAN[/code]。"
+	},
+	"Terrain3DData.get_control_auto()": {
+		"source": "Returns whether the autoshader is enabled on the control map at the requested position. Returns [code skip-lint]false[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在控制图上是否启用了自动着色器。若位置在已定义区域之外，返回 [code skip-lint]false[/code]。"
+	},
+	"Terrain3DData.get_control_base_id()": {
+		"source": "Returns the base texture ID on the control map at the requested position. Values are 0 - 31, which matches the ID of the texture asset in the asset dock. Returns [code skip-lint]4,294,967,295[/code] aka [code skip-lint]UINT32_MAX[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在控制图上的基础纹理 ID。取值 0 - 31，对应资产面板中纹理资产的 ID。若位置在已定义区域之外，返回 [code skip-lint]4,294,967,295[/code] 即 [code skip-lint]UINT32_MAX[/code]。"
+	},
+	"Terrain3DData.get_control_blend()": {
+		"source": "Returns the blend value between the base texture ID and the overlay texture ID. The value is clamped between 0.0 - 1.0 where 0.0 shows only the base texture, and 1.0 shows only the overlay texture. Returns [code skip-lint]NAN[/code] if the position is outside of defined regions.",
+		"translation": "返回基础纹理 ID 与叠加纹理 ID 之间的混合值。数值被限制在 0.0 - 1.0，0.0 表示只显示基础纹理，1.0 表示只显示叠加纹理。若位置在已定义区域之外，返回 [code skip-lint]NAN[/code]。"
+	},
+	"Terrain3DData.get_control_hole()": {
+		"source": "Returns whether there is a hole on the control map at the requested position. Returns [code skip-lint]false[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在控制图上是否为洞。若位置在已定义区域之外，返回 [code skip-lint]false[/code]。"
+	},
+	"Terrain3DData.get_control_maps_rid()": {
+		"source": "Returns the resource ID of the generated control map Texture Array sent to the shader. You can use this RID with the RenderingServer to set it as a shader parameter for a sampler2DArray uniform in your own shader. See [url=https://terrain3d.readthedocs.io/en/stable/docs/tips.html#using-the-generated-height-map-in-other-shaders]Tips[/url] for an example.",
+		"translation": "返回发送给着色器的控制图纹理数组的资源 ID。你可以将其与 RenderingServer 配合，在你自己的着色器中设为 sampler2DArray uniform 的参数。示例见 [url=https://terrain3d.readthedocs.io/en/stable/docs/tips.html#using-the-generated-height-map-in-other-shaders]Tips[/url]。"
+	},
+	"Terrain3DData.get_control_navigation()": {
+		"source": "Returns whether navigation is enabled on the control map at the requested position. Returns [code skip-lint]false[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在控制图上是否启用了导航。若位置在已定义区域之外，返回 [code skip-lint]false[/code]。"
+	},
+	"Terrain3DData.get_control_overlay_id()": {
+		"source": "Returns the overlay texture ID on the control map at the requested position. Values are 0 - 31, which matches the ID of the texture asset in the asset dock. Returns [code skip-lint]4,294,967,295[/code] aka [code skip-lint]UINT32_MAX[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在控制图上的叠加纹理 ID。取值 0 - 31，对应资产面板中纹理资产的 ID。若位置在已定义区域之外，返回 [code skip-lint]4,294,967,295[/code] 即 [code skip-lint]UINT32_MAX[/code]。"
+	},
+	"Terrain3DData.get_control_scale()": {
+		"source": "Returns the uv scale on the control map at the requested position. The value is rounded to the nearest 20% difference from 100%, ranging between -60% to +80%. Eg. +20% or -40%. Returns [code skip-lint]NAN[/code] if the position is outside of defined regions.",
+		"translation": "返回请求位置在控制图上的 UV 缩放。数值按相对 100% 的 20% 档位取整，范围 -60% 至 +80%，例如 +20% 或 -40%。若位置在已定义区域之外，返回 [code skip-lint]NAN[/code]。"
+	},
+	"Terrain3DData.get_height()": {
+		"source": "Returns the height value on the heightmap at the specified position. Though this returns the data in the region, this is may not be the apparent ground level. See [method get_surface_height].",
+		"translation": "返回指定位置在高度图上的高度值。虽然返回的是区域内的数据，但这可能并不是实际可见的地面高度。见 [method get_surface_height]。"
+	},
+	"Terrain3DData.get_height_maps_rid()": {
+		"source": "Returns the resource ID of the generated height map texture array sent to the shader. You can use this RID with the RenderingServer to set it as a shader parameter for a sampler2DArray uniform in your own shader. See [url=https://terrain3d.readthedocs.io/en/stable/docs/tips.html#using-the-generated-height-map-in-other-shaders]Tips[/url] for an example.",
+		"translation": "返回发送给着色器的高度图纹理数组的资源 ID。你可以将其与 RenderingServer 配合，在你自己的着色器中设为 sampler2DArray uniform 的参数。示例见 [url=https://terrain3d.readthedocs.io/en/stable/docs/tips.html#using-the-generated-height-map-in-other-shaders]Tips[/url]。"
+	},
+	"Terrain3DData.get_height_range()": {
+		"source": "Returns the highest and lowest heights for the sculpted terrain used to set the world AABB. See [method calc_height_range]. Any [member Terrain3DMaterial.world_background] used that extends the mesh outside of this range will not change this variable. You need to set [member Terrain3D.cull_margin] or the renderer will clip meshes.",
+		"translation": "返回用于设置世界 AABB 的已雕刻地形最高与最低高度。见 [method calc_height_range]。任何使网格超出此范围的 [member Terrain3DMaterial.world_background] 都不会改变该变量，你需要设置 [member Terrain3D.cull_margin]，否则渲染器会裁掉网格。"
+	},
+	"Terrain3DData.get_maps()": {
+		"source": "Returns an Array of Images from all regions of the specified map type.",
+		"translation": "返回指定贴图类型下所有区域的 Image 数组。"
+	},
+	"Terrain3DData.get_mesh_vertex()": {
+		"source": "Returns the position of a terrain vertex at a certain LOD. If the position is outside of defined regions or there is a hole, it returns [code skip-lint]NAN[/code] in the vector's Y coordinate. [code skip-lint]lod[/code] - Determines how many heights around the given global position will be sampled. Range 0 - 8. [code skip-lint]filter[/code] - Specifies how samples are filtered. See [enum HeightFilter]. [code skip-lint]global_position[/code] - X and Z coordinates of the vertex. Heights will be sampled around these coordinates.",
+		"translation": "返回某个 LOD 下地形顶点的位置。若位置在已定义区域之外或该处有洞，返回向量的 Y 分量为 [code skip-lint]NAN[/code]。[code skip-lint]lod[/code] - 决定在给定全局位置周围采样多少个高度，范围 0 - 8。[code skip-lint]filter[/code] - 指定采样如何过滤，见 [enum HeightFilter]。[code skip-lint]global_position[/code] - 顶点的 X 与 Z 坐标，高度将围绕这些坐标采样。"
+	},
+	"Terrain3DData.get_normal()": {
+		"source": "Returns the terrain normal at the specified position. This function calls [method get_surface_height] 3 times. Returns [code skip-lint]Vector3(NAN, NAN, NAN)[/code] if the requested position is a hole or outside of defined regions.",
+		"translation": "返回指定位置的地形法线。此函数会调用 [method get_surface_height] 三次。若请求位置是洞或在已定义区域之外，返回 [code skip-lint]Vector3(NAN, NAN, NAN)[/code]。"
+	},
+	"Terrain3DData.get_pixel()": {
+		"source": "Returns the pixel for the map type associated with the specified position. Global position is descaled and floored to find the vertex grid coordinates. Returns [code skip-lint]Color(NAN, NAN, NAN, NAN)[/code] if the position is outside of defined regions. Note: If using [member Terrain3D.color_compress_mode], Godot [code skip-lint]Image.set_pixel()[/code] and [code skip-lint]get_pixel()[/code] do not work on compressed images and will print errors at runtime.",
+		"translation": "返回指定位置在对应贴图类型上的像素。全局位置会被降尺度并向下取整以得到顶点网格坐标。若位置在已定义区域之外，返回 [code skip-lint]Color(NAN, NAN, NAN, NAN)[/code]。注意：若使用了 [member Terrain3D.color_compress_mode]，Godot 的 [code skip-lint]Image.set_pixel()[/code] 与 [code skip-lint]get_pixel()[/code] 在压缩图像上无法工作，运行时将打印错误。"
+	},
+	"Terrain3DData.get_region()": {
+		"source": "Return the [Terrain3DRegion] at the specified location. This will return inactive regions marked for deletion. Check with [member Terrain3DRegion.deleted].",
+		"translation": "返回指定位置的 [Terrain3DRegion]。也会返回被标记为待删除的非活动区域，请用 [member Terrain3DRegion.deleted] 检查。"
+	},
+	"Terrain3DData.get_region_count()": {
+		"source": "Returns the number of active regions; those not marked for deletion.",
+		"translation": "返回活动区域的数量，即未被标记为删除的区域。"
+	},
+	"Terrain3DData.get_region_id()": {
+		"source": "Returns -1 if no region or out of bounds at the given location, otherwise returns the current region id. The region_id is the index into the TextureArrays sent to the shader, and can change at any time. Gamedevs should generally index regions by location. However, this function is useful to determine if the location is a valid region.",
+		"translation": "若给定位置没有区域或超出范围则返回 -1，否则返回当前区域 id。region_id 是发送给着色器的纹理数组下标，可能随时变化。游戏开发者一般应按位置索引区域；不过此函数可用于判断某位置是否为有效区域。"
+	},
+	"Terrain3DData.get_region_idp()": {
+		"source": "Returns the region id at a global position. See [method get_region_id].",
+		"translation": "返回某全局位置处的区域 id。见 [method get_region_id]。"
+	},
+	"Terrain3DData.get_region_location()": {
+		"source": "Returns the region location coordinates for the given global position. Calculates [code skip-lint]floori(world_to_vgrid(global_position) / region size))[/code]. It does no data verification. See [method get_region_map_index] for bounds checking, [method has_region] for checking if it exists, and [method world_to_vgrid].",
+		"translation": "返回给定全局位置对应的区域坐标。计算方式为 [code skip-lint]floori(world_to_vgrid(global_position) / region size))[/code]，不做任何数据校验。边界检查见 [method get_region_map_index]，是否存在见 [method has_region]，坐标换算见 [method world_to_vgrid]。"
+	},
+	"Terrain3DData.get_region_map()": {
+		"source": "Returns a fully populated 32 x 32 array. The array location contains the region id + 1, or 0, which means no region. See [method get_region_map_index].",
+		"translation": "返回一个完整填充的 32 x 32 数组。数组单元内容为区域 id + 1，或 0 表示没有区域。见 [method get_region_map_index]。"
+	},
+	"Terrain3DData.get_region_map_index()": {
+		"source": "Given a region location, returns the index into the region map array. See [method get_region_map]. You can use this function to quickly determine if a location is within the greater world bounds (-16,-16) to (15, 15). It returns -1 if not.",
+		"translation": "给定区域坐标，返回其在区域图数组中的下标。见 [method get_region_map]。可用它快速判断某坐标是否位于世界边界 (-16,-16) 到 (15, 15) 之内，越界返回 -1。"
+	},
+	"Terrain3DData.get_regionp()": {
+		"source": "Returns the region at the specified global position. This will return inactive regions marked for deletion. Check with [member Terrain3DRegion.deleted].",
+		"translation": "返回指定全局位置处的区域。也会返回被标记为待删除的非活动区域，请用 [member Terrain3DRegion.deleted] 检查。"
+	},
+	"Terrain3DData.get_regions_active()": {
+		"source": "Returns an array of active regions not marked for deletion. Each region knows its own location. See [member Terrain3DRegion.location]. - copy - returns a shallow copy of the regions; region map references are copied. - deep - returns a deep copy of the regions; region maps are full duplicates.",
+		"translation": "返回未被标记为删除的活动区域数组。每个区域都记录自己的坐标，见 [member Terrain3DRegion.location]。- copy - 返回区域的浅拷贝，区域贴图引用会被复制。- deep - 返回区域的深拷贝，区域贴图为完整副本。"
+	},
+	"Terrain3DData.get_regions_all()": {
+		"source": "Returns all regions in a dictionary indexed by region location. Some regions may be marked for deletion.",
+		"translation": "返回以区域坐标为索引的字典，包含所有区域。部分区域可能已被标记为待删除。"
+	},
+	"Terrain3DData.get_roughness()": {
+		"source": "Returns the roughness modifier (wetness) on the color map alpha channel associated with the specified position. See [method get_pixel]. Returns [code skip-lint]Color(NAN, NAN, NAN, NAN)[/code] if the position is outside of defined regions.",
+		"translation": "返回指定位置在颜色图 alpha 通道上的粗糙度修改值（湿润度）。见 [method get_pixel]。若位置在已定义区域之外，返回 [code skip-lint]Color(NAN, NAN, NAN, NAN)[/code]。"
+	},
+	"Terrain3DData.get_surface_height()": {
+		"source": "Returns the rendered height at the requested global position. This method starts with the raw height in the region data returned by [method get_height]. It then mixes in the [code skip-lint]ground_level[/code] and [code skip-lint]region_blend[/code] values from the material if they exist. Next, if global_position is very close to a vertex the value is returned. Otherwise, this is repeated 3 more times and the final height value is interpolated. Thus it's 4x faster to snap your vertex to [member Terrain3D.vertex_spacing] before calling it. This function is used for collision, navigation baking, and instancer placement. Returns [code skip-lint]NAN[/code] if the requested position is a hole or outside of defined regions. Also see [method Terrain3D.get_raycast_result] and [method Terrain3D.get_intersection] for alternative functions.",
+		"translation": "返回请求全局位置处的渲染高度。此方法先取 [method get_height] 返回的区域原始高度，再混入材质中的 [code skip-lint]ground_level[/code] 与 [code skip-lint]region_blend[/code]（若存在）。接着，若 global_position 非常接近某个顶点则直接返回该值；否则重复 3 次并对最终高度插值。因此在调用前将顶点吸附到 [member Terrain3D.vertex_spacing] 可快 4 倍。此函数用于碰撞、导航烘焙与 instancer 放置。若请求位置是洞或在已定义区域之外，返回 [code skip-lint]NAN[/code]。其他可选函数见 [method Terrain3D.get_raycast_result] 与 [method Terrain3D.get_intersection]。"
+	},
+	"Terrain3DData.get_texture_id()": {
+		"source": "Returns [code skip-lint]Vector3(base texture id, overlay id, blend value)[/code]. Returns [code skip-lint]Vector3(NAN, NAN, NAN)[/code] if the position is a hole or outside of defined regions. This is often used for playing sounds on footsteps. It's up to the gamedev to determine which is visually apparent based on shader settings. Due to blending, it won't be pixel perfect. Try having your player controller print this value while walking around to see how the blending values look. Perhaps you'll find that the overlay texture is visible starting at a blend value of .3 to .5, otherwise the base is visible. You can also observe the control blend debug view with [member Terrain3DMaterial.show_control_blend]. Observing how this is done in The Witcher 3, there are only about 6 sounds used (snow, foliage, dirt, gravel, rock, wood), and except for wood, they are not pixel perfect. Wood is easy to do by detecting if the player is walking on wood meshes. The other 5 sounds are played when the player is in an area where the textures are blending. So it might play rock while over a dirt area. This shows pixel perfect accuracy is not important. It will still provide a seamless audio visual experience.",
+		"translation": "返回 [code skip-lint]Vector3(基础纹理 id, 叠加 id, 混合值)[/code]。若位置是洞或在已定义区域之外，返回 [code skip-lint]Vector3(NAN, NAN, NAN)[/code]。这常用于播放脚步声。具体哪个纹理在视觉上可见取决于着色器设置，需由开发者自行判断，由于混合的存在它不会是像素级精确的。可以让你的玩家控制器在行走时打印此值，观察混合值的表现。你或许会发现叠加纹理大致在混合值 .3 到 .5 时开始可见，否则显示基础纹理。也可以开启 [member Terrain3DMaterial.show_control_blend] 调试视图观察。参考《巫师 3》的做法：它只用了约 6 种音效（雪地、植被、泥土、碎石、岩石、木质），除木质外都不是像素级精确。木质可通过检测玩家是否踩在木质网格上来实现。其余 5 种在纹理混合区域播放，因此可能踩在泥土上却播放岩石声。这说明像素级精确并不重要，仍然能提供无缝的视听体验。"
+	},
+	"Terrain3DData.has_region()": {
+		"source": "Returns true if the specified region location has an active region.",
+		"translation": "若指定区域坐标处存在活动区域则返回 true。"
+	},
+	"Terrain3DData.has_regionp()": {
+		"source": "Returns true if the specified global position has an active region.",
+		"translation": "若指定全局位置处存在活动区域则返回 true。"
+	},
+	"Terrain3DData.height_maps": {
+		"source": "An Array[lb]Image[rb] containing references to all of the height maps in all regions. See [member Terrain3DRegion.height_map].",
+		"translation": "Array[lb]Image[rb]，包含所有区域中全部高度图的引用。见 [member Terrain3DRegion.height_map]。"
+	},
+	"Terrain3DData.import_images()": {
+		"source": "Imports an Image set (Height, Control, Color) into this resource. It does NOT normalize values to 0-1. You must do that using get_min_max() and adjusting scale and offset. [code skip-lint]images[/code] - MapType.TYPE_MAX sized array of Images for Height, Control, Color. Images can be blank or null. [code skip-lint]global_position[/code] - X,0,Z position on the region map. Valid range is [member Terrain3D.vertex_spacing] * [member Terrain3D.region_size] * (+/-16, +/-16). [code skip-lint]offset[/code] - Add this factor to all height values, can be negative. [code skip-lint]scale[/code] - Scale all height values by this factor (applied after offset).",
+		"translation": "将一组 Image（高度、控制、颜色）导入此资源。此函数不会把数值归一化到 0-1，你需要用 get_min_max() 并调整 scale 与 offset 来完成。[code skip-lint]images[/code] - 长度为 MapType.TYPE_MAX 的 Image 数组，依次为高度、控制、颜色；图像可以为空白或 null。[code skip-lint]global_position[/code] - 区域图上的 X,0,Z 位置，有效范围为 [member Terrain3D.vertex_spacing] * [member Terrain3D.region_size] * (+/-16, +/-16)。[code skip-lint]offset[/code] - 为所有高度值加上该量，可为负数。[code skip-lint]scale[/code] - 用该系数缩放所有高度值（在 offset 之后应用）。"
+	},
+	"Terrain3DData.is_in_slope()": {
+		"source": "Returns true if the slope of the terrain at the given position is within the slope range. If normal is provided it will use that instead of querying the terrain.",
+		"translation": "若给定位置处地形的坡度落在坡度范围内则返回 true。若提供了 normal 则会用它代替查询地形。"
+	},
+	"Terrain3DData.is_region_deleted()": {
+		"source": "Returns true if the region at the location exists and is marked as deleted. Syntactic sugar for [member Terrain3DRegion.deleted].",
+		"translation": "若该坐标处区域存在且被标记为已删除则返回 true。这是 [member Terrain3DRegion.deleted] 的语法糖。"
+	},
+	"Terrain3DData.is_region_modified()": {
+		"source": "Returns true if the region at the location exists and is marked as modified. Syntactic sugar for [member Terrain3DRegion.modified].",
+		"translation": "若该坐标处区域存在且被标记为已修改则返回 true。这是 [member Terrain3DRegion.modified] 的语法糖。"
+	},
+	"Terrain3DData.layered_to_image()": {
+		"source": "Returns an Image of the given map type that contains all regions in one large image. Bounds allows restricting the total world space, as the largest supported Image size is 16,384 x 16,384. Disregard vertex_spacing and use descaled bounds. If the world has multiple data islands with empty regions in between, this function will return an Image large enough to encompass all of the used regions, with blank areas in between the regions.",
+		"translation": "返回指定贴图类型的 Image，其中包含所有区域合成的一张大图。bounds 可用于限制总的世界范围，因为受支持的 Image 最大尺寸为 16,384 x 16,384。请忽略 vertex_spacing 并使用降尺度后的边界。若世界中存在多个数据岛且中间为空白区域，此函数返回的 Image 会足够大以涵盖所有已使用的区域，区域之间为空白。"
+	},
+	"Terrain3DData.load_directory()": {
+		"source": "Loads all of the Terrain3DRegion files found in the specified directory. Then it rebuilds all map arrays.",
+		"translation": "加载指定目录中所有的 Terrain3DRegion 文件，然后重建全部贴图数组。"
+	},
+	"Terrain3DData.load_region()": {
+		"source": "Loads the specified region location file. - update - rebuild maps if true.",
+		"translation": "加载指定区域位置的区域文件。- update - 若为 true 则重建贴图。"
+	},
+	"Terrain3DData.region_locations": {
+		"source": "The array of all active region locations; those not marked for deletion.",
+		"translation": "所有活动区域位置的数组，即未被标记为删除的那些。"
+	},
+	"Terrain3DData.remove_region()": {
+		"source": "Marks the specified region as deleted. This deactivates it so it won't render it on screen once maps are updated, unless marked not deleted. The file will be deleted from disk upon saving.",
+		"translation": "将指定区域标记为已删除。这会使其失活，更新贴图后不再渲染，除非取消删除标记。保存时该文件会从磁盘删除。"
+	},
+	"Terrain3DData.remove_regionl()": {
+		"source": "Removes the region at the specified location. See [method remove_region].",
+		"translation": "移除指定位置的区域。见 [method remove_region]。"
+	},
+	"Terrain3DData.remove_regionp()": {
+		"source": "Removes the region at the specified global_position. See [method remove_region].",
+		"translation": "移除指定 global_position 处的区域。见 [method remove_region]。"
+	},
+	"Terrain3DData.save_directory()": {
+		"source": "This saves all active regions into the specified directory.",
+		"translation": "将所有活动区域保存到指定目录。"
+	},
+	"Terrain3DData.save_region()": {
+		"source": "Saves the specified active region to the directory. See [method Terrain3DRegion.save]. - region_location - the region to save. - 16_bit - converts the edited 32-bit heightmap to 16-bit. This is a lossy operation. - color_compression_mode - compresses the color map with the selected mode.",
+		"translation": "将指定活动区域保存到目录中。见 [method Terrain3DRegion.save]。- region_location - 要保存的区域。- 16_bit - 将编辑用的 32 位高度图转换为 16 位，此操作有损。- color_compression_mode - 用所选模式压缩颜色图。"
+	},
+	"Terrain3DData.set_color()": {
+		"source": "Sets the color on the color map pixel associated with the specified position. See [method set_pixel] for important information.",
+		"translation": "设置指定位置对应颜色图像素上的颜色。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control()": {
+		"source": "Sets the value on the control map pixel associated with the specified position. See [method set_pixel] for important information.",
+		"translation": "设置指定位置对应控制图像素上的值。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control_angle()": {
+		"source": "Sets the angle, aka uv rotation, on the control map at the requested position. Values are rounded to the nearest 22.5 degree interval, for a maximum of 16 angles. 360 / 16 = 22.5. See [method set_pixel] for important information.",
+		"translation": "设置请求位置在控制图上的角度（即 UV 旋转）。数值会四舍五入到最近的 22.5 度间隔，最多 16 个角度（360 / 16 = 22.5）。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control_auto()": {
+		"source": "Sets if the material should render the autoshader or manual texturing on the control map at the requested position. See [method set_pixel] for important information.",
+		"translation": "设置请求位置在控制图上应由材质渲染自动着色器还是手动贴图。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control_base_id()": {
+		"source": "Sets the base texture ID on the control map at the requested position. Values are clamped to 0 - 31, matching the ID of the texture asset in the asset dock. See [method set_pixel] for important information.",
+		"translation": "设置请求位置在控制图上的基础纹理 ID。数值被限制在 0 - 31，对应资产面板中纹理资产的 ID。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control_blend()": {
+		"source": "Sets the blend value between the base texture ID, and the overlay texture ID. The value is clamped between 0.0 - 1.0 where 0.0 shows only the base texture, and 1.0 shows only the overlay texture. See [method set_pixel] for important information.",
+		"translation": "设置基础纹理 ID 与叠加纹理 ID 之间的混合值。数值被限制在 0.0 - 1.0，0.0 表示只显示基础纹理，1.0 表示只显示叠加纹理。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control_hole()": {
+		"source": "Sets if a hole should be rendered on the control map at the requested position. See [method set_pixel] for important information.",
+		"translation": "设置请求位置在控制图上是否应渲染为洞。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control_navigation()": {
+		"source": "Sets if navigation generation is enabled on the control map at the requested position. See [method set_pixel] for important information.",
+		"translation": "设置请求位置在控制图上是否启用导航生成。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control_overlay_id()": {
+		"source": "Sets the overlay texture ID on the control map at the requested position. Values are clamped to 0 - 31, matching the ID of the texture asset in the asset dock. See [method set_pixel] for important information.",
+		"translation": "设置请求位置在控制图上的叠加纹理 ID。数值被限制在 0 - 31，对应资产面板中纹理资产的 ID。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_control_scale()": {
+		"source": "Sets the uv scale on the control map at the requested position. The value is rounded to the nearest 20% difference from 100%, ranging between -60% to +80%. See [method set_pixel] for important information.",
+		"translation": "设置请求位置在控制图上的 UV 缩放。数值按相对 100% 的 20% 档位取整，范围 -60% 至 +80%。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.set_height()": {
+		"source": "Sets the height value on the heightmap at the specified position. See [method set_pixel] for important information. Also see [method get_height].",
+		"translation": "设置指定位置在高度图上的高度值。重要说明见 [method set_pixel]。另见 [method get_height]。"
+	},
+	"Terrain3DData.set_pixel()": {
+		"source": "Sets the pixel for the map type associated with the specified position. Global position is descaled and floored to find the vertex grid coordinates. This method is fine for setting a few pixels, but if you wish to modify thousands of pixels quickly, you should get the region and use [method Terrain3DRegion.get_map], then edit the images directly. See Technical Tips. After setting pixels you need to call [method update_maps]. You may also need to regenerate collision if you don't have dynamic collision enabled. Note: If using [member Terrain3D.color_compress_mode], Godot [code skip-lint]Image.set_pixel()[/code] and [code skip-lint]get_pixel()[/code] do not work on compressed images and will print errors at runtime.",
+		"translation": "设置指定位置对应贴图类型上的像素。全局位置会被降尺度并向下取整以得到顶点网格坐标。此方法适合设置少量像素；若想快速修改成千上万个像素，应获取区域并使用 [method Terrain3DRegion.get_map]，然后直接编辑图像。见「技术提示」。设置像素后需要调用 [method update_maps]。若未启用动态碰撞，可能还需要重建碰撞。注意：若使用了 [member Terrain3D.color_compress_mode]，Godot 的 [code skip-lint]Image.set_pixel()[/code] 与 [code skip-lint]get_pixel()[/code] 在压缩图像上无法工作，运行时将打印错误。"
+	},
+	"Terrain3DData.set_region_deleted()": {
+		"source": "Marks a region as deleted. It will stop displaying when maps are updated. The file will be removed on save.",
+		"translation": "将区域标记为已删除。更新贴图后它将停止显示，文件会在保存时移除。"
+	},
+	"Terrain3DData.set_region_modified()": {
+		"source": "Sets the region as modified. It will be written to disk when saved. Syntactic sugar for [member Terrain3DRegion.modified].",
+		"translation": "将区域设为已修改，保存时会写入磁盘。这是 [member Terrain3DRegion.modified] 的语法糖。"
+	},
+	"Terrain3DData.set_roughness()": {
+		"source": "Sets the roughness modifier (wetness) on the color map alpha channel associated with the specified position. See [method set_pixel] for important information.",
+		"translation": "设置指定位置在颜色图 alpha 通道上的粗糙度修改值（湿润度）。重要说明见 [method set_pixel]。"
+	},
+	"Terrain3DData.update_maps()": {
+		"source": "Regenerates the region map and the TextureArrays that combine the requested map types. This function needs to be called after editing any of the maps. By default, this function rebuilds all maps for all regions. - map_type - Regenerate only maps of this type. - all_regions - Regenerate all regions if true, otherwise only those marked with [member Terrain3DRegion.edited]. - generate_mipmaps - Regenerate mipmaps if map_type is color or all (max), for the regions specified above. This can also be done on individual regions before calling this function with [code skip-lint]region.get_color_map().generate_mipmaps()[/code]. For frequent editing, rather than enabling all_regions, it is more optimal to only update changed regions as follows: [codeblock] terrain.data.set_height(global_position, 10.0) var region:Terrain3DRegion = terrain.data.get_regionp(global_position) region.set_edited(true) terrain.data.update_maps(Terrain3DRegion.TYPE_HEIGHT, false) region.set_edited(false) [/codeblock]",
+		"translation": "重建区域图以及按请求的贴图类型组合的纹理数组。编辑任何贴图后都需要调用此函数。默认情况下，该函数会重建所有区域的所有贴图。- map_type - 只重建该类型的贴图。- all_regions - 若为 true 则重建所有区域，否则只重建标记了 [member Terrain3DRegion.edited] 的区域。- generate_mipmaps - 若 map_type 为颜色或全部（max），则为上述区域重建 mipmap。也可以在调用此函数前，对单个区域执行 [code skip-lint]region.get_color_map().generate_mipmaps()[/code]。频繁编辑时，不要启用 all_regions，只更新变更的区域更高效：[codeblock] terrain.data.set_height(global_position, 10.0) var region:Terrain3DRegion = terrain.data.get_regionp(global_position) region.set_edited(true) terrain.data.update_maps(Terrain3DRegion.TYPE_HEIGHT, false) region.set_edited(false) [/codeblock]"
+	},
+	"Terrain3DData.vgrid_to_pixelv()": {
+		"source": "Returns the Image map pixel position for the given descaled vertex grid coordinates. Calculates [code skip-lint]posmod(vgrid, region_size)[/code].",
+		"translation": "返回给定（已降尺度的）顶点网格坐标对应的 Image 贴图像素位置。计算方式为 [code skip-lint]posmod(vgrid, region_size)[/code]。"
+	},
+	"Terrain3DData.world_to_pixelv()": {
+		"source": "Returns the Image map pixel position for the given global position. Calculates [code skip-lint]vgrid_to_pixelv(world_to_vgrid(global_position))[/code]. See [method vgrid_to_pixelv] and [method world_to_vgrid].",
+		"translation": "返回给定全局位置对应的 Image 贴图像素位置。计算方式为 [code skip-lint]vgrid_to_pixelv(world_to_vgrid(global_position))[/code]。见 [method vgrid_to_pixelv] 与 [method world_to_vgrid]。"
+	},
+	"Terrain3DData.world_to_vgrid()": {
+		"source": "Returns the descaled vertex grid for the given global position. Calculates [code skip-lint]floor(global_position / vertex_spacing)[/code].",
+		"translation": "返回给定全局位置对应的降尺度顶点网格坐标。计算方式为 [code skip-lint]floor(global_position / vertex_spacing)[/code]。"
+	},
+	"Terrain3DEditor.Operation.ADD": {
+		"source": "Additive operations.",
+		"translation": "相加操作。"
+	},
+	"Terrain3DEditor.Operation.AVERAGE": {
+		"source": "Averaging operations.",
+		"translation": "平均操作。"
+	},
+	"Terrain3DEditor.Operation.GRADIENT": {
+		"source": "Gradient operations.",
+		"translation": "渐变操作。"
+	},
+	"Terrain3DEditor.Operation.OP_MAX": {
+		"source": "The number of elements in this enum.",
+		"translation": "此枚举的元素数量。"
+	},
+	"Terrain3DEditor.Operation.REPLACE": {
+		"source": "Replacing operations.",
+		"translation": "替换操作。"
+	},
+	"Terrain3DEditor.Operation.SUBTRACT": {
+		"source": "Subtractive operations.",
+		"translation": "相减操作。"
+	},
+	"Terrain3DEditor.Tool.ANGLE": {
+		"source": "Paint textures rotated by an angle.",
+		"translation": "按角度旋转绘制纹理。"
+	},
+	"Terrain3DEditor.Tool.AUTOSHADER": {
+		"source": "Paint where the shader automatically textures.",
+		"translation": "绘制由着色器自动贴图的区域。"
+	},
+	"Terrain3DEditor.Tool.COLOR": {
+		"source": "Paint on the color map.",
+		"translation": "在颜色图上绘制。"
+	},
+	"Terrain3DEditor.Tool.HEIGHT": {
+		"source": "Sculpt heights.",
+		"translation": "雕刻高度。"
+	},
+	"Terrain3DEditor.Tool.HOLES": {
+		"source": "Paint where vertices will be invalidated to leave holes.",
+		"translation": "绘制将顶点置为无效以留下洞的区域。"
+	},
+	"Terrain3DEditor.Tool.INSTANCER": {
+		"source": "Paint MultiMesh instances on the ground.",
+		"translation": "在地面上绘制 MultiMesh 实例。"
+	},
+	"Terrain3DEditor.Tool.NAVIGATION": {
+		"source": "Paint where navigation will be generated.",
+		"translation": "绘制将生成导航的区域。"
+	},
+	"Terrain3DEditor.Tool.REGION": {
+		"source": "Add/remove regions.",
+		"translation": "添加/移除区域。"
+	},
+	"Terrain3DEditor.Tool.ROUGHNESS": {
+		"source": "Paint a roughness modifier, aka wetness.",
+		"translation": "绘制粗糙度修改值，即湿润度。"
+	},
+	"Terrain3DEditor.Tool.SCALE": {
+		"source": "Paint textures scaled by a value.",
+		"translation": "按缩放值绘制纹理。"
+	},
+	"Terrain3DEditor.Tool.TEXTURE": {
+		"source": "Paint textures.",
+		"translation": "绘制纹理。"
+	},
+	"Terrain3DEditor.Tool.TOOL_MAX": {
+		"source": "The number of elements in this enum.",
+		"translation": "此枚举的元素数量。"
+	},
+	"Terrain3DEditor.apply_undo()": {
+		"source": "Undo the previous changes, with the provided data. Used by Godot, not gamedevs.",
+		"translation": "用提供的数据撤销上一步更改。由 Godot 使用，不面向游戏开发者。"
+	},
+	"Terrain3DEditor.backup_region()": {
+		"source": "Adds a region to the currently pending operation undo snapshot. [method is_operating] must be true.",
+		"translation": "将一个区域加入当前待处理的撤销快照。[method is_operating] 必须为 true。"
+	},
+	"Terrain3DEditor.get_operation()": {
+		"source": "Returns the current selected tool operation (eg. add, subtract).",
+		"translation": "返回当前选中的工具操作（如相加、相减）。"
+	},
+	"Terrain3DEditor.get_terrain()": {
+		"source": "Returns the instance of Terrain3D this class is conneced to.",
+		"translation": "返回此类所连接的 Terrain3D 实例。"
+	},
+	"Terrain3DEditor.get_tool()": {
+		"source": "Returns the current tool selected in the editor plugin.",
+		"translation": "返回编辑器插件中当前选中的工具。"
+	},
+	"Terrain3DEditor.is_operating()": {
+		"source": "Returns true if currently in the middle of a brushing operation.",
+		"translation": "若当前正处于笔刷操作中则返回 true。"
+	},
+	"Terrain3DEditor.operate()": {
+		"source": "Start brushing.",
+		"translation": "开始笔刷操作。"
+	},
+	"Terrain3DEditor.set_brush_data()": {
+		"source": "Sets all brush settings used in the editor plugin. It uses these parameters, if available: - brush:Array{Image, Texture2D} - Expands to brush_image, brush_image_size, and brush_texture - size:float - strength:float - mouse_pressure:float - height:float - color:Color - roughness:float - enable_texture:bool - texture_filter:bool - asset_id:int - margin:float - slope:Vector2 - enable_angle:bool - dynamic_angle:bool - angle:float - enable_scale:bool - scale:float - auto_regions:bool - align_to_view:bool - gamma:float - brush_spin_speed:float - gradient_points:{Vector3, Vector3} Also see [method Terrain3DInstancer.add_instances] and [method Terrain3DInstancer.remove_instances] for additional parameters used by the instancer.",
+		"translation": "设置编辑器插件中用到的全部笔刷参数。若存在以下参数则会使用：- brush:Array{Image, Texture2D} - 会展开为 brush_image、brush_image_size 与 brush_texture - size:float - strength:float - mouse_pressure:float - height:float - color:Color - roughness:float - enable_texture:bool - texture_filter:bool - asset_id:int - margin:float - slope:Vector2 - enable_angle:bool - dynamic_angle:bool - angle:float - enable_scale:bool - scale:float - auto_regions:bool - align_to_view:bool - gamma:float - brush_spin_speed:float - gradient_points:{Vector3, Vector3} instancer 使用的额外参数见 [method Terrain3DInstancer.add_instances] 与 [method Terrain3DInstancer.remove_instances]。"
+	},
+	"Terrain3DEditor.set_operation()": {
+		"source": "Sets the tool operation used in the editor plugin.",
+		"translation": "设置编辑器插件中使用的工具操作。"
+	},
+	"Terrain3DEditor.set_terrain()": {
+		"source": "Sets the instance of Terrain3D this class is connected to.",
+		"translation": "设置此类所连接的 Terrain3D 实例。"
+	},
+	"Terrain3DEditor.set_tool()": {
+		"source": "Sets the tool selected in the editor plugin.",
+		"translation": "设置编辑器插件中选中的工具。"
+	},
+	"Terrain3DEditor.start_operation()": {
+		"source": "Begin a sculpting or painting operation. Prepares to create an undo/redo commit.",
+		"translation": "开始一次雕刻或绘制操作，准备创建撤销/重做提交。"
+	},
+	"Terrain3DEditor.stop_operation()": {
+		"source": "End a sculpting or painting operation. Commits any regions marked with [member Terrain3DRegion.edited] in the undo/redo system and clears that flag.",
+		"translation": "结束一次雕刻或绘制操作，将标记了 [member Terrain3DRegion.edited] 的区域提交到撤销/重做系统并清除该标记。"
+	},
+	"Terrain3DInstancer.InstancerMode.DISABLED": {
+		"source": "Disables creation of MultiMeshInstance3Ds and instances.",
+		"translation": "禁用 MultiMeshInstance3D 与实例的创建。"
+	},
+	"Terrain3DInstancer.InstancerMode.NORMAL": {
+		"source": "Create MultiMeshInstance3Ds and render instances as normal.",
+		"translation": "创建 MultiMeshInstance3D 并正常渲染实例。"
+	},
+	"Terrain3DInstancer.add_instances()": {
+		"source": "Used by Terrain3DEditor to place instances within the brush radius (size). In addition to the brush position, it also uses the following parameters if available, which are all set in the editor via tool_settings.gd. - asset_ids:Array[lb]int[rb] - size:float - strength:float - fixed_scale:float - random_scale:float - fixed_spin:float - random_spin:float - fixed_tilt:float - random_tilt:float - align_to_normal:bool - height_offset:float - random_height:float - vertex_color:Color - random_hue:float - random_darken:float - slope:Vector2 - on_collision:bool - raycast_height:float",
+		"translation": "由 Terrain3DEditor 用来在笔刷半径（size）内放置实例。除笔刷位置外，还会使用以下参数（若存在），它们都通过 tool_settings.gd 在编辑器中设置：- asset_ids:Array[lb]int[rb] - size:float - strength:float - fixed_scale:float - random_scale:float - fixed_spin:float - random_spin:float - fixed_tilt:float - random_tilt:float - align_to_normal:bool - height_offset:float - random_height:float - vertex_color:Color - random_hue:float - random_darken:float - slope:Vector2 - on_collision:bool - raycast_height:float"
+	},
+	"Terrain3DInstancer.add_multimesh()": {
+		"source": "Allows procedural placement of meshes, or importing from another MultiMeshInstancer placement tool. The specified mesh_id should already be setup as a [Terrain3DMeshAsset] in the asset dock. This function extracts the instance transforms and colors from a multimesh and passes it to [method add_transforms]. Update will regenerate the MultiMeshInstances. Disable for bulk adding, then call at the end.",
+		"translation": "允许程序化放置网格，或从其他 MultiMesh 放置工具导入。指定的 mesh_id 应已在资产面板中配置为 [Terrain3DMeshAsset]。此函数从 multimesh 中提取实例变换与颜色并传给 [method add_transforms]。update 会重建 MultiMeshInstance。批量添加时先禁用，最后再调用。"
+	},
+	"Terrain3DInstancer.add_transforms()": {
+		"source": "Allows procedural placement of meshes. The mesh_id should already be setup as a [Terrain3DMeshAsset] in the asset dock. You provide the array of Transform3Ds and optional Colors, which will be parsed into our data storage. This function adds the [member Terrain3DMeshAsset.height_offset] to the transform along its local Y axis. Update will regenerate the MultiMeshInstances. Disable for bulk adding, then call at the end.",
+		"translation": "允许程序化放置网格。mesh_id 应已在资产面板中配置为 [Terrain3DMeshAsset]。你需要提供 Transform3D 数组与可选的 Color 数组，它们会被解析后存入我们的数据结构。此函数会把 [member Terrain3DMeshAsset.height_offset] 沿局部 Y 轴加到变换上。update 会重建 MultiMeshInstance。批量添加时先禁用，最后再调用。"
+	},
+	"Terrain3DInstancer.append_location()": {
+		"source": "Appends new transforms to the existing data within a region location. The mesh_id should already be setup as a [Terrain3DMeshAsset] in the asset dock. Update will regenerate the MultiMeshInstances. Disable for bulk adding, then call at the end.",
+		"translation": "向某区域坐标内的现有数据追加新的变换。mesh_id 应已在资产面板中配置为 [Terrain3DMeshAsset]。update 会重建 MultiMeshInstance。批量添加时先禁用，最后再调用。"
+	},
+	"Terrain3DInstancer.append_region()": {
+		"source": "Appends new transforms to the existing data within a region location. The mesh_id should already be setup as a [Terrain3DMeshAsset] in the asset dock. Update will regenerate the MultiMeshInstances. Disable for bulk adding, then call at the end.",
+		"translation": "向某区域内的现有数据追加新的变换。mesh_id 应已在资产面板中配置为 [Terrain3DMeshAsset]。update 会重建 MultiMeshInstance。批量添加时先禁用，最后再调用。"
+	},
+	"Terrain3DInstancer.clear_by_location()": {
+		"source": "Removes all instancer data and MultiMeshInstance nodes attached to the tree for the specified region location and mesh id.",
+		"translation": "移除指定区域坐标与网格 id 下所有 instancer 数据以及挂到场景树上的 MultiMeshInstance 节点。"
+	},
+	"Terrain3DInstancer.clear_by_mesh()": {
+		"source": "Removes all instancer data and MultiMeshInstance nodes attached to the tree for all regions for the specified mesh id.",
+		"translation": "移除指定网格 id 在所有区域下的 instancer 数据以及挂到场景树上的 MultiMeshInstance 节点。"
+	},
+	"Terrain3DInstancer.clear_by_region()": {
+		"source": "Removes all instancer data and MultiMeshInstance nodes attached to the tree for the specified region and mesh id.",
+		"translation": "移除指定区域与网格 id 下所有 instancer 数据以及挂到场景树上的 MultiMeshInstance 节点。"
+	},
+	"Terrain3DInstancer.get_closest_mesh_id()": {
+		"source": "Returns the mesh instance ID closest to the specified global position on the ground.",
+		"translation": "返回地面上距离指定全局位置最近的网格实例 ID。"
+	},
+	"Terrain3DInstancer.is_enabled()": {
+		"source": "Returns true if [member mode] is not disabled.",
+		"translation": "若 [member mode] 未被禁用则返回 true。"
+	},
+	"Terrain3DInstancer.mode": {
+		"source": "Normal - Generates MMIs and renders all instances as normal. Disabled - prevents the instancer from creating any MultiMeshInstance3Ds.",
+		"translation": "Normal - 生成 MMI 并正常渲染所有实例。\n\t\t\tDisabled - 阻止 instancer 创建任何 MultiMeshInstance3D。"
+	},
+	"Terrain3DInstancer.remove_instances()": {
+		"source": "Terrain3DEditor uses this to randomly remove instances within the indicated brush position and radius (size). It uses these parameters if available, which are all set in the editor via tool_settings.gd: - asset_ids:Array[lb]int[rb] - modifier_shift:bool - size:float - strength:float - slope:Vector2 - on_collision:bool - raycast_height:float",
+		"translation": "Terrain3DEditor 用它随机移除指定笔刷位置与半径（size）内的实例。若存在以下参数则使用，它们都通过 tool_settings.gd 在编辑器中设置：- asset_ids:Array[lb]int[rb] - modifier_shift:bool - size:float - strength:float - slope:Vector2 - on_collision:bool - raycast_height:float"
+	},
+	"Terrain3DInstancer.swap_ids()": {
+		"source": "Swaps the ID of two meshes without changing the mesh instances on the ground.",
+		"translation": "交换两个网格的 ID，而不改变地面上已有的网格实例。"
+	},
+	"Terrain3DInstancer.update_mmis()": {
+		"source": "Queues a request to rebuild the MMIs for the specified IDs and regions on the next RenderingServer.frame_pre_draw signal. This is safe to call multiple times per frame and it will de-duplicate and do the most general requests. So if you first call it for region (0,0), mesh 52, then later in the frame ask for all regions, mesh 52, it will do only the latter. - mesh_id - rebuild MMIs for this mesh id. Use `-1` for all IDs. - region_location - rebuild MMIs for this region. Use `Vector2i.MAX` for all regions. - rebuild_all - destroy all MMIs first before rebuilding.",
+		"translation": "请求在下一次 RenderingServer.frame_pre_draw 信号时重建指定 ID 与区域的 MMI。每帧多次调用是安全的，它会去重并执行最宽泛的请求。因此若你先请求区域 (0,0) 的网格 52，随后在同一帧内请求所有区域的网格 52，则只有后者会执行。- mesh_id - 重建该网格 id 的 MMI，用 `-1` 表示全部 id。- region_location - 重建该区域的 MMI，用 `Vector2i.MAX` 表示全部区域。- rebuild_all - 重建前先销毁所有 MMI。"
+	},
+	"Terrain3DInstancer.update_transforms()": {
+		"source": "Reviews all existing instance transforms within an AABB and adjusts their heights to match the terrain.",
+		"translation": "检查 AABB 内所有现有实例变换，调整其高度以匹配地形。"
+	},
+	"Terrain3DMaterial.RegionMaximum.MAX_REGIONS_1024": {
+		"source": "Renders only the first 1024 regions that are loaded.",
+		"translation": "只渲染已加载的前 1024 个区域。"
+	},
+	"Terrain3DMaterial.RegionMaximum.MAX_REGIONS_128": {
+		"source": "Renders only the first 128 regions that are loaded.",
+		"translation": "只渲染已加载的前 128 个区域。"
+	},
+	"Terrain3DMaterial.RegionMaximum.MAX_REGIONS_256": {
+		"source": "Renders only the first 256 regions that are loaded.",
+		"translation": "只渲染已加载的前 256 个区域。"
+	},
+	"Terrain3DMaterial.RegionMaximum.MAX_REGIONS_512": {
+		"source": "Renders only the first 512 regions that are loaded.",
+		"translation": "只渲染已加载的前 512 个区域。"
+	},
+	"Terrain3DMaterial.RegionMaximum.MAX_REGIONS_64": {
+		"source": "Renders only the first 64 regions that are loaded.",
+		"translation": "只渲染已加载的前 64 个区域。"
+	},
+	"Terrain3DMaterial.TextureFiltering.LINEAR": {
+		"source": "Textures are filtered using a blend of 4 adjacent pixels. Use this for most cases for high quality renders.",
+		"translation": "纹理使用相邻 4 个像素混合过滤。多数情况下用此选项以获得高质量渲染。"
+	},
+	"Terrain3DMaterial.TextureFiltering.LINEAR_ANISOTROPIC": {
+		"source": "Textures are filtered using a blend of 4 adjacent pixels, with anisotropic filtering which improves the sharpness of distant terrain off axis from the camera. Use this for most cases for high quality renders.",
+		"translation": "纹理使用相邻 4 个像素混合过滤，并启用各向异性过滤，可提升偏离相机轴线的远处地形的清晰度。多数情况下用此选项以获得高质量渲染。"
+	},
+	"Terrain3DMaterial.TextureFiltering.NEAREST": {
+		"source": "Textures are filtered using the nearest pixel only. It is faster than LINEAR, but the texture will look pixelated. Use this for a low-poly look, with a very low uv_scale.",
+		"translation": "纹理只使用最近的像素过滤。比 LINEAR 快，但纹理会呈像素化。适用于配合极低 uv_scale 的低多边形风格。"
+	},
+	"Terrain3DMaterial.TextureFiltering.NEAREST_ANISOTROPIC": {
+		"source": "Textures are filtered using the nearest pixel only with anisotropic filtering which improves the sharpness of distant terrain off axis from the camera. It is faster than LINEAR, but the texture will look pixelated. Use this for a low-poly look, with a very low uv_scale.",
+		"translation": "纹理只使用最近的像素过滤，并启用各向异性过滤，可提升偏离相机轴线的远处地形的清晰度。比 LINEAR 快，但纹理会呈像素化。适用于配合极低 uv_scale 的低多边形风格。"
+	},
+	"Terrain3DMaterial.UpdateFlags.FULL_REBUILD": {
+		"source": "The shader is rebuilt, then all values in `UPDATE_ARRAYS` are assigned to the shader.",
+		"translation": "先重建着色器，再把 `UPDATE_ARRAYS` 中的所有值赋给着色器。"
+	},
+	"Terrain3DMaterial.UpdateFlags.REGION_ARRAYS": {
+		"source": "The region data texture arrays are assigned to the shader, along with the values in `UNIFORMS_ONLY`.",
+		"translation": "把区域数据纹理数组以及 `UNIFORMS_ONLY` 中的值赋给着色器。"
+	},
+	"Terrain3DMaterial.UpdateFlags.TEXTURE_ARRAYS": {
+		"source": "The ground texture arrays are assigned to the shader, along with the values in `UNIFORMS_ONLY`.",
+		"translation": "把地面纹理数组以及 `UNIFORMS_ONLY` 中的值赋给着色器。"
+	},
+	"Terrain3DMaterial.UpdateFlags.UNIFORMS_ONLY": {
+		"source": "Non-texture array values are assigned to the shader. This is the default and is always done.",
+		"translation": "把非纹理数组的值赋给着色器。这是默认值，且始终会执行。"
+	},
+	"Terrain3DMaterial.UpdateFlags.UPDATE_ARRAYS": {
+		"source": "Values in `TEXTURE_ARRAYS` and `REGION_ARRAYS` are assigned to the shader.",
+		"translation": "把 `TEXTURE_ARRAYS` 与 `REGION_ARRAYS` 中的值赋给着色器。"
+	},
+	"Terrain3DMaterial.WorldBackground.FLAT": {
+		"source": "Outside of the defined regions, show a flat terrain.",
+		"translation": "在已定义区域之外显示平坦地形。"
+	},
+	"Terrain3DMaterial.WorldBackground.NOISE": {
+		"source": "Outside of the defined regions, generate visual-only hills.",
+		"translation": "在已定义区域之外生成仅用于视觉的山丘。"
+	},
+	"Terrain3DMaterial.WorldBackground.NONE": {
+		"source": "Outside of the defined regions, hide the mesh.",
+		"translation": "在已定义区域之外隐藏网格。"
+	},
+	"Terrain3DMaterial._shader_parameters": {
+		"source": "This private dictionary stores all of the shader parameters in the resource. It is not a cache.",
+		"translation": "这个私有字典保存资源中所有的着色器参数。它不是缓存。"
+	},
+	"Terrain3DMaterial.auto_shader_enabled": {
+		"source": "Enables selecting two texture IDs that will automatically be applied to the terrain based upon slope.",
+		"translation": "启用后可选择两个纹理 ID，它们会根据坡度自动应用到地形上。"
+	},
+	"Terrain3DMaterial.buffer_shader_override": {
+		"source": "If buffer_shader_override_enabled is true and this Shader is valid, the displacement buffer material will use this custom shader code. If this is blank when you enable the override, the system will generate a shader with the current settings. A visual shader will also work here. However we only generate a text based shader so currently a visual shader needs to be constructed with the base code before it can work.",
+		"translation": "若 buffer_shader_override_enabled 为 true 且此 Shader 有效，位移缓冲材质将使用这段自定义着色器代码。启用覆盖时若此处为空，系统会按当前设置生成一个着色器。可视着色器（VisualShader）在此也适用，但由于我们只生成文本着色器，目前可视着色器需先以基础代码构建后才能工作。"
+	},
+	"Terrain3DMaterial.buffer_shader_override_enabled": {
+		"source": "Enables use of the [member buffer_shader_override] shader code. Generates default code if shader_override is blank.",
+		"translation": "启用 [member buffer_shader_override] 中的着色器代码。若 shader_override 为空则生成默认代码。"
+	},
+	"Terrain3DMaterial.displacement_scale": {
+		"source": "A global multiplier for all displaced textures. This is the maximum distance that 2 adjacent verticies can be vertically seperated by. Setting this 1.0 would mean a maximum of + 0.5m, and -0.5m deviation from the collision mesh.",
+		"translation": "所有位移纹理的全局倍率。这是两个相邻顶点在垂直方向上可分离的最大距离。设为 1.0 表示相对碰撞网格最大 +0.5m、-0.5m 的偏移。"
+	},
+	"Terrain3DMaterial.displacement_sharpness": {
+		"source": "Adjusts the transition between textures. When set at `1.0`, the blending of displacment between textures will match the aldebo/normal blend sharpness exactly. Lower values will have a softer transition, avoiding harsh shapes, without compromising the abldeo and normal blend sharpness. If set at or very near to `0.0`, it is possible that more displaced textures can affect less displaced textures at low blend values even if not visible.",
+		"translation": "调整纹理之间的过渡。设为 1.0 时，纹理之间位移的混合与反照率/法线的混合锐度完全一致。较低的值过渡更柔和，可避免生硬形状，同时不影响反照率与法线的混合锐度。若设为 0.0 或非常接近，则在较低的混合值下，位移量大的纹理可能影响到位移量小的纹理，即使后者不可见。"
+	},
+	"Terrain3DMaterial.dual_scaling_enabled": {
+		"source": "Enables selecting one texture ID that will have multiple scales applied based upon camera distance. Use it for something like a rock texture so up close it will be nicely detailed, and far away mountains can be covered in the same rock texture without looking tiled. The two blend together at a specified distance.",
+		"translation": "启用后可选择一个纹理 ID，它会根据相机距离应用多种缩放。适用于岩石之类的纹理：近处细节丰富，远处的山脉也能铺满同一张岩石纹理而不显得重复。两者会在指定距离处混合。"
+	},
+	"Terrain3DMaterial.get_buffer_material_rid()": {
+		"source": "Returns the RID of the displacement buffer material used with the Rendering Server. This is set per instance of this class.",
+		"translation": "返回供 RenderingServer 使用的位移缓冲材质的 RID。该值按本类的实例分别设置。"
+	},
+	"Terrain3DMaterial.get_buffer_shader_rid()": {
+		"source": "Returns the RID of the displacement buffer shader used with the Rendering Server.",
+		"translation": "返回供 RenderingServer 使用的位移缓冲着色器的 RID。"
+	},
+	"Terrain3DMaterial.get_material_rid()": {
+		"source": "Returns the RID of the material used with the Rendering Server. This is set per instance of this class.",
+		"translation": "返回供 RenderingServer 使用的材质的 RID。该值按本类的实例分别设置。"
+	},
+	"Terrain3DMaterial.get_shader_param()": {
+		"source": "Retrieve a parameter from the active shader (built-in or override shader).",
+		"translation": "从当前生效的着色器（内置或覆盖着色器）中获取一个参数。"
+	},
+	"Terrain3DMaterial.get_shader_rid()": {
+		"source": "Returns the RID of the built in shader used with the Rendering Server. This is different from any shader override which has its own RID.",
+		"translation": "返回供 RenderingServer 使用的内置着色器的 RID。它与任何覆盖着色器不同，后者有自己的 RID。"
+	},
+	"Terrain3DMaterial.macro_variation_enabled": {
+		"source": "Allows you to add a couple of noise patterns at different scales and colors to add variation to your terrain to avoid tiled textures.",
+		"translation": "允许添加几组不同缩放和颜色的噪声图案，为地形增加变化，避免纹理反复平铺的观感。"
+	},
+	"Terrain3DMaterial.max_regions": {
+		"source": "This limits the material to rendering the first X number of regions that are loaded. Region order is not stable. It does not reduce VRAM. Regions loaded beyond this number are still present in memory, VRAM, and on disk, they just don't render. This is used to reduce uniform buffer consumption on mobile apps and web for mobile. Set to the minimum number of regions you need, keep your region count low (64-256), and test a variety of devices to ensure your target audience can render textures on the terrain.",
+		"translation": "限制材质只渲染已加载的前 X 个区域。区域的顺序并不稳定。此设置不减少显存。超出该数量的区域仍存在于内存、显存和磁盘上，只是不渲染。用于降低移动端和网页（移动端）应用的 uniform 缓冲开销。请设为所需的最小区域数，保持区域数量较少（64-256），并在多种设备上测试，以确保目标用户能在地形上渲染纹理。"
+	},
+	"Terrain3DMaterial.output_albedo": {
+		"source": "Enables the Albedo, aka Base Color or Diffuse, output channel in the shader.",
+		"translation": "启用着色器中的反照率（Albedo，亦称基础色或漫反射）输出通道。"
+	},
+	"Terrain3DMaterial.output_ambient_occlusion": {
+		"source": "Enables the Ambient Occlusion output channel in the shader.",
+		"translation": "启用着色器中的环境光遮蔽输出通道。"
+	},
+	"Terrain3DMaterial.output_normal_map": {
+		"source": "Enables the Normal Map output channel in the shader.",
+		"translation": "启用着色器中的法线贴图输出通道。"
+	},
+	"Terrain3DMaterial.output_roughness": {
+		"source": "Enables the Roughness output channel in the shader.",
+		"translation": "启用着色器中的粗糙度输出通道。"
+	},
+	"Terrain3DMaterial.output_specular": {
+		"source": "Enables the Specular output channel in the shader.",
+		"translation": "启用着色器中的高光输出通道。"
+	},
+	"Terrain3DMaterial.projection_enabled": {
+		"source": "Enables textures to be projected vertically when placed on slopes above 45 degrees. This is useful for mapping textures on cliff faces without stretching, even though the polygons are stretched.",
+		"translation": "启用后，在坡度大于 45 度的位置纹理将垂直投射。这适用于崖壁贴图而不产生拉伸，尽管多边形本身是被拉伸的。"
+	},
+	"Terrain3DMaterial.save()": {
+		"source": "Saves this material resource to disk, if saved as an external [code skip-lint].tres[/code] or [code skip-lint].res[/code] resource file. path - specifies a directory and file name to use from now on.",
+		"translation": "若该材质资源已保存为外部的 [code skip-lint].tres[/code] 或 [code skip-lint].res[/code] 文件，则将其写回磁盘。path - 指定今后要使用的目录与文件名。"
+	},
+	"Terrain3DMaterial.set_shader_param()": {
+		"source": "Set a parameter in the active shader (built-in or override shader).",
+		"translation": "设置当前生效的着色器（内置或覆盖着色器）中的一个参数。"
+	},
+	"Terrain3DMaterial.shader_override": {
+		"source": "If shader_override_enabled is true and this Shader is valid, the material will use this custom shader code. If this is blank when you enable the override, the system will generate a shader with the current settings. So if you have a debug view enabled, the generated shader will have all of that code. A visual shader will also work here. However we only generate a text based shader so currently a visual shader needs to be constructed with the base code before it can work.",
+		"translation": "若 shader_override_enabled 为 true 且此 Shader 有效，材质将使用这段自定义着色器代码。启用覆盖时若此处为空，系统会按当前设置生成一个着色器。因此若已启用某个调试视图，生成的着色器中会包含全部相应代码。可视着色器（VisualShader）在此也适用，但由于我们只生成文本着色器，目前可视着色器需先以基础代码构建后才能工作。"
+	},
+	"Terrain3DMaterial.shader_override_enabled": {
+		"source": "Enables using the [member shader_override] shader. An editable shader is generated from the current one if shader_override is blank. The inspector settings above this group determine the code that is used in the current shader. The settings below are uniforms for the current shader.",
+		"translation": "启用 [member shader_override] 中的着色器。若 shader_override 为空，会基于当前着色器生成一个可编辑的版本。\n\t\t\t此分组以上的检查器设置决定当前着色器使用的代码；以下的设置是当前着色器的 uniform。"
+	},
+	"Terrain3DMaterial.show_autoshader": {
+		"source": "Displays the area designated for use by the autoshader, which shows materials based upon slope.",
+		"translation": "显示分配给自动着色器使用的区域，该着色器根据坡度呈现材质。"
+	},
+	"Terrain3DMaterial.show_checkered": {
+		"source": "Shows a checkerboard display using a shader rendered pattern. This is turned on if the Texture List is empty. Note that when a blank texture slot is created, a 1k checkerboard texture is generated and stored in the texture slot. That takes VRAM. The two patterns have a slightly different scale.",
+		"translation": "使用着色器渲染的图案显示棋盘格。当纹理列表为空时会自动开启。\n\t\t\t请注意，创建空白纹理槽时会生成一张 1k 棋盘格纹理并存入该槽，会占用显存。两种图案的缩放略有差异。"
+	},
+	"Terrain3DMaterial.show_colormap": {
+		"source": "Shows the color map in the albedo channel.",
+		"translation": "在反照率通道中显示颜色图。"
+	},
+	"Terrain3DMaterial.show_contours": {
+		"source": "Overlays contour lines on the terrain. Customize the options in the material when enabled. With the mouse in the viewport you can press the hotkey to toggle visibility (default `3`).",
+		"translation": "在地形上叠加等高线。启用后可在材质中自定义选项。鼠标位于视口时可按热键（默认 3）切换可见性。"
+	},
+	"Terrain3DMaterial.show_control_angle": {
+		"source": "Albedo shows the painted angle. Orange means 0°, Yellow 270°, Cyan 180°, Violet 90°. Or warm colors towards -Z, cool colors +Z, greens/yellows +X, reds/blues -X. Draw all angles coming from the center of a circle for a better understanding.",
+		"translation": "反照率显示绘制的角度。橙色为 0 度，黄色 270 度，青色 180 度，紫色 90 度。或者理解为暖色朝 -Z、冷色朝 +Z、绿/黄朝 +X、红/蓝朝 -X。想象所有角度都从圆心发出会更易理解。"
+	},
+	"Terrain3DMaterial.show_control_blend": {
+		"source": "Displays the values used to blend the textures. Blue shows the autoshader blending, red shows manually painted blending.",
+		"translation": "显示用于混合纹理的数值。蓝色表示自动着色器混合，红色表示手动绘制的混合。"
+	},
+	"Terrain3DMaterial.show_control_scale": {
+		"source": "Albedo shows the painted scale. Larger scales are more red, smaller scales are more blue. 0.5 middle grey is the default 100% scale.",
+		"translation": "反照率显示绘制的缩放值。缩放越大越偏红，越小越偏蓝。中间灰 0.5 表示默认的 100% 缩放。"
+	},
+	"Terrain3DMaterial.show_control_texture": {
+		"source": "Albedo shows the base and overlay texture indices defined by the control map. Red pixels indicate the base texture, with brightness showing texture ids 0 to 31. Green pixels indicate the overlay texture. Yellow indicates both.",
+		"translation": "反照率显示控制图定义的基础与叠加纹理索引。红色像素表示基础纹理，亮度表示纹理 id 0 到 31。绿色像素表示叠加纹理。黄色表示两者兼有。"
+	},
+	"Terrain3DMaterial.show_displacement_buffer": {
+		"source": "Shows the resulting displacement buffer vertex differential from 0. Black matches collision exactly. Green shows extrusions, Red for depressions into the terrain.",
+		"translation": "显示位移缓冲相对 0 的顶点差异。黑色与碰撞完全一致。绿色表示向外凸起，红色表示凹入地形。"
+	},
+	"Terrain3DMaterial.show_grey": {
+		"source": "Albedo is set to 0.2 grey.",
+		"translation": "反照率设为 0.2 灰。"
+	},
+	"Terrain3DMaterial.show_heightmap": {
+		"source": "Albedo is a white to black gradient depending on height. The gradient is scaled to a height of 300, so above that or far below 0 will be all white or black.",
+		"translation": "反照率按高度呈现从白到黑的渐变。渐变对应 300 的高度，超过该值或远低于 0 将全白或全黑。"
+	},
+	"Terrain3DMaterial.show_instancer_grid": {
+		"source": "Overlays the 32x32m instancer grid on the terrain, which shows how the instancer data is partitioned.",
+		"translation": "在地形上叠加 32x32m 的 instancer 网格，显示 instancer 数据的划分方式。"
+	},
+	"Terrain3DMaterial.show_jaggedness": {
+		"source": "Highlights non-smooth areas of the terrain. Jagged peaks, troughs, or edges that are a bit rough with sharp angles between vertices.",
+		"translation": "高亮地形中不平滑的区域：锯齿状的山峰、沟槽，或顶点之间存在锐角而略显粗糙的边缘。"
+	},
+	"Terrain3DMaterial.show_navigation": {
+		"source": "Displays the area designated for generating the navigation mesh.",
+		"translation": "显示分配给导航网格生成的区域。"
+	},
+	"Terrain3DMaterial.show_region_grid": {
+		"source": "Overlays the region grid on the terrain. This is more accurate than the region grid gizmo for determining where the region border is when editing. With the mouse in the viewport you can press the hotkey to toggle visibility (default `1`).",
+		"translation": "在地形上叠加区域网格。确定区域边界位置时，它比区域网格 gizmo 更准确。鼠标位于视口时可按热键（默认 1）切换可见性。"
+	},
+	"Terrain3DMaterial.show_roughmap": {
+		"source": "Albedo is set to the roughness modification map as grey scale. Middle grey, 0.5 means no roughness modification. Black would be high gloss while white is very rough.",
+		"translation": "反照率设为粗糙度修改图的灰度显示。中间灰 0.5 表示不修改粗糙度。黑色表示高光泽，白色表示非常粗糙。"
+	},
+	"Terrain3DMaterial.show_slope": {
+		"source": "Overlays slope color on the terrain. Customize the options in the material when enabled. With the mouse in the viewport you can press the hotkey to toggle visibility (default `4`).",
+		"translation": "在地形上叠加坡度着色。启用后可在材质中自定义选项。鼠标位于视口时可按热键（默认 4）切换可见性。"
+	},
+	"Terrain3DMaterial.show_texture_albedo": {
+		"source": "Albedo textures are shown only. Other channels are excluded.",
+		"translation": "仅显示反照率纹理，排除其他通道。"
+	},
+	"Terrain3DMaterial.show_texture_ao": {
+		"source": "Albedo is set to the painted Ambient Occlusion textures.",
+		"translation": "反照率设为绘制的环境光遮蔽纹理。"
+	},
+	"Terrain3DMaterial.show_texture_height": {
+		"source": "Albedo is set to the painted Height textures.",
+		"translation": "反照率设为绘制的高度纹理。"
+	},
+	"Terrain3DMaterial.show_texture_normal": {
+		"source": "Albedo is set to the painted Normal textures.",
+		"translation": "反照率设为绘制的法线纹理。"
+	},
+	"Terrain3DMaterial.show_texture_rough": {
+		"source": "Albedo is set to the painted Roughness textures. This is different from the roughness modification map above.",
+		"translation": "反照率设为绘制的粗糙度纹理，与上文所述粗糙度修改图不同。"
+	},
+	"Terrain3DMaterial.show_vertex_grid": {
+		"source": "Overlays the vertex grid on the terrain, showing where each vertex is. With the mouse in the viewport you can press the hotkey to toggle visibility (default `5`).",
+		"translation": "在地形上叠加顶点网格，显示每个顶点的位置。鼠标位于视口时可按热键（默认 5）切换可见性。"
+	},
+	"Terrain3DMaterial.texture_filtering": {
+		"source": "Sets how the renderer should filter textures. See [enum TextureFiltering] for options.",
+		"translation": "设置渲染器应如何过滤纹理。选项见 [enum TextureFiltering]。"
+	},
+	"Terrain3DMaterial.update()": {
+		"source": "Sends uniform values to the shader. See [enum UpdateFlags] for options.",
+		"translation": "把 uniform 值发送给着色器。选项见 [enum UpdateFlags]。"
+	},
+	"Terrain3DMaterial.world_background": {
+		"source": "Sets how the mesh outside of defined regions behave. See [enum WorldBackground] for options.",
+		"translation": "设置已定义区域之外的网格表现方式。选项见 [enum WorldBackground]。"
+	},
+	"Terrain3DMeshAsset.GenType.TYPE_MAX": {
+		"source": "Maximum value for this enum.",
+		"translation": "此枚举的最大值。"
+	},
+	"Terrain3DMeshAsset.GenType.TYPE_NONE": {
+		"source": "No generated mesh is in use, likely because a scene file is used.",
+		"translation": "未使用生成的网格，通常是因为使用了场景文件。"
+	},
+	"Terrain3DMeshAsset.GenType.TYPE_TEXTURE_CARD": {
+		"source": "Generates a QuadMesh to be used as a texture card.",
+		"translation": "生成一个 QuadMesh 用作纹理卡片。"
+	},
+	"Terrain3DMeshAsset.cast_shadows": {
+		"source": "Tells the renderer how to cast shadows from this mesh asset onto the terrain and other objects. This sets [code skip-lint]GeometryInstance3D.cast_shadow[/code] on all MultiMeshInstances used by this mesh.",
+		"translation": "设置渲染器如何将该网格资产的阴影投射到地形及其他物体上。这会在该网格使用的所有 MultiMeshInstance3D 上设置 [code skip-lint]GeometryInstance3D.cast_shadow[/code]。"
+	},
+	"Terrain3DMeshAsset.clear()": {
+		"source": "Resets this resource to default settings.",
+		"translation": "将此资源重置为默认设置。"
+	},
+	"Terrain3DMeshAsset.density": {
+		"source": "Density is used to set the approximate default spacing between instances based on the size of the mesh. When painting meshes on the terrain, mesh density is multiplied by brush strength. This value is not tied to any real world unit. It is calculated as [code skip-lint]10.f / mesh->get_aabb().get_volume()[/code], then clamped to a sane range. If the calculated amount is inappropriate, increase or decrease it here.",
+		"translation": "密度用于根据网格大小设定实例之间的大致默认间距。在地形上绘制网格时，网格密度会乘以笔刷强度。\n\t\t\t此值与任何真实世界单位无关。它按 [code skip-lint]10.f / mesh->get_aabb().get_volume()[/code] 计算后截断到合理范围。若计算结果不合适，可在此调大或调小。"
+	},
+	"Terrain3DMeshAsset.enabled": {
+		"source": "If enabled, MultiMeshInstance3Ds will be generated for this mesh asset.",
+		"translation": "启用后将为该网格资产生成 MultiMeshInstance3D。"
+	},
+	"Terrain3DMeshAsset.fade_margin": {
+		"source": "If > 0, sets [code skip-lint]GeometryInstance3D.fade_mode = self[/code], sets this margin in [code skip-lint]GeometryInstance3D.visibility_range_begin_margin[/code] and [code skip-lint]GeometryInstance3D.visibility_range_end_margin[/code] and adjusts the ranges to allow fading between lods. Limited to the smaller of half the distance between LOD0 and LOD1, or 64m.",
+		"translation": "大于 0 时，设置 [code skip-lint]GeometryInstance3D.fade_mode = self[/code]，将该边距设入 [code skip-lint]GeometryInstance3D.visibility_range_begin_margin[/code] 和 [code skip-lint]GeometryInstance3D.visibility_range_end_margin[/code]，并调整范围以便各 LOD 之间淡入淡出。\n\t\t\t上限取 LOD0 与 LOD1 间距的一半和 64m 中的较小者。"
+	},
+	"Terrain3DMeshAsset.generated_faces": {
+		"source": "Select if you want the generated texture card to have a single QuadMesh, 2 meshes rotated 90° in a cross, or 3 rotated at 60°.",
+		"translation": "选择生成的纹理卡片的朝向：单个 QuadMesh、两个绕 90 度交叉的网格，或三个绕 60 度旋转的网格。"
+	},
+	"Terrain3DMeshAsset.generated_size": {
+		"source": "Sets the base size of the QuadMesh texture card. Increasing this size will expand from bottom, not the middle.",
+		"translation": "设置 QuadMesh 纹理卡片的基础尺寸。增大尺寸时会从底部而非中心扩展。"
+	},
+	"Terrain3DMeshAsset.generated_type": {
+		"source": "If enabled, this mesh asset will be set to a generated QuadMesh to be used as a texture card.",
+		"translation": "启用后，该网格资产将被设为生成的 QuadMesh，用作纹理卡片。"
+	},
+	"Terrain3DMeshAsset.get_highlight_color()": {
+		"source": "Returns the color of the current highlight material, if any.",
+		"translation": "返回当前高亮材质的颜色（若存在）。"
+	},
+	"Terrain3DMeshAsset.get_instance_count()": {
+		"source": "Returns the number of instances on the ground for this mesh asset.",
+		"translation": "返回该网格资产在地面上的实例数量。"
+	},
+	"Terrain3DMeshAsset.get_lod_range()": {
+		"source": "Returns the far visible distance for the specified Level of Detail (LOD). The near visible distance is the LOD range for the next closest LOD.",
+		"translation": "返回指定细节级别（LOD）的远端可见距离。近端可见距离即为下一级更精细 LOD 的范围值。"
+	},
+	"Terrain3DMeshAsset.get_mesh()": {
+		"source": "Returns the [code skip-lint]Mesh[/code] resource for the specified Level of Detail (LOD).",
+		"translation": "返回指定细节级别（LOD）的 [code skip-lint]Mesh[/code] 资源。"
+	},
+	"Terrain3DMeshAsset.get_thumbnail()": {
+		"source": "Returns the thumbnail generated by [Terrain3DAssets].",
+		"translation": "返回由 [Terrain3DAssets] 生成的缩略图。"
+	},
+	"Terrain3DMeshAsset.height_offset": {
+		"source": "Vertically offsets the origin point of the mesh asset. For example, if you have a 2 meter diameter rock with the mesh origin point in the center, but you want all rocks to be sitting on the ground, you could enter 1 or 0.9 here and it will be placed near its edge. You can also adjust this when painting using the tool settings bar; both options are cummulative.",
+		"translation": "垂直偏移网格资产的原点。例如一个直径 2 米、原点在中心的岩石，若希望所有岩石都坐落在地面上，可在此填入 1 或 0.9，使其在靠近边缘处放置。也可以在绘制时通过工具设置栏调整，两者会累加。"
+	},
+	"Terrain3DMeshAsset.id": {
+		"source": "The user settable ID of the mesh. You can change this to reorder meshes in the list.",
+		"translation": "用户可设置的网格 ID。可修改它来调整网格在列表中的顺序。"
+	},
+	"Terrain3DMeshAsset.is_highlighted()": {
+		"source": "Returns true if the instances for this mesh asset are currently highlighted on the ground. For editor use.",
+		"translation": "若该网格资产的实例当前在地面上被高亮则返回 true。供编辑器使用。"
+	},
+	"Terrain3DMeshAsset.last_lod": {
+		"source": "Sets the farthest Level of Detail (LOD) that will be rendered. Farther LODs (greater than this number) will be ignored.",
+		"translation": "设置将被渲染的最远细节级别（LOD）。更远的 LOD（大于该值）会被忽略。"
+	},
+	"Terrain3DMeshAsset.last_shadow_lod": {
+		"source": "Sets the farthest Level of Detail (LOD) that will cast shadows. Farther LODs (greater than this number) won't cast shadows. If [member shadow_impostor] is greater than this number, the shadow impostor will still cast shadows.",
+		"translation": "设置将投射阴影的最远细节级别（LOD）。更远的 LOD（大于该值）不投射阴影。若 [member shadow_impostor] 大于该值，阴影替身仍会投射阴影。"
+	},
+	"Terrain3DMeshAsset.lod0_range": {
+		"source": "Sets [code skip-lint]GeometryInstance3D.visibility_range_end[/code] on all MultiMeshInstances used by this mesh at the closest Level of Detail (LOD), the most detailed. Allows the renderer to cull MMIs beyond this distance. The next LOD level will use this value for its [code skip-lint]GeometryInstance3D.visibility_range_begin[/code]. Set to 0 to disable culling and see this LOD at any distance.",
+		"translation": "为最精细的细节级别（LOD）设置该网格所用全部 MultiMeshInstance3D 的 [code skip-lint]GeometryInstance3D.visibility_range_end[/code]。\n\t\t\t使渲染器可以剔除超过该距离的 MMI。下一级 LOD 会将该值用作其 [code skip-lint]GeometryInstance3D.visibility_range_begin[/code]。\n\t\t\t设为 0 可禁用剔除，使该 LOD 在任意距离都可见。"
+	},
+	"Terrain3DMeshAsset.lod1_range": {
+		"source": "Sets the end visible range for LOD1. See [member lod0_range].",
+		"translation": "设置 LOD1 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod2_range": {
+		"source": "Sets the end visible range for LOD2. See [member lod0_range].",
+		"translation": "设置 LOD2 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod3_range": {
+		"source": "Sets the end visible range for LOD3. See [member lod0_range].",
+		"translation": "设置 LOD3 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod4_range": {
+		"source": "Sets the end visible range for LOD4. See [member lod0_range].",
+		"translation": "设置 LOD4 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod5_range": {
+		"source": "Sets the end visible range for LOD5. See [member lod0_range].",
+		"translation": "设置 LOD5 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod6_range": {
+		"source": "Sets the end visible range for LOD6. See [member lod0_range].",
+		"translation": "设置 LOD6 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod7_range": {
+		"source": "Sets the end visible range for LOD7. See [member lod0_range].",
+		"translation": "设置 LOD7 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod8_range": {
+		"source": "Sets the end visible range for LOD8. See [member lod0_range].",
+		"translation": "设置 LOD8 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod9_range": {
+		"source": "Sets the end visible range for LOD9. See [member lod0_range].",
+		"translation": "设置 LOD9 的可见范围终点。见 [member lod0_range]。"
+	},
+	"Terrain3DMeshAsset.lod_count": {
+		"source": "Provides the detected number of Levels of Detail (LODs) found in the provided scene file or generated mesh. Read only.",
+		"translation": "给出所提供场景文件或生成网格中检测到的细节级别（LOD）数量。只读。"
+	},
+	"Terrain3DMeshAsset.material_overlay": {
+		"source": "This sets [code skip-lint]GeometryInstance3D.material_overlay[/code], which applies an overriding material using [code skip-lint]next_pass[/code] that overlays the base material.",
+		"translation": "设置 [code skip-lint]GeometryInstance3D.material_overlay[/code]，它通过 [code skip-lint]next_pass[/code] 应用一个覆盖材质，叠加在基础材质之上。"
+	},
+	"Terrain3DMeshAsset.material_override": {
+		"source": "This sets [code skip-lint]GeometryInstance3D.material_override[/code], which replaces the rendered mesh material with this one.",
+		"translation": "设置 [code skip-lint]GeometryInstance3D.material_override[/code]，用它替换网格实际渲染使用的材质。"
+	},
+	"Terrain3DMeshAsset.name": {
+		"source": "The user specified name for this asset.",
+		"translation": "用户为该资产指定的名称。"
+	},
+	"Terrain3DMeshAsset.scene_file": {
+		"source": "Specifies the PackedScene (.tscn, .scn, .glb, .fbx, etc) to load the mesh from. See the top description.",
+		"translation": "指定用于加载网格的 PackedScene（.tscn、.scn、.glb、.fbx 等）。详见顶部说明。"
+	},
+	"Terrain3DMeshAsset.set_highlighted()": {
+		"source": "Enables or disables adding a highlight material with a random color to the overlay slot for all instances of this mesh asset.",
+		"translation": "启用或禁用为所有实例的叠加槽添加一个随机颜色的高亮材质。"
+	},
+	"Terrain3DMeshAsset.set_lod_range()": {
+		"source": "Sets the far visible distance for the specified Level of Detail (LOD).",
+		"translation": "设置指定细节级别（LOD）的远端可见距离。"
+	},
+	"Terrain3DMeshAsset.shadow_impostor": {
+		"source": "Uses this lower quality Level of Detail (LOD) to calculate shadows (as an impostor) instead of the visible mesh. e.g. Normally each LOD casts its own shadows. Given LOD0-3, if [code skip-lint]shadow_impostor = 2[/code] then when LOD0-1 are visible, they are set to no shadows and LOD2 is set to cast shadows only. When LOD2-3 are visible, each casts their own shadow as normal. Increase to improve performance by lowering shadow quality. Shadow impostors are disabled if this is set to 0 or if [member cast_shadows] is set to shadows only.",
+		"translation": "使用这个较低质量的细节级别（LOD）来计算阴影（作为替身），而不是用可见网格。\n\t\t\t例如通常每个 LOD 各自投射阴影。对于 LOD0-3，若 [code skip-lint]shadow_impostor = 2[/code]，则当 LOD0-1 可见时不投射阴影、LOD2 仅投射阴影；当 LOD2-3 可见时，各自正常投射阴影。\n\t\t\t增大该值可降低阴影质量以提升性能。\n\t\t\t设为 0 或 [member cast_shadows] 为仅阴影时，阴影替身会被禁用。"
+	},
+	"Terrain3DMeshAsset.visibility_layers": {
+		"source": "Sets [member VisualInstance3D.layers], which defines the rendering layers the MultiMeshInstance3Ds for this mesh asset are drawn on.",
+		"translation": "设置 [member VisualInstance3D.layers]，定义该网格资产的 MultiMeshInstance3D 绘制所在的渲染层。"
+	},
+	"Terrain3DRegion.MapType.TYPE_COLOR": {
+		"source": "Color map - paints color and wetness on the terrain.",
+		"translation": "颜色图 - 在地形上绘制颜色与湿润度。"
+	},
+	"Terrain3DRegion.MapType.TYPE_CONTROL": {
+		"source": "Control map - defines where textures and holes are placed.",
+		"translation": "控制图 - 定义纹理与洞的放置位置。"
+	},
+	"Terrain3DRegion.MapType.TYPE_HEIGHT": {
+		"source": "Height map - real values, eg. 10m, 44.5m.",
+		"translation": "高度图 - 真实数值，例如 10 米、44.5 米。"
+	},
+	"Terrain3DRegion.MapType.TYPE_MAX": {
+		"source": "The number of elements in this enum. Often used to specify all map types for functions that request one.",
+		"translation": "此枚举的元素数量。常用于为需要指定单一类型但实际要处理全部贴图类型的函数传参。"
+	},
+	"Terrain3DRegion.calc_height_range()": {
+		"source": "Recalculates the height range for this region by looking at every pixel in the heightmap.",
+		"translation": "通过检查高度图中的每个像素，重新计算该区域的高度范围。"
+	},
+	"Terrain3DRegion.clear()": {
+		"source": "Unreferences the maps and resets all member variables to default values.",
+		"translation": "解除对贴图的引用，并将所有成员变量重置为默认值。"
+	},
+	"Terrain3DRegion.clear_color_map()": {
+		"source": "Clears the uncompressed color map. Does not mark the region modified.",
+		"translation": "清空未压缩的颜色图。不会将区域标记为已修改。"
+	},
+	"Terrain3DRegion.clear_compressed_color_map()": {
+		"source": "Clears the compressed color map. Does not mark the region modified.",
+		"translation": "清空压缩的颜色图。不会将区域标记为已修改。"
+	},
+	"Terrain3DRegion.color_map": {
+		"source": "This map stores wetness that modifies texture roughness and color that is multipled into the terrain textures. [code skip-lint]get_color_map()[/code] returns the uncompressed map, only. In game, this map will be cleared if [member Terrain3D.color_compress_mode] is set and [member Terrain3D.keep_uncompressed_color] is not. Image format: FORMAT_RGBA8, 32-bits per pixel as four 8-bit components. [b]RGB[/b] is used for color, which is multiplied by albedo in the shader. Multiply is a blend mode that only darkens. [b]A[/b] is used for a roughness modifier. A value of 0.5 means no change to the existing texture roughness. Higher than this value increases roughness, lower decreases it.",
+		"translation": "该图保存湿润度与颜色：湿润度用于修改纹理粗糙度，颜色会乘入地形纹理。\n\t\t\tget_color_map() 只返回未压缩的图。\n\t\t\t在游戏中，若设置了 [member Terrain3D.color_compress_mode] 且未启用 [member Terrain3D.keep_uncompressed_color]，该图会被清空。\n\t\t\t图像格式：FORMAT_RGBA8，每像素 32 位，由四个 8 位分量组成。\n\t\t\t[b]RGB[/b] 用于颜色，在着色器中与反照率相乘。相乘是一种只会变暗的混合模式。\n\t\t\t[b]A[/b] 用于粗糙度修改。值为 0.5 表示不改变纹理原有的粗糙度；高于此值增加粗糙度，低于则减少。"
+	},
+	"Terrain3DRegion.compress_color_map()": {
+		"source": "Compresses the color map with the specified compression mode. Compression only works in the editor, not at runtime.",
+		"translation": "用指定的压缩模式压缩颜色图。压缩仅在编辑器中有效，运行时不可用。"
+	},
+	"Terrain3DRegion.compressed_color_map": {
+		"source": "This is the compressed version of the [member color_map]. In editor, it will be cleared and will be regenerated upon save if the region is modified or [member Terrain3D.color_compress_mode] is set differently than what is stored on disk. In game, this map will be used by the renderer if available. The compressed color map cannot be read or written to per pixel, so if you want to edit or read it at runtime, disable color compression or use [member Terrain3D.keep_uncompressed_color].",
+		"translation": "这是 [member color_map] 的压缩版本。\n\t\t\t在编辑器中它会被清空，并在保存时若区域被修改、或 [member Terrain3D.color_compress_mode] 与磁盘上存储的不同，则重新生成。\n\t\t\t在游戏中若存在，渲染器会使用该图。压缩颜色图无法逐像素读写，因此若要在运行时编辑或读取它，请禁用颜色压缩或启用 [member Terrain3D.keep_uncompressed_color]。"
+	},
+	"Terrain3DRegion.control_map": {
+		"source": "This map tells the shader which textures to use where, how to blend, where to place holes, etc. Image format: FORMAT_RF, 32-bit per pixel as full-precision floating-point. However, we interpret these images as format: [url=https://docs.godotengine.org/en/stable/classes/class_renderingdevice.html#class-renderingdevice-constant-data-format-r32-uint]RenderingDevice.DATA_FORMAT_R32_UINT[/url] aka OpenGL RG32UI 32-bit per pixel as unsigned integer. See [url=https://terrain3d.readthedocs.io/en/stable/docs/controlmap_format.html]Control map format[/url].",
+		"translation": "该图告诉着色器在何处使用哪些纹理、如何混合、在何处打洞等。\n\t\t\t图像格式：FORMAT_RF，每像素 32 位全精度浮点。\n\t\t\t但我们按以下格式解读这些图像：[url=https://docs.godotengine.org/en/stable/classes/class_renderingdevice.html#class-renderingdevice-constant-data-format-r32-uint]RenderingDevice.DATA_FORMAT_R32_UINT[/url]，即 OpenGL RG32UI，每像素 32 位无符号整数。见 [url=https://terrain3d.readthedocs.io/en/stable/docs/controlmap_format.html]控制图格式[/url]。"
+	},
+	"Terrain3DRegion.deleted": {
+		"source": "This region is marked for deletion. It won't be rendered once [method Terrain3DData.update_maps] rebuilds the map index. The file will be deleted from disk on [method save].",
+		"translation": "该区域已标记为删除。当 [method Terrain3DData.update_maps] 重建地图索引后它不再被渲染。保存时该文件会从磁盘删除。"
+	},
+	"Terrain3DRegion.dump()": {
+		"source": "Dumps information about the data in the region, including instance IDs, counts, and data pointers.",
+		"translation": "输出该区域数据的信息，包括实例 ID、数量与数据指针。"
+	},
+	"Terrain3DRegion.edited": {
+		"source": "This region is marked for updating by [method Terrain3DData.update_maps] and for undo/redo tracking when set between [method Terrain3DEditor.start_operation] and [method Terrain3DEditor.stop_operation]. The latter method clears the edited flag. This flag serves a different purpose than [member modified].",
+		"translation": "该区域被标记为由 [method Terrain3DData.update_maps] 更新，以及在 [method Terrain3DEditor.start_operation] 与 [method Terrain3DEditor.stop_operation] 之间设置时用于撤销/重做跟踪。后者会清除 edited 标记。此标记与 [member modified] 的用途不同。"
+	},
+	"Terrain3DRegion.get_active_color_map()": {
+		"source": "Returns the compressed color map if valid, otherwise returns the uncompressed map.",
+		"translation": "若压缩颜色图有效则返回它，否则返回未压缩的颜色图。"
+	},
+	"Terrain3DRegion.get_data()": {
+		"source": "Returns all data in this region in a dictionary.",
+		"translation": "以字典形式返回该区域的全部数据。"
+	},
+	"Terrain3DRegion.get_map()": {
+		"source": "Returns the specified image map. Returns the compressed color map if requested and valid.",
+		"translation": "返回指定的图像贴图。若请求颜色图且压缩版本有效，则返回压缩版本。"
+	},
+	"Terrain3DRegion.get_maps()": {
+		"source": "Returns an Array[lb]Image[rb] with height, control, and color maps. Returns the compressed color map if valid.",
+		"translation": "返回包含高度、控制、颜色贴图的 Array[lb]Image[rb]。若压缩颜色图有效则返回压缩版本。"
+	},
+	"Terrain3DRegion.height_map": {
+		"source": "This map contains the real value heights for the terrain. Image format: FORMAT_RF, 32-bit per pixel as full-precision floating-point. Heights sent to the vertex shader on the GPU which modifies the mesh in real-time. Editing is always done in 32-bit. We do provide an option to save as 16-bit, see [member Terrain3D.save_16_bit].",
+		"translation": "该图保存地形的真实高度值。\n\t\t\t图像格式：FORMAT_RF，每像素 32 位全精度浮点。\n\t\t\t高度会送至 GPU 的顶点着色器，实时修改网格。\n\t\t\t编辑始终以 32 位进行。我们也提供另存为 16 位的选项，见 [member Terrain3D.save_16_bit]。"
+	},
+	"Terrain3DRegion.height_range": {
+		"source": "The current minimum and maximum height range for this region, used to calculate the AABB of the terrain. Update it with [method update_height], and recalculate it with [method calc_height_range].",
+		"translation": "该区域当前的最小与最大高度范围，用于计算地形的 AABB。用 [method update_height] 更新它，并用 [method calc_height_range] 重新计算。"
+	},
+	"Terrain3DRegion.instances": {
+		"source": "A Dictionary that stores the instancer transforms for this region. The format is instances{mesh_id:int} -> cells{grid_location:Vector2i} -> ( Array:Transform3D, PackedColorArray, modified:bool ). That is: - A Dictionary keyed by mesh_id that returns: - A Dictionary keyed by the grid location of the 32 x 32m cell that returns: - A 3-item Array that contains: - 0: An Array of Transform3Ds - 1: A PackedColorArray with instance colors, same index as above - 2: A bool that tracks if this cell has been modified After changing this data, call [method Terrain3DInstancer.update_mmis] to rebuild the MMIs.",
+		"translation": "一个保存该区域 instancer 变换的字典。\n\t\t\t格式为 instances{mesh_id:int} -> cells{grid_location:Vector2i} -> ( Array:Transform3D, PackedColorArray, modified:bool )，即：\n\t\t\t- 以 mesh_id 为键的字典，返回：\n\t\t\t- 以 32 x 32m 单元的网格位置为键的字典，返回：\n\t\t\t- 含三个元素的数组，内容为：\n\t\t\t- 0：Transform3D 数组\n\t\t\t- 1：实例颜色的 PackedColorArray，索引与上面一致\n\t\t\t- 2：标记该单元是否被修改的 bool\n\t\t\t修改这些数据后，请调用 [method Terrain3DInstancer.update_mmis] 重建 MMI。"
+	},
+	"Terrain3DRegion.is_color_compressed()": {
+		"source": "Returns true if the compressed color map is valid.",
+		"translation": "若压缩颜色图有效则返回 true。"
+	},
+	"Terrain3DRegion.location": {
+		"source": "The location in region grid space [code skip-lint](world space / region_size)[/code] coordinates. e.g. (-1, 1) equates to (-1024, 1024) in world space given a [member region_size] of 1024.",
+		"translation": "该区域在区域网格空间中的位置（即 world space / region_size 坐标）。例如 [member region_size] 为 1024 时，(-1, 1) 对应世界空间中的 (-1024, 1024)。"
+	},
+	"Terrain3DRegion.modified": {
+		"source": "This region has been modified and will be saved to disk upon [method save]. This serves a different purpose than the temporary [member edited] setting.",
+		"translation": "该区域已被修改，保存时会写入磁盘。此标记与临时的 [member edited] 设置用途不同。"
+	},
+	"Terrain3DRegion.region_size": {
+		"source": "The current region size for this region, calculated from the dimensions of the first loaded map. It should match [member Terrain3D.region_size].",
+		"translation": "该区域当前的区域尺寸，由首张加载地图的尺寸推算。它应与 [member Terrain3D.region_size] 一致。"
+	},
+	"Terrain3DRegion.sanitize_map()": {
+		"source": "Validates and adjusts the map size and format if possible, or creates a usable blank image in the right size and format.",
+		"translation": "在可能的情况下校验并调整贴图的尺寸与格式，否则创建一个尺寸与格式正确的可用空白图像。"
+	},
+	"Terrain3DRegion.sanitize_maps()": {
+		"source": "Sanitizes all map types. See [method sanitize_map].",
+		"translation": "对所有贴图类型执行清理。见 [method sanitize_map]。"
+	},
+	"Terrain3DRegion.save()": {
+		"source": "Saves this region to the current file name. - path - specifies a directory and file name to use from now on. - 16-bit - saves this region with 16-bit height map instead of 32-bit. This process is lossy. Does not change the bit depth in memory. - color_compress_mode - compresses the color map on save. Only works in the editor.",
+		"translation": "将本区域保存到当前文件名。- path - 指定今后要使用的目录与文件名。- 16-bit - 以 16 位高度图而非 32 位保存该区域，此过程有损，不改变内存中的位深。- color_compress_mode - 保存时压缩颜色图，仅在编辑器中有效。"
+	},
+	"Terrain3DRegion.set_data()": {
+		"source": "Overwrites all local variables with values in the dictionary.",
+		"translation": "用字典中的值覆盖所有局部变量。"
+	},
+	"Terrain3DRegion.set_map()": {
+		"source": "Assigns the provided map to the desired map type.",
+		"translation": "将提供的贴图赋给指定的贴图类型。"
+	},
+	"Terrain3DRegion.set_maps()": {
+		"source": "Expects an array with three images in it, and assigns them to the height, control, and color maps.",
+		"translation": "期望一个包含三张图像的数组，并将它们分别赋给高度图、控制图与颜色图。"
+	},
+	"Terrain3DRegion.update_height()": {
+		"source": "When sculpting, this is called to provide the current height. It may expand the vertical bounds, which is used to calculate the terrain AABB.",
+		"translation": "雕刻时会调用它来提供当前高度。它可能扩展垂直边界，用于计算地形 AABB。"
+	},
+	"Terrain3DRegion.update_heights()": {
+		"source": "When sculpting the terrain, this is called to provide both a low and high height. It may expand the vertical bounds, which is used to calculate the terrain AABB.",
+		"translation": "雕刻地形时会调用它来同时提供最低与最高高度。它可能扩展垂直边界，用于计算地形 AABB。"
+	},
+	"Terrain3DRegion.validate_map_size()": {
+		"source": "This validates the map size according to previously loaded maps.",
+		"translation": "根据先前加载的贴图校验贴图尺寸。"
+	},
+	"Terrain3DRegion.version": {
+		"source": "The data format version. This is independent of the Terrain3D version, though they often align.",
+		"translation": "数据格式版本。它独立于 Terrain3D 版本，尽管两者经常一致。"
+	},
+	"Terrain3DRegion.vertex_spacing": {
+		"source": "Stored instancer transforms are laterally scaled by this value. This value is manage by the instancer on loading or when [member Terrain3D.vertex_spacing] is set, and shouldn't be manually adjusted.",
+		"translation": "存储的 instancer 变换会按此值横向缩放。该值由 instancer 在加载时或设置 [member Terrain3D.vertex_spacing] 时管理，不应手动调整。"
+	},
+	"Terrain3DTextureAsset.albedo_color": {
+		"source": "This color is multiplied by the albedo texture in the shader.",
+		"translation": "该颜色会在着色器中与反照率纹理相乘。"
+	},
+	"Terrain3DTextureAsset.albedo_texture": {
+		"source": "The texture file with albedo on RGB and height on A.",
+		"translation": "纹理文件，RGB 通道为反照率，A 通道为高度。"
+	},
+	"Terrain3DTextureAsset.ao_light_affect": {
+		"source": "This value is applied directly to the AO_LIGHT_AFFECT in the shader, which dictates how much ambient occlusion affects light from Light3Ds. 0 means AO only affects ambient light. 1 means it also affects lights.",
+		"translation": "该值直接应用到着色器中的 AO_LIGHT_AFFECT，决定环境光遮蔽对 Light3D 光照的影响程度。0 表示 AO 只影响环境光，1 表示也影响灯光。"
+	},
+	"Terrain3DTextureAsset.ao_strength": {
+		"source": "The strength of ambient occlusion, which darkens areas of this texture dictated by the ambient occlusion map. If you have not provided an AO texture, an AO value is approximated by the normal map automatically.",
+		"translation": "环境光遮蔽强度，用于压暗由环境光遮蔽图决定的区域。若未提供 AO 纹理，着色器会根据法线贴图自动近似出 AO 值。"
+	},
+	"Terrain3DTextureAsset.clear()": {
+		"source": "Clears the texture files and settings.",
+		"translation": "清空纹理文件与设置。"
+	},
+	"Terrain3DTextureAsset.detiling_rotation": {
+		"source": "The shader rotates UV lookups in a detiling pattern based on this value.",
+		"translation": "着色器依据该值以去平铺的方式旋转 UV 查询。"
+	},
+	"Terrain3DTextureAsset.detiling_shift": {
+		"source": "The shader laterally shifts UV lookups in a detiling pattern based on this value.",
+		"translation": "着色器依据该值以去平铺的方式横向偏移 UV 查询。"
+	},
+	"Terrain3DTextureAsset.displacement_offset": {
+		"source": "Offset that can be used to raise or lower the displaced surface height for this material. Example: slightly lowering a cobblestone texture so the tops of the cobbles match collision.",
+		"translation": "可用于抬高或降低该材质位移表面的高度。\n\t\t\t例如略微下压鹅卵石纹理，使鹅卵石顶部与碰撞面吻合。"
+	},
+	"Terrain3DTextureAsset.displacement_scale": {
+		"source": "The scale of the displaced surface height for this material.",
+		"translation": "该材质位移表面的高度缩放。"
+	},
+	"Terrain3DTextureAsset.get_highlight_color()": {
+		"source": "Returns the color of the current highlight, if any.",
+		"translation": "返回当前高亮的颜色（若存在）。"
+	},
+	"Terrain3DTextureAsset.get_thumbnail()": {
+		"source": "Returns the generated thumbnail.",
+		"translation": "返回生成的缩略图。"
+	},
+	"Terrain3DTextureAsset.id": {
+		"source": "The user settable ID of the texture, between 0 and 31. You can change this to reorder textures in the list, however it won't change the ID painted on the terrain.",
+		"translation": "用户可设置的纹理 ID，范围 0 到 31。可修改它来调整纹理在列表中的顺序，但不会改变已绘制在地形上的 ID。"
+	},
+	"Terrain3DTextureAsset.is_highlighted()": {
+		"source": "Returns true if this texture is currently highlighted on the ground. For editor use.",
+		"translation": "若该纹理当前在地面上被高亮则返回 true。供编辑器使用。"
+	},
+	"Terrain3DTextureAsset.name": {
+		"source": "A user specified name for this texture set.",
+		"translation": "用户为该纹理集指定的名称。"
+	},
+	"Terrain3DTextureAsset.normal_depth": {
+		"source": "Increases or decreases the strength of the normal texture.",
+		"translation": "增大或减小法线纹理的强度。"
+	},
+	"Terrain3DTextureAsset.normal_texture": {
+		"source": "The texture file with normal on RGB and roughness on A.",
+		"translation": "纹理文件，RGB 通道为法线，A 通道为粗糙度。"
+	},
+	"Terrain3DTextureAsset.roughness": {
+		"source": "Increases or decreases the roughness texture values.",
+		"translation": "增大或减小粗糙度纹理的数值。"
+	},
+	"Terrain3DTextureAsset.set_highlighted()": {
+		"source": "Enables or disables adding a random highlight color to this texture wherever placed on the ground.",
+		"translation": "启用或禁用在地面上所有使用该纹理的位置添加随机高亮颜色。"
+	},
+	"Terrain3DTextureAsset.uv_scale": {
+		"source": "The scale of the textures.",
+		"translation": "纹理的缩放。"
+	},
+	"Terrain3DUtil.as_float()": {
+		"source": "Returns a float typed variable with the contents of the memory stored in value, an integer typed variable. This function does not convert integer values to float values (e.g. 4 -> 4.0). It reinterprets the memory block as if it were a float. If the data in value was a valid integer, it is now an invalid float. [code skip-lint]my_float == util.as_float(util.as_uint(my_float))[/code] See [method as_uint] for the opposite.",
+		"translation": "返回一个 float 类型变量，其内容是 value（一个整数类型变量）所占内存的原始数据。此函数不会把整数转换为浮点数（如 4 -> 4.0），而是把这段内存按浮点重新解释。若 value 中原本是合法整数，重解释后就是一个无效的浮点值。[code skip-lint]my_float == util.as_float(util.as_uint(my_float))[/code] 反向操作见 [method as_uint]。"
+	},
+	"Terrain3DUtil.as_uint()": {
+		"source": "Returns an integer typed variable with the contents of the memory stored in value, a float typed variable. This function does not convert float values to integer values (e.g. 4.0 -> 4). It reinterprets the memory block as if it were an integer. If the data in value was a valid float, it is now a valid integer, but probably an unexepctedly large value. [code skip-lint]my_int == util.as_uint(util.as_float(my_int))[/code] See [method as_float] for the opposite.",
+		"translation": "返回一个整数类型变量，其内容是 value（一个 float 类型变量）所占内存的原始数据。此函数不会把浮点数转换为整数（如 4.0 -> 4），而是把这段内存按整数重新解释。若 value 中原本是合法浮点，重解释后仍是合法整数，但通常是一个意外的大数值。[code skip-lint]my_int == util.as_uint(util.as_float(my_int))[/code] 反向操作见 [method as_float]。"
+	},
+	"Terrain3DUtil.black_to_alpha()": {
+		"source": "Receives an image with a black background and returns one with a transparent background, aka an alpha mask.",
+		"translation": "接收一张黑色背景的图像，返回一张透明背景（即 alpha 遮罩）的图像。"
+	},
+	"Terrain3DUtil.enc_auto()": {
+		"source": "Returns a control map uint with the auto shader bit set. See the top description for usage.",
+		"translation": "返回设置了自动着色器位的控制图 uint 值。用法见顶部说明。"
+	},
+	"Terrain3DUtil.enc_base()": {
+		"source": "Returns a control map uint with the base texture ID encoded. See the top description for usage.",
+		"translation": "返回编码了基础纹理 ID 的控制图 uint 值。用法见顶部说明。"
+	},
+	"Terrain3DUtil.enc_blend()": {
+		"source": "Returns a control map uint with the blend value encoded. See the top description for usage.",
+		"translation": "返回编码了混合值的控制图 uint 值。用法见顶部说明。"
+	},
+	"Terrain3DUtil.enc_hole()": {
+		"source": "Returns a control map uint with the hole bit set. See the top description for usage.",
+		"translation": "返回设置了洞位的控制图 uint 值。用法见顶部说明。"
+	},
+	"Terrain3DUtil.enc_nav()": {
+		"source": "Returns a control map uint with the nav bit set. See the top description for usage.",
+		"translation": "返回设置了导航位的控制图 uint 值。用法见顶部说明。"
+	},
+	"Terrain3DUtil.enc_overlay()": {
+		"source": "Returns a control map uint with the overlay texture ID encoded. See the top description for usage.",
+		"translation": "返回编码了叠加纹理 ID 的控制图 uint 值。用法见顶部说明。"
+	},
+	"Terrain3DUtil.enc_uv_rotation()": {
+		"source": "Returns a control map uint with the texture rotation encoded. See the top description for usage. See [method get_uv_rotation] for values.",
+		"translation": "返回编码了纹理旋转的控制图 uint 值。用法见顶部说明，取值见 [method get_uv_rotation]。"
+	},
+	"Terrain3DUtil.enc_uv_scale()": {
+		"source": "Returns a control map uint with the texture scale encoded. See the top description for usage. See [method get_uv_scale] for values.",
+		"translation": "返回编码了纹理缩放的控制图 uint 值。用法见顶部说明，取值见 [method get_uv_scale]。"
+	},
+	"Terrain3DUtil.filename_to_location()": {
+		"source": "Converts a file name string like [code skip-lint]terrain3d-01_02.res[/code] to a region location like [code skip-lint](-1, 2)[/code]. - is negative, _ is positive.",
+		"translation": "把形如 [code skip-lint]terrain3d-01_02.res[/code] 的文件名字符串转换为形如 [code skip-lint](-1, 2)[/code] 的区域坐标。`-` 表示负值，`_` 表示正值。"
+	},
+	"Terrain3DUtil.get_base()": {
+		"source": "Returns the base texture ID from a control map pixel.",
+		"translation": "从控制图的一个像素中取出基础纹理 ID。"
+	},
+	"Terrain3DUtil.get_blend()": {
+		"source": "Returns the blend value from a control map pixel.",
+		"translation": "从控制图的一个像素中取出混合值。"
+	},
+	"Terrain3DUtil.get_compress_mode()": {
+		"source": "Converts a Godot [code skip-lint]Image.Format[/code] enum value to a [enum Terrain3D.CompressMode] enum value (equivalent to Godot [code skip-lint]Image.CompressMode[/code]). e.g. Input [code skip-lint]Image::FORMAT_DXT5[/code] and receive Godot [code skip-lint]Terrain3D.CompressMode.COMPRESS_S3TC[/code].",
+		"translation": "把 Godot 的 [code skip-lint]Image.Format[/code] 枚举值转换为 [enum Terrain3D.CompressMode] 枚举值（等价于 Godot 的 [code skip-lint]Image.CompressMode[/code]）。例如输入 [code skip-lint]Image::FORMAT_DXT5[/code] 得到 [code skip-lint]Terrain3D.CompressMode.COMPRESS_S3TC[/code]。"
+	},
+	"Terrain3DUtil.get_filled_image()": {
+		"source": "Returns an Image filled with a specified color and format. If [code skip-lint]color.a < 0[/code], its filled with a checkered pattern multiplied by [code skip-lint]color.rgb[/code]. The behavior changes if a compressed format is requested: - If the editor is running and the format is DXT1, DXT5, or BPTC_RGBA, it returns a filled image in the requested color and format. - All other compressed formats return a blank image in that format. The reason for this is the Image compression library is available only in the editor. And it is unreliable, offering little control over the output format, choosing automatically and often wrong. We have selected a few compressed formats it gets right.",
+		"translation": "返回一张填充了指定颜色与格式的 Image。若 [code skip-lint]color.a < 0[/code]，则用棋盘格图案乘以 [code skip-lint]color.rgb[/code] 填充。请求压缩格式时行为有所不同：- 若编辑器正在运行且格式为 DXT1、DXT5 或 BPTC_RGBA，返回按请求颜色与格式填充的图像。- 其他所有压缩格式返回该格式的空白图像。原因是图像压缩库仅在编辑器中可用，且不可靠——它几乎不提供对输出格式的控制，会自动选择且经常选错。我们只挑选了少数它能正确处理格式。"
+	},
+	"Terrain3DUtil.get_min_max()": {
+		"source": "Returns the minimum and maximum r channel values of an Image. Used for heightmaps.",
+		"translation": "返回一张 Image 的 R 通道最小与最大值。用于高度图。"
+	},
+	"Terrain3DUtil.get_overlay()": {
+		"source": "Returns the overlay texture ID from a control map pixel.",
+		"translation": "从控制图的一个像素中取出叠加纹理 ID。"
+	},
+	"Terrain3DUtil.get_thumbnail()": {
+		"source": "Returns an Image normalized and converted to RGB8. Used for creating a human viewable image of a heightmap, at any size.",
+		"translation": "返回一张归一化并转换为 RGB8 的 Image。用于在任意尺寸下生成便于人眼查看的高度图预览。"
+	},
+	"Terrain3DUtil.get_uv_rotation()": {
+		"source": "Returns the texture rotation from a control map pixel. Values are 0 - 15, which provides degrees when multiplied by 22.5. (360/16).",
+		"translation": "从控制图的一个像素中取出纹理旋转值。取值 0 - 15，乘以 22.5 即为角度（360/16）。"
+	},
+	"Terrain3DUtil.get_uv_scale()": {
+		"source": "Returns the texture scale modification from a control map pixel. Values are an index into the array `{ 0, 20, 40, 60, 80, -60, -40, -20 }`. 0 indicates no scale modification. Index 2 indicates a 40% increase in texture scale at that pixel. Index -1 or 7 indicates a -20% texture scale change.",
+		"translation": "从控制图的一个像素中取出纹理缩放修改值。取值是数组 `{ 0, 20, 40, 60, 80, -60, -40, -20 }` 的下标。0 表示不做缩放修改，下标 2 表示该像素纹理缩放增加 40%，下标 -1 或 7 表示缩放减少 20%。"
+	},
+	"Terrain3DUtil.is_auto()": {
+		"source": "Returns true if the control map pixel has the autoshader bit set.",
+		"translation": "若该控制图像素设置了自动着色器位则返回 true。"
+	},
+	"Terrain3DUtil.is_hole()": {
+		"source": "Returns true if the control map pixel has the hole bit set.",
+		"translation": "若该控制图像素设置了洞位则返回 true。"
+	},
+	"Terrain3DUtil.is_nav()": {
+		"source": "Returns true if the control map pixel has the nav bit set.",
+		"translation": "若该控制图像素设置了导航位则返回 true。"
+	},
+	"Terrain3DUtil.load_image()": {
+		"source": "Loads a file from disk and returns an Image. [code skip-lint]filename[/code] - The file name on disk to load. Loads EXR, R16/RAW, PNG, or a ResourceLoader format (jpg, res, tres, etc). [code skip-lint]cache_mode[/code] - Send this flag to the resource loader to force caching or not. [code skip-lint]height_range[/code] - Heights for R16 format. x=Min & y=Max value ranges. Required for R16 import. [code skip-lint]size[/code] - Image dimensions for R16 format. Default (0,0) auto detects size, assuming square images. Required for non-square R16.",
+		"translation": "从磁盘加载文件并返回 Image。[code skip-lint]filename[/code] - 要加载的磁盘文件名，支持 EXR、R16/RAW、PNG 或 ResourceLoader 支持的格式（jpg、res、tres 等）。[code skip-lint]cache_mode[/code] - 传给资源加载器以强制启用或禁用缓存。[code skip-lint]height_range[/code] - R16 格式的高度范围，x 为最小值、y 为最大值，R16 导入必需。[code skip-lint]size[/code] - R16 格式的图像尺寸，默认 (0,0) 会自动识别尺寸（假定为正方形），非正方形 R16 必需指定。"
+	},
+	"Terrain3DUtil.location_to_filename()": {
+		"source": "Converts a region location like [code skip-lint](-1, 2)[/code] to a file name string like [code skip-lint]terrain3d-01_02.res[/code]. - is negative, _ is positive.",
+		"translation": "把形如 [code skip-lint](-1, 2)[/code] 的区域坐标转换为形如 [code skip-lint]terrain3d-01_02.res[/code] 的文件名字符串。`-` 表示负值，`_` 表示正值。"
+	},
+	"Terrain3DUtil.luminance_to_height()": {
+		"source": "Generates a greyscale RGB8 height texture from the luminance values of the source image.",
+		"translation": "根据源图像的亮度值生成灰度 RGB8 高度纹理。"
+	},
+	"Terrain3DUtil.pack_image()": {
+		"source": "Returns an RGBA Image packed for terrain usage. - [code skip-lint]src_rgb[/code] - The source Image for the RGB channels. - [code skip-lint]src_a[/code] - The source image for the A channel. - [code skip-lint]invert_green[/code] - Inverts the green channel to convert between OpenGL and DirectX normal maps. - [code skip-lint]invert_alpha[/code] - Inverts the alpha channel to convert between Roughness and Smoothness maps. - [code skip-lint]normalize_alpha[/code] - Normalizes the alpha channel to use full range for height map. - [code skip-lint]alpha_channel[/code] - The channel index (0-3: R,G,B,A) to use from src_a for the alpha channel. - [code skip-lint]ao_channel[/code] - The channel index (0-3: R,G,B,A) to use from src_ao for the ambient occlusion channel.",
+		"translation": "返回一张按地形用途打包的 RGBA Image。- [code skip-lint]src_rgb[/code] - 提供 RGB 通道的源图像。- [code skip-lint]src_a[/code] - 提供 A 通道的源图像。- [code skip-lint]invert_green[/code] - 反转绿通道，用于在 OpenGL 与 DirectX 法线贴图之间转换。- [code skip-lint]invert_alpha[/code] - 反转 alpha 通道，用于在粗糙度与光滑度贴图之间转换。- [code skip-lint]normalize_alpha[/code] - 归一化 alpha 通道以充分利用高度图的值域。- [code skip-lint]alpha_channel[/code] - 从 src_a 中取用的通道索引（0-3：R,G,B,A）。- [code skip-lint]ao_channel[/code] - 从 src_ao 中取用于环境光遮蔽通道的索引（0-3：R,G,B,A）。"
+	}
+}
