@@ -1,0 +1,538 @@
+# 简体中文翻译（Terrain3D 插件界面）
+# 本文件基于 MIT 许可证分发。
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Terrain3D\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# ---------------------------------------------------------------------------
+# Toolbar tooltips
+#
+# Only the tooltip is translated. The button node name is derived from the same
+# English string and is used by get_button() for the keyboard shortcuts, so it
+# must not change.
+# ---------------------------------------------------------------------------
+msgid "Add Region (E)"
+msgstr "添加区域 (E)"
+
+msgid "Remove Region"
+msgstr "移除区域"
+
+msgid "Raise (R)"
+msgstr "抬升 (R)"
+
+msgid "Lower (R)"
+msgstr "压低 (R)"
+
+msgid "Smooth (Shift)"
+msgstr "平滑 (Shift)"
+
+msgid "Height (H)"
+msgstr "高度 (H)"
+
+msgid "Slope (S)"
+msgstr "坡度 (S)"
+
+msgid "Paint Texture (B)"
+msgstr "绘制纹理 (B)"
+
+msgid "Spray Texture (V)"
+msgstr "喷涂纹理 (V)"
+
+msgid "Paint Autoshader (A)"
+msgstr "绘制自动着色 (A)"
+
+msgid "Disable Autoshader (A)"
+msgstr "关闭自动着色 (A)"
+
+msgid "Paint Color (C)"
+msgstr "绘制颜色 (C)"
+
+msgid "Remove Color (C)"
+msgstr "移除颜色 (C)"
+
+msgid "Paint Wetness (W)"
+msgstr "绘制湿度 (W)"
+
+msgid "Remove Wetness (W)"
+msgstr "移除湿度 (W)"
+
+msgid "Add Holes (X)"
+msgstr "添加孔洞 (X)"
+
+msgid "Remove Holes (X)"
+msgstr "移除孔洞 (X)"
+
+msgid "Paint Navigable Area (N)"
+msgstr "绘制可通行区域 (N)"
+
+msgid "Remove Navigable Area (N)"
+msgstr "移除可通行区域 (N)"
+
+msgid "Instance Meshes (I)"
+msgstr "实例化网格 (I)"
+
+msgid "Remove Meshes (I)"
+msgstr "移除网格 (I)"
+
+msgid "Road (D)"
+msgstr "道路 (D)"
+
+# ---------------------------------------------------------------------------
+# Bottom bar settings
+#
+# Keys are the strings that end up in the widget, which is either the explicit
+# "label" of a setting or its "name" after GDScript's capitalize() turned
+# snake_case into Title Case. capitalize() leaves Chinese untouched, so these
+# render unchanged and the trailing ":" is appended by tool_settings.gd.
+# ---------------------------------------------------------------------------
+msgid "Click the terrain to add a region. CTRL+Click to remove. Or select another tool on the left."
+msgstr "点击地形添加区域。按住 CTRL 点击可移除。也可以在左侧选择其他工具。"
+
+# Setting tooltips (hover text on the bottom bar controls)
+msgid "Pick Height from the terrain."
+msgstr "在地形上拾取高度。"
+
+msgid "Pick Color from the terrain."
+msgstr "在地形上拾取颜色。"
+
+msgid "Pick Wetness from the terrain."
+msgstr "在地形上拾取湿度。"
+
+msgid "Pick Texture from the terrain."
+msgstr "在地形上拾取纹理。"
+
+msgid "Pick Angle from the terrain."
+msgstr "在地形上拾取角度。"
+
+msgid "Pick Scale from the terrain."
+msgstr "在地形上拾取缩放。"
+
+msgid "Pick a Mesh asset from the terrain, within an instancer cell. (See overlays.)"
+msgstr "在实例化单元格内的地形上拾取网格资产。（参见叠加层。）"
+
+msgid "Pick point on the Terrain"
+msgstr "在地形上拾取控制点"
+
+msgid "Enable Instances"
+msgstr "启用实例"
+
+msgid "Highlight "
+msgstr "高亮"
+
+msgid "Instances"
+msgstr "实例"
+
+msgid "Edit Asset"
+msgstr "编辑资产"
+
+msgid "Clear Asset"
+msgstr "清除资产"
+
+msgid "Meshes"
+msgstr "网格"
+
+msgid "Region"
+msgstr "区域"
+
+msgid "Cursor Pos"
+msgstr "光标位置"
+
+# "Height", "Slope" and "Texture" are already covered by the bottom bar
+# section above; "Auto" by the enumeration section.
+
+msgid "Add Regions While Sculpting"
+msgstr "雕刻时自动添加区域"
+
+msgid "Angle"
+msgstr "角度"
+
+msgid "Auto Apply"
+msgstr "自动应用"
+
+msgid "Dynamic"
+msgstr "动态"
+
+msgid "Elevation"
+msgstr "高程"
+
+msgid "Fixed Spin (Around Y)"
+msgstr "固定旋转（绕 Y 轴）"
+
+msgid "Fixed Tilt"
+msgstr "固定倾斜"
+
+msgid "Invert"
+msgstr "反向"
+
+msgid "On Collision"
+msgstr "碰撞时"
+
+msgid "Points"
+msgstr "控制点"
+
+msgid "Random Height ±"
+msgstr "高度随机 ±"
+
+msgid "Random Hue Shift ±"
+msgstr "色相随机 ±"
+
+msgid "Random Scale ±"
+msgstr "缩放随机 ±"
+
+msgid "Random Tilt ±"
+msgstr "倾斜随机 ±"
+
+msgid "Raycast Height"
+msgstr "射线检测高度"
+
+msgid "Scale"
+msgstr "缩放"
+
+msgid "Texture"
+msgstr "纹理"
+
+msgid "Texture Filter"
+msgstr "纹理过滤"
+
+msgid "Align To Normal"
+msgstr "对齐到法线"
+
+msgid "Align To View"
+msgstr "对齐到视图"
+
+msgid "Brush Spin Speed"
+msgstr "笔刷旋转速度"
+
+msgid "Color"
+msgstr "颜色"
+
+msgid "Drawable"
+msgstr "可绘制"
+
+msgid "Fixed Scale"
+msgstr "固定缩放"
+
+msgid "Gamma"
+msgstr "伽马"
+
+msgid "Height"
+msgstr "高度"
+
+msgid "Height Offset"
+msgstr "高度偏移"
+
+msgid "Margin"
+msgstr "边距"
+
+msgid "Random Darken"
+msgstr "随机变暗"
+
+msgid "Random Spin"
+msgstr "随机旋转"
+
+msgid "Roughness"
+msgstr "粗糙度"
+
+msgid "Show Brush Texture"
+msgstr "显示笔刷纹理"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Slope"
+msgstr "坡度"
+
+msgid "Strength"
+msgstr "强度"
+
+msgid "Vertex Color"
+msgstr "顶点色"
+
+# ---------------------------------------------------------------------------
+# Road dock
+# ---------------------------------------------------------------------------
+msgid "Road"
+msgstr "道路"
+
+msgid "Apply Road"
+msgstr "应用道路"
+
+msgid "Rebuild All Roads"
+msgstr "重建所有道路"
+
+msgid "Bake Roads"
+msgstr "烘焙道路"
+
+msgid "Road Settings"
+msgstr "道路设置"
+
+msgid "No data directory specified. Select a directory then save the scene to write data."
+msgstr "未指定数据目录。请先选择一个目录并保存场景，数据才会写入磁盘。"
+
+msgid "\"%s\" is %.2f m wide, but the terrain grid is %.2f m. Roads narrower than %.2f m cannot have a smooth edge and will look uneven. Increase the width or reduce Vertex Spacing."
+msgstr "\"%s\" 宽 %.2f 米，但地形网格是 %.2f 米。窄于 %.2f 米的路无法获得平滑边缘，看起来会不均匀。请加宽路面，或减小 Vertex Spacing。"
+
+msgid "No road selected."
+msgstr "未选中任何道路。"
+
+msgid "Click the terrain to add a point. Press Esc to finish."
+msgstr "点击地形添加控制点，按 Esc 结束绘制。"
+
+msgid "Roads"
+msgstr "道路列表"
+
+msgid "Selected Road"
+msgstr "选中的道路"
+
+msgid "Selected Point"
+msgstr "选中的控制点"
+
+# Road properties
+msgid "Width"
+msgstr "路宽"
+
+msgid "Tension"
+msgstr "张力"
+
+msgid "Simplify"
+msgstr "点抽稀"
+
+msgid "Smooth"
+msgstr "平滑次数"
+
+msgid "Max Curvature"
+msgstr "最大曲率"
+
+msgid "Elevation Mode"
+msgstr "高程模式"
+
+msgid "Max Grade"
+msgstr "最大坡度"
+
+msgid "Max Cut"
+msgstr "最大挖方"
+
+msgid "Max Fill"
+msgstr "最大填方"
+
+msgid "Relief Texture"
+msgstr "凹凸纹理"
+
+msgid "Relief Scale"
+msgstr "凹凸尺度"
+
+msgid "Relief Angle"
+msgstr "凹凸角度"
+
+msgid "Relief Min Height"
+msgstr "凹凸最低高度"
+
+msgid "Relief Max Height"
+msgstr "凹凸最高高度"
+
+msgid "Relief Mode"
+msgstr "凹凸采样模式"
+
+msgid "Road Texture"
+msgstr "路面纹理"
+
+msgid "Blend Band"
+msgstr "混合带宽"
+
+msgid "Blend Jitter"
+msgstr "边缘抖动"
+
+msgid "UV Scale"
+msgstr "UV 缩放"
+
+msgid "Align UV"
+msgstr "UV 对齐走向"
+
+msgid "Edge Margin"
+msgstr "路缘平台宽度"
+
+msgid "Edge Falloff"
+msgstr "羽化距离"
+
+msgid "Falloff Ease"
+msgstr "羽化曲线指数"
+
+msgid "Mark Navigation"
+msgstr "标记可行走区域"
+
+msgid "Carve Holes"
+msgstr "挖洞"
+
+# Point properties
+msgid "Width Override"
+msgstr "路宽覆盖"
+
+msgid "Corner Mode"
+msgstr "拐角模式"
+
+msgid "Snap Mode"
+msgstr "吸附模式"
+
+# Enumerations
+msgid "Follow Curve"
+msgstr "跟随曲线"
+
+msgid "Project Terrain"
+msgstr "投影地形"
+
+msgid "Project Smooth"
+msgstr "投影并平滑"
+
+msgid "Auto"
+msgstr "自动"
+
+msgid "Straight"
+msgstr "直线"
+
+msgid "Free"
+msgstr "自由"
+
+msgid "Inherit"
+msgstr "继承"
+
+msgid "Snap"
+msgstr "吸附"
+
+msgid "Pin Y"
+msgstr "固定高度"
+
+msgid "Curve"
+msgstr "沿曲线"
+
+msgid "World"
+msgstr "世界坐标"
+
+# Language
+msgid "Language"
+msgstr "语言"
+
+msgid "Follow System"
+msgstr "跟随系统"
+
+msgid "English"
+msgstr "English"
+
+msgid "Simplified Chinese"
+msgstr "简体中文"
+
+# ---------------------------------------------------------------------------
+# Brush captions
+#
+# The keys are the .exr file names in title case (Circle0, Peak1, ...), which is
+# what the brush gallery shows. Node names are untouched: tr() falls through to
+# the id, so a brush without an entry here still displays its file name.
+# ---------------------------------------------------------------------------
+msgid "Acrylic1"
+msgstr "丙烯刷 1"
+
+msgid "Circle0"
+msgstr "圆形刷 0"
+
+msgid "Circle1"
+msgstr "圆形刷 1"
+
+msgid "Circle2"
+msgstr "圆形刷 2"
+
+msgid "Circle3"
+msgstr "圆形刷 3"
+
+msgid "Circle4"
+msgstr "圆形刷 4"
+
+msgid "Hill1"
+msgstr "山丘刷 1"
+
+msgid "Hill2"
+msgstr "山丘刷 2"
+
+msgid "Mountain1"
+msgstr "山脉刷 1"
+
+msgid "Mountain2"
+msgstr "山脉刷 2"
+
+msgid "Mountain3"
+msgstr "山脉刷 3"
+
+msgid "Mountain4"
+msgstr "山脉刷 4"
+
+msgid "Peak1"
+msgstr "山峰刷 1"
+
+msgid "Peak2"
+msgstr "山峰刷 2"
+
+msgid "Peak3"
+msgstr "山峰刷 3"
+
+msgid "Ring1"
+msgstr "环刷 1"
+
+msgid "Smoke"
+msgstr "烟雾刷"
+
+msgid "Square1"
+msgstr "方形刷 1"
+
+msgid "Square2"
+msgstr "方形刷 2"
+
+msgid "Square3"
+msgstr "方形刷 3"
+
+msgid "Square4"
+msgstr "方形刷 4"
+
+msgid "Square5"
+msgstr "方形刷 5"
+
+msgid "Stones"
+msgstr "石块刷"
+
+msgid "Terrain1"
+msgstr "地形刷 1"
+
+msgid "Terrain2"
+msgstr "地形刷 2"
+
+msgid "Terrain3"
+msgstr "地形刷 3"
+
+msgid "Terrain4"
+msgstr "地形刷 4"
+
+msgid "Terrain5"
+msgstr "地形刷 5"
+
+msgid "Terrain6"
+msgstr "地形刷 6"
+
+msgid "Texture1"
+msgstr "纹理刷 1"
+
+msgid "Texture2"
+msgstr "纹理刷 2"
+
+msgid "Texture3"
+msgstr "纹理刷 3"
+
+msgid "Texture4"
+msgstr "纹理刷 4"
+
+msgid "Texture5"
+msgstr "纹理刷 5"
+
+msgid "Vegetation1"
+msgstr "植被刷 1"

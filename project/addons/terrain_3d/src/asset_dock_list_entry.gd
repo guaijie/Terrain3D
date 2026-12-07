@@ -2,6 +2,8 @@
 class_name Terrain3DListEntry 
 extends MarginContainer
 
+const I18n: Script = preload("res://addons/terrain_3d/src/locales/i18n.gd")
+
 signal changed(resource: Resource)
 signal hovered
 signal clicked
@@ -82,7 +84,7 @@ func setup_buttons() -> void:
 		button_enabled.set_custom_minimum_size(icon_size)
 		button_enabled.set_h_size_flags(Control.SIZE_SHRINK_END)
 		button_enabled.set_visible(resource != null)
-		button_enabled.tooltip_text = "Enable Instances"
+		button_enabled.tooltip_text = I18n.translate("Enable Instances")
 		button_enabled.toggle_mode = true
 		button_enabled.mouse_filter = Control.MOUSE_FILTER_PASS
 		button_enabled.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
@@ -93,7 +95,7 @@ func setup_buttons() -> void:
 	button_highlight.set_custom_minimum_size(icon_size)
 	button_highlight.set_h_size_flags(Control.SIZE_SHRINK_END)
 	button_highlight.set_visible(resource != null)
-	button_highlight.tooltip_text = "Highlight " + ( "Instances" if type == Terrain3DAssets.TYPE_MESH else "Texture" )
+	button_highlight.tooltip_text = I18n.translate("Highlight ") + ( I18n.translate("Instances") if type == Terrain3DAssets.TYPE_MESH else I18n.translate("Texture") )
 	button_highlight.toggle_mode = true
 	button_highlight.mouse_filter = Control.MOUSE_FILTER_PASS
 	button_highlight.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
@@ -105,7 +107,7 @@ func setup_buttons() -> void:
 	button_edit.set_custom_minimum_size(icon_size)
 	button_edit.set_h_size_flags(Control.SIZE_SHRINK_END)
 	button_edit.set_visible(resource != null)
-	button_edit.tooltip_text = "Edit Asset"
+	button_edit.tooltip_text = I18n.translate("Edit Asset")
 	button_edit.mouse_filter = Control.MOUSE_FILTER_PASS
 	button_edit.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	button_edit.pressed.connect(_on_edit_clicked)
@@ -119,7 +121,7 @@ func setup_buttons() -> void:
 	button_clear.set_custom_minimum_size(icon_size)
 	button_clear.set_h_size_flags(Control.SIZE_SHRINK_END)
 	button_clear.set_visible(resource != null)
-	button_clear.tooltip_text = "Clear Asset"
+	button_clear.tooltip_text = I18n.translate("Clear Asset")
 	button_clear.mouse_filter = Control.MOUSE_FILTER_PASS
 	button_clear.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	button_clear.pressed.connect(_on_clear_clicked)

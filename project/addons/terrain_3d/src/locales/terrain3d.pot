@@ -1,0 +1,536 @@
+# Translation template for the Terrain3D plugin UI.
+# This file is distributed under the MIT license.
+#
+# Regenerate the .po files from this template after adding strings. Keep the
+# section comments: they record where each group is produced in the code, which
+# is not obvious from the id alone (the bottom bar keys, for example, are the
+# setting names after GDScript's capitalize()).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Terrain3D\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# ---------------------------------------------------------------------------
+# Toolbar tooltips
+#
+# Only the tooltip is translated. The button node name comes from the same
+# English string and is used by get_button() for keyboard shortcuts.
+# ---------------------------------------------------------------------------
+msgid "Add Region (E)"
+msgstr ""
+
+msgid "Remove Region"
+msgstr ""
+
+msgid "Raise (R)"
+msgstr ""
+
+msgid "Lower (R)"
+msgstr ""
+
+msgid "Smooth (Shift)"
+msgstr ""
+
+msgid "Height (H)"
+msgstr ""
+
+msgid "Slope (S)"
+msgstr ""
+
+msgid "Paint Texture (B)"
+msgstr ""
+
+msgid "Spray Texture (V)"
+msgstr ""
+
+msgid "Paint Autoshader (A)"
+msgstr ""
+
+msgid "Disable Autoshader (A)"
+msgstr ""
+
+msgid "Paint Color (C)"
+msgstr ""
+
+msgid "Remove Color (C)"
+msgstr ""
+
+msgid "Paint Wetness (W)"
+msgstr ""
+
+msgid "Remove Wetness (W)"
+msgstr ""
+
+msgid "Add Holes (X)"
+msgstr ""
+
+msgid "Remove Holes (X)"
+msgstr ""
+
+msgid "Paint Navigable Area (N)"
+msgstr ""
+
+msgid "Remove Navigable Area (N)"
+msgstr ""
+
+msgid "Instance Meshes (I)"
+msgstr ""
+
+msgid "Remove Meshes (I)"
+msgstr ""
+
+msgid "Road (D)"
+msgstr ""
+
+# ---------------------------------------------------------------------------
+# Bottom bar settings
+#
+# Either a setting's explicit "label", or its "name" after capitalize() turned
+# snake_case into Title Case.
+# ---------------------------------------------------------------------------
+msgid "Click the terrain to add a region. CTRL+Click to remove. Or select another tool on the left."
+msgstr ""
+
+# Setting tooltips (hover text on the bottom bar controls)
+msgid "Pick Height from the terrain."
+msgstr ""
+
+msgid "Pick Color from the terrain."
+msgstr ""
+
+msgid "Pick Wetness from the terrain."
+msgstr ""
+
+msgid "Pick Texture from the terrain."
+msgstr ""
+
+msgid "Pick Angle from the terrain."
+msgstr ""
+
+msgid "Pick Scale from the terrain."
+msgstr ""
+
+msgid "Pick a Mesh asset from the terrain, within an instancer cell. (See overlays.)"
+msgstr ""
+
+msgid "Pick point on the Terrain"
+msgstr ""
+
+msgid "Enable Instances"
+msgstr ""
+
+msgid "Highlight "
+msgstr ""
+
+msgid "Instances"
+msgstr ""
+
+msgid "Edit Asset"
+msgstr ""
+
+msgid "Clear Asset"
+msgstr ""
+
+msgid "Meshes"
+msgstr ""
+
+msgid "Region"
+msgstr ""
+
+msgid "Cursor Pos"
+msgstr ""
+
+msgid "Add Regions While Sculpting"
+msgstr ""
+
+msgid "Angle"
+msgstr ""
+
+msgid "Auto Apply"
+msgstr ""
+
+msgid "Dynamic"
+msgstr ""
+
+msgid "Elevation"
+msgstr ""
+
+msgid "Fixed Spin (Around Y)"
+msgstr ""
+
+msgid "Fixed Tilt"
+msgstr ""
+
+msgid "Invert"
+msgstr ""
+
+msgid "On Collision"
+msgstr ""
+
+msgid "Points"
+msgstr ""
+
+msgid "Random Height 卤"
+msgstr ""
+
+msgid "Random Hue Shift 卤"
+msgstr ""
+
+msgid "Random Scale 卤"
+msgstr ""
+
+msgid "Random Tilt 卤"
+msgstr ""
+
+msgid "Raycast Height"
+msgstr ""
+
+msgid "Scale"
+msgstr ""
+
+msgid "Texture"
+msgstr ""
+
+msgid "Texture Filter"
+msgstr ""
+
+msgid "Align To Normal"
+msgstr ""
+
+msgid "Align To View"
+msgstr ""
+
+msgid "Brush Spin Speed"
+msgstr ""
+
+msgid "Color"
+msgstr ""
+
+msgid "Drawable"
+msgstr ""
+
+msgid "Fixed Scale"
+msgstr ""
+
+msgid "Gamma"
+msgstr ""
+
+msgid "Height"
+msgstr ""
+
+msgid "Height Offset"
+msgstr ""
+
+msgid "Margin"
+msgstr ""
+
+msgid "Random Darken"
+msgstr ""
+
+msgid "Random Spin"
+msgstr ""
+
+msgid "Roughness"
+msgstr ""
+
+msgid "Show Brush Texture"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Slope"
+msgstr ""
+
+msgid "Strength"
+msgstr ""
+
+msgid "Vertex Color"
+msgstr ""
+
+# ---------------------------------------------------------------------------
+# Road dock
+# ---------------------------------------------------------------------------
+msgid "Road"
+msgstr ""
+
+msgid "Apply Road"
+msgstr ""
+
+msgid "Rebuild All Roads"
+msgstr ""
+
+msgid "Bake Roads"
+msgstr ""
+
+msgid "Road Settings"
+msgstr ""
+
+msgid "No data directory specified. Select a directory then save the scene to write data."
+msgstr ""
+
+msgid "\"%s\" is %.2f m wide, but the terrain grid is %.2f m. Roads narrower than %.2f m cannot have a smooth edge and will look uneven. Increase the width or reduce Vertex Spacing."
+msgstr ""
+
+msgid "No road selected."
+msgstr ""
+
+msgid "Click the terrain to add a point. Press Esc to finish."
+msgstr ""
+
+msgid "Roads"
+msgstr ""
+
+msgid "Selected Road"
+msgstr ""
+
+msgid "Selected Point"
+msgstr ""
+
+# Road properties
+msgid "Width"
+msgstr ""
+
+msgid "Tension"
+msgstr ""
+
+msgid "Simplify"
+msgstr ""
+
+msgid "Smooth"
+msgstr ""
+
+msgid "Max Curvature"
+msgstr ""
+
+msgid "Elevation Mode"
+msgstr ""
+
+msgid "Max Grade"
+msgstr ""
+
+msgid "Max Cut"
+msgstr ""
+
+msgid "Max Fill"
+msgstr ""
+
+msgid "Relief Texture"
+msgstr ""
+
+msgid "Relief Scale"
+msgstr ""
+
+msgid "Relief Angle"
+msgstr ""
+
+msgid "Relief Min Height"
+msgstr ""
+
+msgid "Relief Max Height"
+msgstr ""
+
+msgid "Relief Mode"
+msgstr ""
+
+msgid "Road Texture"
+msgstr ""
+
+msgid "Blend Band"
+msgstr ""
+
+msgid "Blend Jitter"
+msgstr ""
+
+msgid "UV Scale"
+msgstr ""
+
+msgid "Align UV"
+msgstr ""
+
+msgid "Edge Margin"
+msgstr ""
+
+msgid "Edge Falloff"
+msgstr ""
+
+msgid "Falloff Ease"
+msgstr ""
+
+msgid "Mark Navigation"
+msgstr ""
+
+msgid "Carve Holes"
+msgstr ""
+
+# Point properties
+msgid "Width Override"
+msgstr ""
+
+msgid "Corner Mode"
+msgstr ""
+
+msgid "Snap Mode"
+msgstr ""
+
+# Enumerations
+msgid "Follow Curve"
+msgstr ""
+
+msgid "Project Terrain"
+msgstr ""
+
+msgid "Project Smooth"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Straight"
+msgstr ""
+
+msgid "Free"
+msgstr ""
+
+msgid "Inherit"
+msgstr ""
+
+msgid "Snap"
+msgstr ""
+
+msgid "Pin Y"
+msgstr ""
+
+msgid "Curve"
+msgstr ""
+
+msgid "World"
+msgstr ""
+
+# Language
+msgid "Language"
+msgstr ""
+
+msgid "Follow System"
+msgstr ""
+
+msgid "English"
+msgstr ""
+
+msgid "Simplified Chinese"
+msgstr ""
+
+# ---------------------------------------------------------------------------
+# Brush captions
+#
+# The keys are the .exr file names in title case (Circle0, Peak1, ...), which is
+# what the brush gallery shows. Node names are untouched: tr() falls through to
+# the id, so a brush without an entry here still displays its file name.
+# ---------------------------------------------------------------------------
+msgid "Acrylic1"
+msgstr ""
+
+msgid "Circle0"
+msgstr ""
+
+msgid "Circle1"
+msgstr ""
+
+msgid "Circle2"
+msgstr ""
+
+msgid "Circle3"
+msgstr ""
+
+msgid "Circle4"
+msgstr ""
+
+msgid "Hill1"
+msgstr ""
+
+msgid "Hill2"
+msgstr ""
+
+msgid "Mountain1"
+msgstr ""
+
+msgid "Mountain2"
+msgstr ""
+
+msgid "Mountain3"
+msgstr ""
+
+msgid "Mountain4"
+msgstr ""
+
+msgid "Peak1"
+msgstr ""
+
+msgid "Peak2"
+msgstr ""
+
+msgid "Peak3"
+msgstr ""
+
+msgid "Ring1"
+msgstr ""
+
+msgid "Smoke"
+msgstr ""
+
+msgid "Square1"
+msgstr ""
+
+msgid "Square2"
+msgstr ""
+
+msgid "Square3"
+msgstr ""
+
+msgid "Square4"
+msgstr ""
+
+msgid "Square5"
+msgstr ""
+
+msgid "Stones"
+msgstr ""
+
+msgid "Terrain1"
+msgstr ""
+
+msgid "Terrain2"
+msgstr ""
+
+msgid "Terrain3"
+msgstr ""
+
+msgid "Terrain4"
+msgstr ""
+
+msgid "Terrain5"
+msgstr ""
+
+msgid "Terrain6"
+msgstr ""
+
+msgid "Texture1"
+msgstr ""
+
+msgid "Texture2"
+msgstr ""
+
+msgid "Texture3"
+msgstr ""
+
+msgid "Texture4"
+msgstr ""
+
+msgid "Texture5"
+msgstr ""
+
+msgid "Vegetation1"
+msgstr ""

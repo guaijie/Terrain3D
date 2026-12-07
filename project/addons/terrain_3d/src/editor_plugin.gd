@@ -8,11 +8,13 @@ extends EditorPlugin
 const Terrain3DUI: Script = preload("res://addons/terrain_3d/src/ui.gd")
 const ExportPlugin: Script = preload("res://addons/terrain_3d/src/export_plugin.gd")
 const ASSET_DOCK: String = "res://addons/terrain_3d/src/asset_dock.tscn"
+const I18n: Script = preload("res://addons/terrain_3d/src/locales/i18n.gd")
 
 # Editor Plugin
 var debug: int = 0 # Set in _edit()
 var editor: Terrain3DEditor
 var editor_settings: EditorSettings
+var i18n: I18n
 var ui: Node # Terrain3DUI see Godot #75388
 var asset_dock: PanelContainer
 var current_region_position: Vector2
@@ -67,6 +69,10 @@ func _enter_tree() -> void:
 		print("Terrain3DEditorPlugin: _enter_tree")
 	editor = Terrain3DEditor.new()
 	setup_editor_settings()
+	# Register translations before any UI is built. The toolbar and the bottom bar
+	# resolve their labels once, in _enter_tree, so a locale set afterwards would
+	# only apply to widgets created later.
+	_setup_i18n()
 	ui = Terrain3DUI.new()
 	ui.plugin = self
 	add_child(ui)
@@ -77,6 +83,15 @@ func _enter_tree() -> void:
 	asset_dock.initialize(self)
 	export_plugin.plugin = self
 	add_export_plugin(export_plugin)
+
+
+## Registers the plugin's translations.
+##
+## Called before the UI is built, so labels created in Terrain3DUI._enter_tree()
+## resolve against a locale that is already active.
+func _setup_i18n() -> void:
+	i18n = I18n.new()
+	i18n.setup(self)
 
 
 func _exit_tree() -> void:

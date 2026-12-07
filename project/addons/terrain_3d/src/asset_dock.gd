@@ -39,6 +39,13 @@ class EdDock extends EditorDock:
 var _dock: EdDock
 var _initialized: bool = false
 var plugin: EditorPlugin
+
+
+## Resolves a plugin string through the editor's own translation tables.
+func _t(p_text: String) -> String:
+	if plugin == null or plugin.i18n == null:
+		return p_text
+	return plugin.i18n.text(p_text)
 var window: Window
 
 
@@ -310,7 +317,7 @@ func _on_tool_changed(p_tool: Terrain3DEditor.Tool, p_operation: Terrain3DEditor
 func _on_mesh_selection_changed(count: int) -> void:
 	if not meshes_btn:
 		return
-	meshes_btn.text = "Meshes"
+	meshes_btn.text = _t("Meshes")
 	meshes_btn.text += " (%s)" % count if count >=2 else ""
 
 

@@ -26,6 +26,16 @@ var buttons: Dictionary
 var plugin: EditorPlugin
 
 
+## Resolves a plugin string through the editor's own translation tables.
+##
+## tr() is not used: the editor rewrites TranslationServer's locale after plugins
+## load, so tr() falls back to English. See locales/i18n.gd.
+func _t(p_text: String) -> String:
+	if plugin == null or plugin.i18n == null:
+		return p_text
+	return plugin.i18n.text(p_text)
+
+
 func _init() -> void:
 	set_custom_minimum_size(Vector2(20, 0))
 
@@ -104,7 +114,10 @@ func add_tool_button(p_params: Dictionary) -> void:
 	button.set_meta("Tool", p_params.get("tool", 0))
 	button.set_meta("Operation", p_params.get("add_op", 0))
 	button.set_meta("ID", add_tool_group.get_buttons().size() + 1)
-	button.set_tooltip_text(p_params.get("add_text", "blank"))
+	# The tooltip is translated, the node name is not. get_button() and the keyboard
+	# shortcuts look the node up by the name built above, so that string has to stay
+	# identical to what those call sites pass; only what the user reads is translated.
+	button.set_tooltip_text(_t(p_params.get("add_text", "blank")))
 	button.set_button_icon(load(p_params.get("add_icon")))
 	button.set_flat(true)
 	button.set_toggle_mode(true)
@@ -122,7 +135,7 @@ func add_tool_button(p_params: Dictionary) -> void:
 		button2.set_meta("Tool", p_params.get("tool", 0))
 		button2.set_meta("Operation", p_params.get("sub_op", 0))
 		button2.set_meta("ID", button.get_meta("ID"))
-		button2.set_tooltip_text(p_params.get("sub_text", "blank"))
+		button2.set_tooltip_text(_t(p_params.get("sub_text", "blank")))
 		button2.set_button_icon(load(p_params.get("sub_icon", p_params.get("add_icon"))))
 		button2.set_flat(true)
 		button2.set_toggle_mode(true)

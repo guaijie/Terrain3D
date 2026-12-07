@@ -39,6 +39,16 @@ const ADD_SPACER: int = 0x10 # Add a space before this entry
 const NO_SAVE: int = 0x20 # Don't save this in EditorSettings
 
 var plugin: EditorPlugin # Actually Terrain3DEditorPlugin, but Godot still has CRC errors
+
+
+## Resolves a plugin string through the editor's own translation tables.
+##
+## tr() is not used: the editor rewrites TranslationServer's locale after plugins
+## load, so tr() falls back to English. See locales/i18n.gd.
+func _t(p_text: String) -> String:
+	if plugin == null or plugin.i18n == null:
+		return p_text
+	return plugin.i18n.text(p_text)
 var brush_preview_material: ShaderMaterial
 var select_brush_button: Button
 var selected_brush_imgs: Array
@@ -193,7 +203,7 @@ func create_submenu(p_parent: Control, p_button_name: String, p_layout: Layout, 
 	if p_button_name.is_empty():
 		menu_button.icon = get_theme_icon("GuiTabMenuHl", "EditorIcons")
 	else:
-		menu_button.set_text(p_button_name)
+		menu_button.set_text(_t(p_button_name))
 	menu_button.set_toggle_mode(true)
 	menu_button.set_v_size_flags(SIZE_SHRINK_CENTER)
 	menu_button.toggled.connect(_on_show_submenu.bind(menu_button))
@@ -312,7 +322,7 @@ func add_brushes(p_parent: Control) -> void:
 					var lbl: Label = Label.new()
 					brush_btn.name = file_name.get_basename().to_pascal_case()
 					brush_btn.add_child(lbl, true)
-					lbl.text = brush_btn.name
+					lbl.text = _t(brush_btn.name)
 					lbl.visible = false
 					lbl.position.y = 70
 					lbl.add_theme_color_override("font_shadow_color", Color.BLACK)
@@ -422,7 +432,7 @@ func add_setting(p_args: Dictionary) -> void:
 	match p_type:
 		SettingType.LABEL:
 			var label := Label.new()
-			label.set_text(p_label)
+			label.set_text(_t(p_label))
 			pending_children.push_back(label)
 			control = label
 
@@ -538,7 +548,7 @@ func add_setting(p_args: Dictionary) -> void:
 
 	control.name = p_name.to_pascal_case()
 	if not p_tooltip.is_empty():
-		control.tooltip_text = p_tooltip
+		control.tooltip_text = _t(p_tooltip)
 	settings[p_name] = control
 
 	# Setup button labels
@@ -550,10 +560,17 @@ func add_setting(p_args: Dictionary) -> void:
 		label.set("theme_override_styles/pressed", get_theme_stylebox("normal", "Label"))
 		label.set("theme_override_styles/focus", get_theme_stylebox("normal", "Label"))
 		label.pressed.connect(_on_label_pressed.bind(p_name, p_default))
-		if p_label.is_empty():
-			label.set_text(p_name.capitalize() + ": ")
-		else:
-			label.set_text(p_label.capitalize() + ": ")
+		# Translate the capitalised display text, not the raw setting name.
+		#
+		# Settings without an explicit "label" fall back to their `name`, which is
+		# snake_case ("align_to_normal"). The .po files key on the Title Case form
+		# that this label actually shows ("Align To Normal"), so translating the raw
+		# name matched nothing and those ~26 settings stayed English.
+		#
+		# capitalize() leaves Chinese untouched, so translating the Title Case form
+		# keeps "宽度" as-is while restoring "Width: " for the English source.
+		var shown: String = p_label if not p_label.is_empty() else p_name
+		label.set_text(_t(shown.capitalize()) + ": ")
 		pending_children.push_front(label)
 
 	# Add separators to front

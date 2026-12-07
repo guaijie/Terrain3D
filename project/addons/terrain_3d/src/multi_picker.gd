@@ -8,6 +8,7 @@ signal value_changed
 
 
 const ICON_PICKER_CHECKED: String = "res://addons/terrain_3d/icons/picker_checked.svg"
+const I18n: Script = preload("res://addons/terrain_3d/src/locales/i18n.gd")
 const MAX_POINTS: int = 2
 
 
@@ -26,7 +27,7 @@ func _enter_tree() -> void:
 	for i in range(MAX_POINTS):
 		var button := Button.new()
 		button.icon = icon_picker
-		button.tooltip_text = "Pick point on the Terrain"
+		button.tooltip_text = I18n.translate("Pick point on the Terrain")
 		button.set_meta(&"point_index", i)
 		button.pressed.connect(_on_button_pressed.bind(i))
 		add_child(button)
