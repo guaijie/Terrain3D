@@ -142,6 +142,29 @@ func _ready() -> void:
 							"default":Terrain3DEditor.INSTANCER, "flags":NO_LABEL|ADD_SEPARATOR,
 							"tooltip":"Pick a Mesh asset from the terrain, within an instancer cell. (See overlays.)" })
 
+	## Road tool defaults. These seed newly created roads; per-road values live in
+	## the Road dock. Keeping them separate means changing a default here never
+	## silently rewrites roads you already tuned.
+	add_setting({ "name":"road_width", "label":"Width", "type":SettingType.SLIDER, "list":main_list,
+							"default":4.0, "unit":"m", "range":Vector3(0.5, 64, 0.5), "flags":ADD_SEPARATOR })
+	add_setting({ "name":"road_tension", "label":"Tension", "type":SettingType.SLIDER, "list":main_list,
+							"default":0.3, "range":Vector3(0, 1, 0.01) })
+	add_setting({ "name":"road_simplify", "label":"Simplify", "type":SettingType.SLIDER, "list":main_list,
+							"default":1.0, "unit":"m", "range":Vector3(0, 20, 0.1) })
+	add_setting({ "name":"road_smooth", "label":"Smooth", "type":SettingType.SLIDER, "list":main_list,
+							"default":1, "range":Vector3(0, 5, 1) })
+	add_setting({ "name":"road_max_curvature", "label":"Max Curvature", "type":SettingType.SLIDER, "list":main_list,
+							"default":0.0, "range":Vector3(0, 1, 0.005),
+							"tooltip":"Reciprocal of the minimum turn radius in meters. 0 means no limit. Values below 1 bend the road's tangents, never its control points." })
+	add_setting({ "name":"road_elevation_mode", "label":"Elevation", "type":SettingType.SLIDER, "list":main_list,
+							"default":2, "range":Vector3(0, 2, 1),
+							"tooltip":"0 Follow Curve, 1 Project Terrain, 2 Project Smooth.",
+							"flags":NO_LABEL })
+	add_setting({ "name":"road_auto_apply", "label":"Auto Apply", "type":SettingType.CHECKBOX, "list":main_list,
+							"default":true, "flags":ADD_SEPARATOR })
+
+	## Instancer
+
 	height_list = create_submenu(main_list, "Height", Layout.VERTICAL)
 	add_setting({ "name":"height_offset", "type":SettingType.SLIDER, "list":height_list, "default":0, 
 							"unit":"m", "range":Vector3(-10, 10, 0.05), "flags":ALLOW_OUT_OF_BOUNDS })
@@ -320,6 +343,9 @@ func add_brushes(p_parent: Control) -> void:
 						default_brush_btn = brush_btn 
 					
 					var lbl: Label = Label.new()
+					# The node name stays the asset name (Circle0, Peak1, ...): it is
+					# only used for identity. Only the caption is translated, and a
+					# brush without an entry keeps its file name.
 					brush_btn.name = file_name.get_basename().to_pascal_case()
 					brush_btn.add_child(lbl, true)
 					lbl.text = _t(brush_btn.name)
@@ -565,7 +591,7 @@ func add_setting(p_args: Dictionary) -> void:
 		# Settings without an explicit "label" fall back to their `name`, which is
 		# snake_case ("align_to_normal"). The .po files key on the Title Case form
 		# that this label actually shows ("Align To Normal"), so translating the raw
-		# name matched nothing and those ~26 settings stayed English.
+		# name never matched and those ~26 settings stayed English in every language.
 		#
 		# capitalize() leaves Chinese untouched, so translating the Title Case form
 		# keeps "宽度" as-is while restoring "Width: " for the English source.

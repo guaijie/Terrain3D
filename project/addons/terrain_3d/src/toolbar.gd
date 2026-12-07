@@ -19,6 +19,8 @@ const ICON_AUTOSHADER: String = "res://addons/terrain_3d/icons/autoshader.svg"
 const ICON_HOLES: String = "res://addons/terrain_3d/icons/holes.svg"
 const ICON_NAVIGATION: String = "res://addons/terrain_3d/icons/navigation.svg"
 const ICON_INSTANCER: String = "res://addons/terrain_3d/icons/multimesh.svg"
+const ICON_ROAD: String = "res://addons/terrain_3d/icons/road.svg"
+const RoadConst: Script = preload("res://addons/terrain_3d/src/features/road/road_const.gd")
 
 var add_tool_group: ButtonGroup = ButtonGroup.new()
 var sub_tool_group: ButtonGroup = ButtonGroup.new()
@@ -99,6 +101,14 @@ func _ready() -> void:
 	add_tool_button({ "tool":Terrain3DEditor.INSTANCER,
 		"add_text":"Instance Meshes (I)", "add_op":Terrain3DEditor.ADD, "add_icon":ICON_INSTANCER,
 		"sub_text":"Remove Meshes (I)", "sub_op":Terrain3DEditor.SUBTRACT })
+
+	add_child(HSeparator.new())
+
+	# Single-action tool, like "Smooth (Shift)": there is no subtractive road
+	# operation. Deleting a road is done by selecting it and pressing Delete, so
+	# there is no second button to create.
+	add_tool_button({ "tool":RoadConst.TOOL_ROAD,
+		"add_text":"Road (D)", "add_op":Terrain3DEditor.ADD, "add_icon":ICON_ROAD })
 
 	# Select first button
 	var buttons: Array[BaseButton] = add_tool_group.get_buttons()

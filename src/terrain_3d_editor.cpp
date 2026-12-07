@@ -88,6 +88,12 @@ Ref<Terrain3DRegion> Terrain3DEditor::_operate_region(const Vector2i &p_region_l
 void Terrain3DEditor::_operate_map(const Vector3 &p_global_position, const real_t p_camera_direction) {
 	LOG(EXTREME, "Operating at ", p_global_position, " tool type ", _tool, " op ", _operation);
 
+	// ROAD is a curve-based tool driven from GDScript (src/features/road).
+	// It writes maps directly through Terrain3DData, so bail out quietly here.
+	if (_tool == ROAD) {
+		return;
+	}
+
 	MapType map_type = _get_map_type();
 	if (map_type == TYPE_MAX) {
 		LOG(ERROR, "Invalid tool selected");
@@ -954,6 +960,10 @@ void Terrain3DEditor::set_operation(const Operation p_operation) {
 // Called on mouse click
 void Terrain3DEditor::start_operation(const Vector3 &p_global_position) {
 	IS_DATA_INIT_MESG("Terrain isn't initialized", VOID);
+	// ROAD manages its own undo snapshots in GDScript (src/features/road)
+	if (_tool == ROAD) {
+		return;
+	}
 	// In case mouse-up was intercepted (by a modal dialog, focus change, or a raycast miss, etc...)
 	stop_operation();
 	LOG(INFO, "Setting up undo snapshot");
@@ -1065,6 +1075,7 @@ void Terrain3DEditor::_bind_methods() {
 	BIND_ENUM_CONSTANT(ROUGHNESS);
 	BIND_ENUM_CONSTANT(ANGLE);
 	BIND_ENUM_CONSTANT(SCALE);
+	BIND_ENUM_CONSTANT(ROAD);
 	BIND_ENUM_CONSTANT(AUTOSHADER);
 	BIND_ENUM_CONSTANT(HOLES);
 	BIND_ENUM_CONSTANT(NAVIGATION);

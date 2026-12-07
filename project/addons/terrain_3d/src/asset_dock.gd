@@ -10,6 +10,7 @@ signal confirmation_canceled
 const ES_DOCK_TILE_SIZE: String = "terrain3d/dock/tile_size"
 const ES_DOCK_PINNED: String = "terrain3d/dock/always_on_top"
 const ES_DOCK_TAB: String = "terrain3d/dock/tab"
+const RoadConst: Script = preload("res://addons/terrain_3d/src/features/road/road_const.gd")
 
 var texture_list: Terrain3DListContainer
 var mesh_list: Terrain3DListContainer
@@ -274,6 +275,10 @@ func _on_slider_changed(value: float) -> void:
 func _on_textures_pressed() -> void:
 	if plugin.debug:
 		print("Terrain3DAssetDock: _on_textures_pressed")
+	# Keep the Road tool active so the user can pick a road texture without
+	# losing their selection.
+	if int(plugin.ui.active_tool) == RoadConst.TOOL_ROAD:
+		return
 	plugin.ui.toolbar.change_tool("PaintTexture")
 
 

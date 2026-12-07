@@ -9,6 +9,7 @@ const TerrainToolbar: Script = preload("res://addons/terrain_3d/src/toolbar.gd")
 const TerrainToolSettings: Script = preload("res://addons/terrain_3d/src/tool_settings.gd")
 const OperationBuilder: Script = preload("res://addons/terrain_3d/src/operation_builder.gd")
 const GradientOperationBuilder: Script = preload("res://addons/terrain_3d/src/gradient_operation_builder.gd")
+const RoadConst: Script = preload("res://addons/terrain_3d/src/features/road/road_const.gd")
 const LIVE_INFO_PANEL: String = "res://addons/terrain_3d/src/live_info_panel.tscn"
 
 # Decal colors
@@ -55,6 +56,7 @@ var picking: int = Terrain3DEditor.TOOL_MAX
 var picking_callback: Callable
 var brush_data: Dictionary
 var operation_builder: OperationBuilder
+var road_manager: Terrain3DRoadManager
 var active_tool: Terrain3DEditor.Tool = Terrain3DEditor.TOOL_MAX
 var _selected_tool: Terrain3DEditor.Tool = Terrain3DEditor.TOOL_MAX
 var active_operation: Terrain3DEditor.Operation = Terrain3DEditor.OP_MAX
@@ -101,6 +103,12 @@ func _enter_tree() -> void:
 	terrain_menu = TerrainMenu.new()
 	terrain_menu.plugin = plugin
 	terrain_menu.hide()
+
+	road_manager = Terrain3DRoadManager.new()
+	road_manager.name = "RoadManager"
+	road_manager.plugin = plugin
+	add_child(road_manager, true)
+	road_manager.initialize()
 
 	plugin.add_control_to_container(EditorPlugin.CONTAINER_SPATIAL_EDITOR_SIDE_LEFT, toolbar)
 	plugin.add_control_to_container(EditorPlugin.CONTAINER_SPATIAL_EDITOR_BOTTOM, tool_settings)
@@ -166,6 +174,15 @@ func _on_tool_changed(p_tool: Terrain3DEditor.Tool, p_operation: Terrain3DEditor
 	_selected_tool = p_tool
 	_selected_operation = p_operation
 	clear_picking()
+	# Leaving the Road tool hides the path overlay; entering it shows the path and
+	# its control points immediately, before any mouse movement.
+	if road_manager:
+		if int(p_tool) == RoadConst.TOOL_ROAD:
+			road_manager.activate_tool()
+		else:
+			road_manager.deactivate_tool()
+	if plugin and plugin.has_method("_refresh_road_overlay"):
+		plugin.call("_refresh_road_overlay")
 	set_menu_visibility(tool_settings.advanced_list, true)
 	set_menu_visibility(tool_settings.scale_list, false)
 	set_menu_visibility(tool_settings.rotation_list, false)
@@ -175,7 +192,24 @@ func _on_tool_changed(p_tool: Terrain3DEditor.Tool, p_operation: Terrain3DEditor
 
 	# Select which settings to show. Options in tool_settings.gd:_ready
 	var to_show: PackedStringArray = []
-	
+
+	# Matched with a plain integer rather than an enum pattern so the script still
+	# parses against a library binary that predates the Road tool.
+	if int(_selected_tool) == RoadConst.TOOL_ROAD:
+		# Road defaults live in the bottom bar, matching the pattern of every
+		# other tool. Per-road values live in the Road dock.
+		to_show.push_back("road_width")
+		to_show.push_back("road_tension")
+		to_show.push_back("road_simplify")
+		to_show.push_back("road_smooth")
+		to_show.push_back("road_max_curvature")
+		to_show.push_back("road_elevation_mode")
+		to_show.push_back("road_auto_apply")
+		set_menu_visibility(tool_settings.advanced_list, false)
+		tool_settings.show_settings(to_show)
+		_on_setting_changed()
+		return
+
 	match _selected_tool:
 		Terrain3DEditor.REGION:
 			to_show.push_back("instructions")
@@ -352,6 +386,15 @@ func set_active_operation() -> void:
 	if active_operation == Terrain3DEditor.GRADIENT:
 		operation_builder = GradientOperationBuilder.new()
 		operation_builder.tool_settings = tool_settings
+	elif int(active_tool) == RoadConst.TOOL_ROAD:
+		# The Road tool has no OperationBuilder: roads need press/drag/release with
+		# gizmo and control-point hit testing, which that contract cannot express.
+		# Input is routed through Terrain3DRoadManager by editor_plugin.gd instead.
+		# Leaving operation_builder null is what every consumer already guards for.
+		# activate_tool() is idempotent; it is also called from _on_tool_changed so
+		# the overlay appears without needing a modifier change first.
+		if road_manager:
+			road_manager.activate_tool()
 
 	if plugin.editor:
 		plugin.editor.set_tool(active_tool)

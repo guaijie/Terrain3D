@@ -2,6 +2,8 @@
 class_name Terrain3DListContainer
 extends Container
 
+const RoadConst: Script = preload("res://addons/terrain_3d/src/features/road/road_const.gd")
+
 signal selected_list_size_changed(count: int)
 
 var plugin: EditorPlugin
@@ -157,7 +159,11 @@ func _on_entry_clicked(p_entry_idx: int) -> void:
 	if plugin.debug:
 		print("Terrain3DListContainer: Clicked %s" % p_entry_idx)
 	if type == Terrain3DAssets.TYPE_TEXTURE:
-		if not plugin.editor.get_tool() in [ Terrain3DEditor.TEXTURE, Terrain3DEditor.COLOR, Terrain3DEditor.ROUGHNESS ]:
+		# The Road tool paints textures too, so selecting one must not switch
+		# back to the Paint tool. The active tool is read from the GDScript UI
+		# state rather than editor.get_tool(), because the latter is clamped by
+		# the compiled library and goes stale if the binary and scripts differ.
+		if int(plugin.ui.active_tool) != RoadConst.TOOL_ROAD:
 			plugin.ui.toolbar.change_tool("PaintTexture")
 		add_entry_to_selection( [p_entry_idx], true)
 	elif type == Terrain3DAssets.TYPE_MESH:

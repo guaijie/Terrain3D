@@ -8,6 +8,9 @@ extends EditorPlugin
 const Terrain3DUI: Script = preload("res://addons/terrain_3d/src/ui.gd")
 const ExportPlugin: Script = preload("res://addons/terrain_3d/src/export_plugin.gd")
 const ASSET_DOCK: String = "res://addons/terrain_3d/src/asset_dock.tscn"
+const RoadDock: Script = preload("res://addons/terrain_3d/src/features/road/road_dock.gd")
+const RoadOverlay2D: Script = preload("res://addons/terrain_3d/src/features/road/road_overlay_2d.gd")
+const RoadConst: Script = preload("res://addons/terrain_3d/src/features/road/road_const.gd")
 const I18n: Script = preload("res://addons/terrain_3d/src/locales/i18n.gd")
 
 # Editor Plugin
@@ -17,12 +20,15 @@ var editor_settings: EditorSettings
 var i18n: I18n
 var ui: Node # Terrain3DUI see Godot #75388
 var asset_dock: PanelContainer
+var road_dock: Terrain3DRoadDock
+var _road_dock_wrapper: EditorDock
 var current_region_position: Vector2
 var mouse_global_position: Vector3 = Vector3.ZERO
 var godot_editor_window: Window # The Godot Editor window
 var godot_editor_viewport_container: Node # The Node3DEditorViewportContainer that contains all viewports
 var viewport: SubViewport # Viewport the mouse was last in
 var mouse_in_main: bool = false # Helper to track when mouse is in the editor vp
+var _viewport_camera: Camera3D # Last camera the 3D viewport reported, for overlays
 var export_plugin: EditorExportPlugin = ExportPlugin.new()
 
 # Terrain
@@ -67,6 +73,7 @@ func get_editor_viewport_container() -> Node:
 func _enter_tree() -> void:
 	if debug:
 		print("Terrain3DEditorPlugin: _enter_tree")
+	RoadConst.verify()
 	editor = Terrain3DEditor.new()
 	setup_editor_settings()
 	# Register translations before any UI is built. The toolbar and the bottom bar
@@ -84,8 +91,41 @@ func _enter_tree() -> void:
 	export_plugin.plugin = self
 	add_export_plugin(export_plugin)
 
+	_setup_road_feature()
 
-## Registers the plugin's translations.
+
+func _exit_tree() -> void:
+	if debug:
+		print("Terrain3DEditorPlugin: _exit_tree")
+	# Tear down in reverse dependency order. The toolbar holds signal connections
+	# into this plugin and the asset dock, so it must go before either is freed,
+	# otherwise a queued button press can fire into a released object.
+	if ui and ui.toolbar and asset_dock:
+		if ui.toolbar.tool_changed.is_connected(asset_dock._on_tool_changed):
+			ui.toolbar.tool_changed.disconnect(asset_dock._on_tool_changed)
+
+	if _road_dock_wrapper:
+		remove_dock(_road_dock_wrapper)
+		_road_dock_wrapper = null
+	road_dock = null
+
+	if is_instance_valid(asset_dock):
+		asset_dock.remove_dock(true)
+		asset_dock.queue_free()
+	asset_dock = null
+
+	if is_instance_valid(ui):
+		ui.queue_free()
+	ui = null
+	editor.free()
+
+	scene_changed.disconnect(_on_scene_changed)
+	godot_editor_window.focus_entered.disconnect(_on_godot_focus_entered)
+	remove_export_plugin(export_plugin)
+
+
+## Sets up the Road feature: dock and save hook.
+## Registers the plugin's translations with TranslationServer.
 ##
 ## Called before the UI is built, so labels created in Terrain3DUI._enter_tree()
 ## resolve against a locale that is already active.
@@ -94,17 +134,22 @@ func _setup_i18n() -> void:
 	i18n.setup(self)
 
 
-func _exit_tree() -> void:
-	if debug:
-		print("Terrain3DEditorPlugin: _exit_tree")
-	asset_dock.remove_dock(true)
-	asset_dock.queue_free()
-	ui.queue_free()
-	editor.free()
+func _setup_road_feature() -> void:
+	road_dock = RoadDock.new()
+	road_dock.name = "RoadDock"
+	road_dock.initialize(self, ui.road_manager)
+	# Any manager state change repaints the editor overlay.
+	if not ui.road_manager.overlay_changed.is_connected(_refresh_road_overlay):
+		ui.road_manager.overlay_changed.connect(_refresh_road_overlay)
 
-	scene_changed.disconnect(_on_scene_changed)
-	godot_editor_window.focus_entered.disconnect(_on_godot_focus_entered)
-	remove_export_plugin(export_plugin)
+	_road_dock_wrapper = EditorDock.new()
+	_road_dock_wrapper.title = "Terrain3D Road"
+	_road_dock_wrapper.dock_icon = load("res://addons/terrain_3d/icons/road.svg")
+	_road_dock_wrapper.default_slot = EditorDock.DockSlot.DOCK_SLOT_RIGHT_UL
+	_road_dock_wrapper.closable = true
+	_road_dock_wrapper.available_layouts = EditorDock.DOCK_LAYOUT_ALL
+	_road_dock_wrapper.add_child(road_dock)
+	add_dock(_road_dock_wrapper)
 
 
 func _on_godot_focus_entered() -> void:
@@ -152,6 +197,8 @@ func _edit(p_object: Object) -> void:
 		editor.set_terrain(terrain)
 		terrain.set_meta("_edit_lock_", true)
 		ui.set_visible(true)
+		if ui.road_manager:
+			ui.road_manager.set_terrain(terrain)
 
 		# Get alerted when a new asset list is loaded
 		if not terrain.assets_changed.is_connected(asset_dock.update_assets):
@@ -190,6 +237,46 @@ func _clear() -> void:
 func _forward_3d_gui_input(p_viewport_camera: Camera3D, p_event: InputEvent) -> AfterGUIInput:
 	mouse_in_main = true
 	if not is_terrain_valid():
+		return AFTER_GUI_INPUT_PASS
+
+	# Snapshot the camera/mouse state the road tool needs. Reading it here keeps
+	# the road path independent of the brush pipeline below.
+	var road_mouse: Vector2 = Vector2.ZERO
+	var road_world: Vector3 = Vector3.ZERO
+	var road_has_world: bool = false
+	if _is_road_tool_active():
+		# Remember the camera so the overlay can project world points to screen.
+		# _forward_3d_draw_over_viewport does not receive a camera, so this is the
+		# only place it can be captured.
+		_viewport_camera = p_viewport_camera
+		var vp: Node = p_viewport_camera.get_parent()
+		var shrink: bool = false if vp == null or vp.get_parent() == null else vp.get_parent().stretch_shrink == 2
+		road_mouse = vp.get_mouse_position() if vp != null else Vector2.ZERO
+		if shrink:
+			road_mouse /= 2.0
+		terrain.set_camera(p_viewport_camera)
+		var ray_origin: Vector3 = p_viewport_camera.project_ray_origin(road_mouse)
+		var ray_dir: Vector3 = p_viewport_camera.project_ray_normal(road_mouse)
+		var hit_world: Vector3 = terrain.get_intersection(ray_origin, ray_dir, true)
+		if hit_world.z <= 3.4e38 and not is_nan(hit_world.y):
+			road_world = hit_world
+			road_has_world = true
+			mouse_global_position = hit_world
+			viewport = vp
+
+		# Keyboard events never need a world position; mouse events do.
+		var needs_world: bool = p_event is InputEventMouseButton or p_event is InputEventMouseMotion
+		if not needs_world or road_has_world:
+			var road_result: AfterGUIInput = _handle_road_input(
+				p_viewport_camera, road_mouse, road_world, p_event)
+			if road_result != AFTER_GUI_INPUT_PASS:
+				return road_result
+
+		# The Road tool draws its own overlay, so Terrain3D's brush decal must not
+		# appear. Returning here also keeps the brush pipeline below from running.
+		ui.hide_decal()
+		# Repaint so hover highlights and the in-progress stroke follow the cursor.
+		update_overlays()
 		return AFTER_GUI_INPUT_PASS
 
 	var continue_input: AfterGUIInput = _read_input(p_event)
@@ -240,6 +327,11 @@ func _forward_3d_gui_input(p_viewport_camera: Camera3D, p_event: InputEvent) -> 
 			var region_position: Vector2 = ( Vector2(mouse_global_position.x, mouse_global_position.z) \
 				/ (terrain.get_region_size() * terrain.get_vertex_spacing()) ).floor()
 
+			# The Road tool paints from GDScript and never starts a C++ operation,
+			# so keep the brush loop out of the picture entirely.
+			if _is_road_tool_active():
+				return AFTER_GUI_INPUT_PASS
+
 			if _input_mode > 0 and editor.is_operating():
 				# Inject pressure - Relies on C++ set_brush_data() using same dictionary instance
 				ui.brush_data["mouse_pressure"] = p_event.pressure
@@ -275,7 +367,12 @@ func _forward_3d_gui_input(p_viewport_camera: Camera3D, p_event: InputEvent) -> 
 			if ui.operation_builder and ui.operation_builder.is_ready():
 				ui.operation_builder.apply_operation(editor, mouse_global_position, p_viewport_camera.rotation.y)
 				return AFTER_GUI_INPUT_STOP
-			
+
+			# The Road tool owns its click handling: it adds a curve point via
+			# ui.pick() above and never runs the C++ brush loop.
+			if _is_road_tool_active():
+				return AFTER_GUI_INPUT_STOP
+
 			# Mouse clicked, start editing
 			editor.start_operation(mouse_global_position)
 			editor.operate(mouse_global_position, p_viewport_camera.rotation.y)
@@ -416,6 +513,8 @@ func consume_hotkey(p_event: InputEventKey) -> bool:
 			ui.toolbar.get_button("SprayTexture").set_pressed(true)
 		KEY_A:
 			ui.toolbar.get_button("PaintAutoshader").set_pressed(true)
+		KEY_D:
+			ui.toolbar.get_button("Road").set_pressed(true)
 		KEY_T:
 			ui.tool_settings.inverse_slope_range()
 		_:
@@ -423,12 +522,136 @@ func consume_hotkey(p_event: InputEventKey) -> bool:
 	return true
 
 
+## Road Helpers
+
+
+func _is_road_tool_active() -> bool:
+	return editor != null and int(editor.get_tool()) == RoadConst.TOOL_ROAD
+
+
+## Handles the inputs the road tool owns. The road is not a scene node, so all
+## picking, dragging and drawing is routed here instead of through the C++ brush
+## pipeline.
+func _handle_road_input(p_camera: Camera3D, p_mouse: Vector2, p_world: Vector3, p_event: InputEvent) -> AfterGUIInput:
+	var manager: Terrain3DRoadManager = ui.road_manager if ui else null
+	if manager == null:
+		return AFTER_GUI_INPUT_PASS
+
+	# Modifier keys are needed before the road manager runs.
+	_read_input(p_event)
+
+	if p_event is InputEventKey and p_event.is_pressed() and not p_event.is_echo():
+		match p_event.keycode:
+			KEY_ESCAPE:
+				manager.clear_selection()
+				EditorInterface.get_editor_viewport_3d().set_input_as_handled()
+				return AFTER_GUI_INPUT_STOP
+			KEY_DELETE, KEY_BACKSPACE:
+				manager.delete_selection()
+				EditorInterface.get_editor_viewport_3d().set_input_as_handled()
+				return AFTER_GUI_INPUT_STOP
+		return AFTER_GUI_INPUT_PASS
+
+	if p_event is InputEventMouseButton and p_event.get_button_index() == MOUSE_BUTTON_LEFT:
+		if p_event.is_pressed():
+			if p_event.is_double_click():
+				if manager.on_double_click(p_camera, p_mouse, p_world):
+					EditorInterface.get_editor_viewport_3d().set_input_as_handled()
+					return AFTER_GUI_INPUT_STOP
+				return AFTER_GUI_INPUT_PASS
+			if manager.on_press(p_camera, p_mouse, p_world):
+				EditorInterface.get_editor_viewport_3d().set_input_as_handled()
+				return AFTER_GUI_INPUT_STOP
+		else:
+			manager.on_release()
+			EditorInterface.get_editor_viewport_3d().set_input_as_handled()
+			return AFTER_GUI_INPUT_STOP
+		return AFTER_GUI_INPUT_PASS
+
+	if p_event is InputEventMouseMotion:
+		if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+			if manager.on_drag(p_camera, p_mouse, p_world):
+				return AFTER_GUI_INPUT_STOP
+		else:
+			manager.update_hover(p_camera, p_mouse)
+		return AFTER_GUI_INPUT_PASS
+
+	return AFTER_GUI_INPUT_PASS
+
+
+## EditorPlugin hook: draws the road overlay on top of the 3D viewport.
+##
+## This is the editor's own overlay layer, so it cannot be occluded by terrain and
+## needs no depth or lift tricks. All sizes are in pixels.
+func _forward_3d_draw_over_viewport(p_overlay: Control) -> void:
+	if not _is_road_tool_active():
+		return
+	var manager: Terrain3DRoadManager = ui.road_manager if ui else null
+	if manager == null or not manager.is_drawing:
+		return
+
+	# Fall back to the viewport's own camera when no input has been received yet,
+	# so the path is visible the moment the tool is selected instead of only after
+	# the first mouse movement.
+	var camera: Camera3D = _viewport_camera
+	if camera == null or not is_instance_valid(camera):
+		camera = _resolve_viewport_camera()
+	if camera == null:
+		return
+	_viewport_camera = camera
+
+	RoadOverlay2D.draw(p_overlay, camera, manager.road_set,
+		manager.selected_road, manager.selected_point, manager.get_raw_path(),
+		manager.is_stroke_active(), manager.get_hover_axis(),
+		manager.get_gizmo_position(), manager.is_gizmo_active(),
+		manager.get_surface_frames())
+
+
+## Finds the 3D viewport camera without waiting for an input event.
+func _resolve_viewport_camera() -> Camera3D:
+	var viewport_3d: Node = EditorInterface.get_editor_viewport_3d(0)
+	if viewport_3d == null:
+		return null
+	if viewport_3d is SubViewport:
+		return (viewport_3d as SubViewport).get_camera_3d()
+	if viewport_3d is Node:
+		var vp: Viewport = viewport_3d.get_viewport()
+		if vp != null:
+			return vp.get_camera_3d()
+	return null
+
+
+## Asks the editor to repaint the overlay. Called after every interaction so the
+## path follows the cursor while drawing.
+func _refresh_road_overlay() -> void:
+	if _is_road_tool_active():
+		update_overlays()
+
+
+## Called by the editor before the scene is saved. Roads live outside the scene,
+## so they are written to the terrain data directory here.
+func save_road_data() -> void:
+	if ui == null or ui.road_manager == null:
+		return
+	var err: Error = ui.road_manager.save_roads()
+	if err != OK and err != ERR_UNCONFIGURED:
+		push_warning("Terrain3D Road: saving roads failed with error %d" % err)
+
+
+## EditorPlugin hook: fires when the project is saved or the editor closes.
+func _save_external_data() -> void:
+	save_road_data()
+
+
 func _on_scene_changed(scene_root: Node) -> void:
 	if debug:
 		print("Terrain3DEditorPlugin: _on_scene_changed: ", scene_root)
 	if not scene_root:
 		return
-		
+
+	if ui and ui.road_manager:
+		ui.road_manager.load_roads()
+
 	for node in scene_root.find_children("", "Terrain3DObjects"):
 		node.editor_setup(self)
 

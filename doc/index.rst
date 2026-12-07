@@ -86,6 +86,7 @@ See the team in :doc:`docs/authors` and displayed on `github contributors <https
    docs/heightmaps
    docs/import_export
    docs/instancer
+   docs/road
    docs/tips
    docs/environment
    docs/performance

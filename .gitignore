@@ -18,6 +18,11 @@ doc/art/
 src/gen/
 compile_commands.json
 
+# Test scratch data: these .res files are written by the road roundtrip test on
+# every run and must never be committed.
+project/configs/terrain_roundtrip_test/
+project/configs/terrain/roads/
+
 # Godot-specific ignores (Include script cache. See godot issue #75388)
 /project/.import/
 /project/.godot/

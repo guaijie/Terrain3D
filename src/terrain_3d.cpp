@@ -1281,6 +1281,11 @@ void Terrain3D::_notification(const int p_what) {
 			} else {
 				_assets->save();
 			}
+			// Roads are stored beside the region files, not in the scene, so they
+			// need an explicit save from the editor plugin.
+			if (_editor_plugin && _editor_plugin->has_method("save_road_data")) {
+				_editor_plugin->call("save_road_data");
+			}
 			break;
 		}
 

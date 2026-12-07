@@ -27,6 +27,7 @@ public: // Constants
 		INSTANCER,
 		ANGLE, // used for picking, TODO change to a picking tool
 		SCALE, // used for picking
+		ROAD, // curve-based road painting, handled in GDScript (src/features/road)
 		TOOL_MAX,
 	};
 
@@ -43,6 +44,7 @@ public: // Constants
 		"Instancer",
 		"Angle",
 		"Scale",
+		"Road",
 		"TOOL_MAX",
 	};
 
